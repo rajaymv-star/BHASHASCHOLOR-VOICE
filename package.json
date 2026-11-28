@@ -1,0 +1,13 @@
+{
+  "name": "scholarship-voice-assistant",
+  "version": "1.0.0",
+  "description": "Voice-first government scholarship assistant for rural Indian students",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  }
+}
