@@ -1,0 +1,2282 @@
+[
+  {
+    "id": "nsp-post-matric-sc",
+    "name": "NSP Post-Matric Scholarship for SC Students",
+    "level": "Central Government",
+    "states": [
+      "ALL"
+    ],
+    "classes": [
+      "11th",
+      "12th",
+      "diploma",
+      "degree",
+      "btech",
+      "pg"
+    ],
+    "categories": [
+      "SC"
+    ],
+    "maxIncome": 250000,
+    "benefit": "Full tuition and compulsory non-refundable fees plus Rs 230 to Rs 1,200 per month maintenance allowance directly to your bank account.",
+    "i18n": {
+      "hi-IN": {
+        "name": "NSP पोस्ट-मैट्रिक छात्रवृत्ति (अनुसूचित जाति / SC छात्रों के लिए)",
+        "level": "केंद्र सरकार",
+        "benefit": "पूरी ट्यूशन फीस की भरपाई और हर महीने ₹230 से ₹1,200 तक भत्ता सीधे आपके बैंक खाते में।",
+        "provider": "केंद्र सरकार (NSP)"
+      },
+      "te-IN": {
+        "name": "NSP పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (SC విద్యార్థుల కోసం)",
+        "level": "కేంద్ర ప్రభుత్వం",
+        "benefit": "పూర్తి ట్యూషన్ ఫీజు మినహాయింపు మరియు నెలకు ₹230 నుండి ₹1,200 వరకు భృతి నేరుగా మీ బ్యాంక్ ఖాతాలోకి.",
+        "provider": "కేంద్ర ప్రభుత్వం (NSP)"
+      },
+      "ta-IN": {
+        "name": "NSP போஸ்ட்-மெட்ரிக் உதவித்தொகை (SC மாணவர்களுக்கு)",
+        "level": "மத்திய அரசு",
+        "benefit": "முழு கல்விக்கட்டணத் திரும்பப்பெறுதலுடன் மாதம் ₹230 முதல் ₹1,200 வரை நேரடியாக வங்கிக் கணக்கில் உதவித்தொகை.",
+        "provider": "மத்திய அரசு (NSP)"
+      },
+      "kn-IN": {
+        "name": "NSP ಪೋಸ್ಟ್-ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ (SC ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ)",
+        "level": "ಕೇಂದ್ರ ಸರ್ಕಾರ",
+        "benefit": "ಸಂಪೂರ್ಣ ಬೋಧನಾ ಶುಲ್ಕ ಮರುಪಾವತಿ ಮತ್ತು ತಿಂಗಳಿಗೆ ₹230 ರಿಂದ ₹1,200 ವರೆಗೆ ಭತ್ಯೆ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ.",
+        "provider": "ಕೇಂದ್ರ ಸರ್ಕಾರ (NSP)"
+      }
+    },
+    "documents": [
+      {
+        "name": "Aadhaar Card (with Aadhaar Seeding)",
+        "plainExplanation": "Your 12-digit government ID linked to your active bank account so money comes straight to you.",
+        "whereToGet": "Nearest Aadhaar Seva Kendra or Post Office; visit your Bank branch for DBT Aadhaar seeding.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार कार्ड (बैंक से आधार सीडिंग सहित)",
+            "plainExplanation": "आपका 12 अंकों का आधार कार्ड जो आपके सक्रिय बैंक खाते से जुड़ा हो ताकि पैसा सीधे खाते में आए।",
+            "whereToGet": "नजदीकी आधार सेवा केंद्र या पोस्ट ऑफिस; DBT आधार सीडिंग के लिए अपनी बैंक शाखा जाएं।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ కార్డు (బ్యాంక్ ఆధార్ సీడింగ్‌తో)",
+            "plainExplanation": "డబ్బులు నేరుగా మీ ఖాతాలో పడటానికి మీ బ్యాంక్ ఖాతాకు అనుసంధానించిన 12 అంకెల ఆధార్ కార్డు.",
+            "whereToGet": "సమీప ఆధార్ సేవా కేంద్రం లేదా పోస్ట్ ఆఫీస్; DBT ఆధార్ సీడింగ్ కోసం మీ బ్యాంక్ బ్రాంచ్‌కు వెళ్ళండి."
+          },
+          "ta-IN": {
+            "name": "ஆதார் அட்டை (வங்கி ஆதார் சீடிங் உடன்)",
+            "plainExplanation": "பணம் நேரடியாக உங்கள் கணக்கில் வர உங்கள் வங்கிக் கணக்குடன் இணைக்கப்பட்ட 12 இலக்க ஆதார் அட்டை.",
+            "whereToGet": "அருகிலுள்ள ஆதார் சேவை மையம் அல்லது தபால் நிலையம்; DBT ஆதார் சீடிங்கிற்கு உங்கள் வங்கிக் கிளையை அணுகவும்."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಕಾರ್ಡ್ (ಬ್ಯಾಂಕ್ ಆಧಾರ್ ಸೀಡಿಂಗ್ ಸಹಿತ)",
+            "plainExplanation": "ಹಣವು ನೇರವಾಗಿ ನಿಮ್ಮ ಖಾತೆಗೆ ಬರಲು ನಿಮ್ಮ ಸಕ್ರಿಯ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜೋಡಿಸಿದ 12 ಅಂಕಿಯ ಆಧಾರ್ ಕಾರ್ಡ್.",
+            "whereToGet": "ಹತ್ತಿರದ ಆಧಾರ್ ಸೇವಾ ಕೇಂದ್ರ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ; DBT ಆಧಾರ್ ಸೀಡಿಂಗ್‌ಗಾಗಿ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆಗೆ ಭೇಟಿ ನೀಡಿ."
+          }
+        }
+      },
+      {
+        "name": "Caste Certificate (SC)",
+        "plainExplanation": "Official paper proving you belong to the Scheduled Caste category.",
+        "whereToGet": "Village Secretariat / Sachivalayam, MeeSeva / CSC center, or Tehsildar (MRO) office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "जाति प्रमाण पत्र (SC)",
+            "plainExplanation": "यह साबित करने वाला सरकारी कागज कि आप अनुसूचित जाति (SC) वर्ग से हैं।",
+            "whereToGet": "ग्राम सचिवालय, जन सेवा केंद्र (CSC) या तहसीलदार ऑफिस।"
+          },
+          "te-IN": {
+            "name": "కుల ధృవీకరణ పత్రం (SC క్యాస్ట్ సర్టిఫికెట్)",
+            "plainExplanation": "మీరు షెడ్యూల్డ్ క్యాస్ట్ (SC) వర్గానికి చెందినవారని నిరూపించే ప్రభుత్వ పత్రం.",
+            "whereToGet": "గ్రామ సచివాలయం, మీసేవ / CSC కేంద్రం లేదా తహసీల్దార్ (MRO) ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "சாதிச் சான்றிதழ் (SC)",
+            "plainExplanation": "நீங்கள் பட்டியலின (SC) பிரிவைச் சேர்ந்தவர் என்பதை உறுதிப்படுத்தும் அரசு சான்றிதழ்.",
+            "whereToGet": "இ-சேவை மையம், கிராம நிர்வாக அலுவலகம் (VAO) அல்லது தாலுகா அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ (SC)",
+            "plainExplanation": "ನೀವು ಪರಿಶಿಷ್ಟ ಜಾತಿ (SC) ವರ್ಗಕ್ಕೆ ಸೇರಿದವರು ಎಂದು ದೃಢೀಕರಿಸುವ ಸರ್ಕಾರಿ ದಾಖಲೆ.",
+            "whereToGet": "ನಾಡಕಚೇರಿ, ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರ ಅಥವಾ ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Family Income Certificate",
+        "plainExplanation": "Official paper showing your parents' total yearly income is within Rs 2.5 lakh.",
+        "whereToGet": "Tehsildar (MRO) office, Village Secretariat, or e-District / CSC center.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार का आय प्रमाण पत्र",
+            "plainExplanation": "सरकारी कागज जो दिखाता है कि माता-पिता की सालाना आय ₹2.5 लाख से कम है।",
+            "whereToGet": "तहसीलदार ऑफिस, ग्राम सचिवालय या ई-डिस्ट्रिक्ट / CSC केंद्र।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ ధృవీకరణ పత్రం",
+            "plainExplanation": "మీ తల్లిదండ్రుల సంవత్సర ఆదాయం ₹2.5 లక్షలలోపు ఉందని చూపే ప్రభుత్వ పత్రం.",
+            "whereToGet": "తహసీల్దార్ (MRO) ఆఫీసు, గ్రామ సచివాలయం లేదా మీసేవ కేంద్రం."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்றிதழ்",
+            "plainExplanation": "பெற்றோரின் ஆண்டு வருமானம் ₹2.5 லட்சத்திற்குள் உள்ளது என்பதைக் காட்டும் அரசு ஆவணம்.",
+            "whereToGet": "தாலுகா அலுவலகம், VAO அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬದ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಪೋಷಕರ ವಾರ್ಷಿಕ ಆದಾಯ ₹2.5 ಲಕ್ಷದೊಳಗಿದೆ ಎಂದು ತೋರಿಸುವ ಸರ್ಕಾರಿ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ, ನಾಡಕಚೇರಿ ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರ."
+          }
+        }
+      },
+      {
+        "name": "Bonafide Student Certificate",
+        "plainExplanation": "A signed letter from your school or college confirming you are currently studying there.",
+        "whereToGet": "Your School Principal or College Administrative Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "बोनाफाइड छात्र प्रमाण पत्र",
+            "plainExplanation": "स्कूल या कॉलेज का हस्ताक्षर किया पत्र जो बताता है कि आप अभी वहीं पढ़ रहे हैं।",
+            "whereToGet": "आपके स्कूल के प्रिंसिपल या कॉलेज ऑफिस से।"
+          },
+          "te-IN": {
+            "name": "బోనఫైడ్ స్టూడెంట్ సర్టిఫికెట్",
+            "plainExplanation": "మీరు ప్రస్తుతం ఆ స్కూల్ లేదా కాలేజీలో చదువుతున్నారని నిర్ధారించే సంతకం చేసిన పత్రం.",
+            "whereToGet": "మీ స్కూల్ ప్రిన్సిపాల్ లేదా కాలేజీ ఆఫీసులో."
+          },
+          "ta-IN": {
+            "name": "போனஃபைட் மாணவர் சான்றிதழ்",
+            "plainExplanation": "நீங்கள் இப்போது அந்தப் பள்ளி அல்லது கல்லூரியில் படிக்கிறீர்கள் என்று உறுதிப்படுத்தும் கடிதம்.",
+            "whereToGet": "உங்கள் பள்ளி முதல்வர் அல்லது கல்லூரி அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಬೋನಫೈಡ್ ವಿದ್ಯಾರ್ಥಿ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ನೀವು ಪ್ರಸ್ತುತ ಆ ಶಾಲೆ ಅಥವಾ ಕಾಲೇಜಿನಲ್ಲಿ ಓದುತ್ತಿದ್ದೀರಿ ಎಂದು ದೃಢೀಕರಿಸುವ ಪತ್ರ.",
+            "whereToGet": "ನಿಮ್ಮ ಶಾಲಾ ಪ್ರಾಂಶುಪಾಲರು ಅಥವಾ ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Previous Year Marksheet & Bank Passbook",
+        "plainExplanation": "Your last passed exam marksheet and the first page of your own bank passbook with IFSC code.",
+        "whereToGet": "Your School/College for marksheet, and your Bank branch for passbook.",
+        "i18n": {
+          "hi-IN": {
+            "name": "पिछले साल की मार्कशीट और बैंक पासबुक",
+            "plainExplanation": "पिछली पास की गई परीक्षा की मार्कशीट और IFSC कोड वाले बैंक पासबुक का पहला पन्ना।",
+            "whereToGet": "मार्कशीट स्कूल/कॉलेज से और पासबुक अपनी बैंक शाखा से।"
+          },
+          "te-IN": {
+            "name": "గత సంవత్సరం మార్క్‌షీట్ మరియు బ్యాంక్ పాస్‌బుక్",
+            "plainExplanation": "మీరు చివరగా పాస్ అయిన పరీక్ష మార్క్‌షీట్ మరియు IFSC కోడ్ ఉన్న బ్యాంక్ పాస్‌బుక్ మొదటి పేజీ.",
+            "whereToGet": "మార్క్‌షీట్ స్కూల్/కాలేజీలో మరియు పాస్‌బుక్ మీ బ్యాంక్ బ్రాంచ్‌లో."
+          },
+          "ta-IN": {
+            "name": "முந்தைய ஆண்டு மதிப்பெண் பட்டியல் & வங்கி பாஸ்புக்",
+            "plainExplanation": "கடந்த தேர்வின் மதிப்பெண் பட்டியல் மற்றும் IFSC குறியீடு கொண்ட வங்கி பாஸ்புக்கின் முதல் பக்கம்.",
+            "whereToGet": "மதிப்பெண் பட்டியல் பள்ளி/கல்லூரியில் மற்றும் பாஸ்புக் உங்கள் வங்கிக் கிளையில்."
+          },
+          "kn-IN": {
+            "name": "ಹಿಂದಿನ ವರ್ಷದ ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "plainExplanation": "ಹಿಂದಿನ ತರಗತಿಯ ಅಂಕಪಟ್ಟಿ ಮತ್ತು IFSC ಕೋಡ್ ಇರುವ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಮೊದಲ ಪುಟ.",
+            "whereToGet": "ಅಂಕಪಟ್ಟಿ ಶಾಲೆ/ಕಾಲೇಜಿನಿಂದ ಮತ್ತು ಪಾಸ್‌ಬುಕ್ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆಯಿಂದ."
+          }
+        }
+      }
+    ],
+    "sourceType": "government",
+    "provider": "Central Govt (NSP)"
+  },
+  {
+    "id": "nsp-post-matric-st",
+    "name": "NSP Post-Matric Scholarship for ST Students",
+    "level": "Central Government",
+    "states": [
+      "ALL"
+    ],
+    "classes": [
+      "11th",
+      "12th",
+      "diploma",
+      "degree",
+      "btech",
+      "pg"
+    ],
+    "categories": [
+      "ST"
+    ],
+    "maxIncome": 250000,
+    "benefit": "Compulsory tuition fee reimbursement plus monthly hostel or day-scholar allowance up to Rs 1,200 per month via DBT.",
+    "i18n": {
+      "hi-IN": {
+        "name": "NSP पोस्ट-मैट्रिक छात्रवृत्ति (अनुसूचित जनजाति / ST छात्रों के लिए)",
+        "level": "केंद्र सरकार",
+        "benefit": "ट्यूशन फीस की पूरी भरपाई और DBT के जरिए ₹1,200 प्रति माह तक हॉस्टल या डे-स्कॉलर भत्ता।",
+        "provider": "केंद्र सरकार (NSP)"
+      },
+      "te-IN": {
+        "name": "NSP పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (ST విద్యార్థుల కోసం)",
+        "level": "కేంద్ర ప్రభుత్వం",
+        "benefit": "ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్ మరియు DBT ద్వారా నెలకు ₹1,200 వరకు హాస్టల్ లేదా డే-స్కాలర్ భృతి.",
+        "provider": "కేంద్ర ప్రభుత్వం (NSP)"
+      },
+      "ta-IN": {
+        "name": "NSP போஸ்ட்-மெட்ரிக் உதவித்தொகை (ST மாணவர்களுக்கு)",
+        "level": "மத்திய அரசு",
+        "benefit": "கட்டாயக் கல்விக்கட்டணத் திரும்பப்பெறுதலுடன் DBT மூலம் மாதம் ₹1,200 வரை விடுதி அல்லது மாணவர் உதவித்தொகை.",
+        "provider": "மத்திய அரசு (NSP)"
+      },
+      "kn-IN": {
+        "name": "NSP ಪೋಸ್ಟ್-ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ (ST ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ)",
+        "level": "ಕೇಂದ್ರ ಸರ್ಕಾರ",
+        "benefit": "ಬೋಧನಾ ಶುಲ್ಕ ಮರುಪಾವತಿ ಮತ್ತು DBT ಮೂಲಕ ತಿಂಗಳಿಗೆ ₹1,200 ವರೆಗೆ ಹಾಸ್ಟೆಲ್ ಅಥವಾ ವಿದ್ಯಾರ್ಥಿ ಭತ್ಯೆ.",
+        "provider": "ಕೇಂದ್ರ ಸರ್ಕಾರ (NSP)"
+      }
+    },
+    "documents": [
+      {
+        "name": "Aadhaar Card (DBT Seeded Bank Account)",
+        "plainExplanation": "Your Aadhaar card linked to your own bank account for direct government transfer.",
+        "whereToGet": "Bank branch (submit Aadhaar seeding / NPCI mapper form) or Post Office IPPB account.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार कार्ड (DBT सीडेड बैंक खाता)",
+            "plainExplanation": "सीधे सरकारी भुगतान के लिए आपके अपने बैंक खाते से जुड़ा आधार कार्ड।",
+            "whereToGet": "बैंक शाखा (आधार सीडिंग फॉर्म जमा करें) या पोस्ट ऑफिस IPPB खाता।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ కార్డు (DBT సీడెడ్ బ్యాంక్ ఖాతా)",
+            "plainExplanation": "ప్రభుత్వ డబ్బులు నేరుగా జమ కావడానికి మీ బ్యాంక్ ఖాతాతో లింక్ అయిన ఆధార్ కార్డు.",
+            "whereToGet": "బ్యాంక్ బ్రాంచ్ (ఆధార్ సీడింగ్ ఫారమ్ ఇవ్వండి) లేదా పోస్ట్ ఆఫీస్ IPPB ఖాతా."
+          },
+          "ta-IN": {
+            "name": "ஆதார் அட்டை (DBT இணைக்கப்பட்ட வங்கிக் கணக்கு)",
+            "plainExplanation": "நேரடி அரசுப் பணப் பரிமாற்றத்திற்காக உங்கள் வங்கிக் கணக்குடன் இணைக்கப்பட்ட ஆதார் அட்டை.",
+            "whereToGet": "வங்கிக் கிளை (ஆதார் சீடிங் படிவம்) அல்லது தபால் நிலைய IPPB கணக்கு."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಕಾರ್ಡ್ (DBT ಸೀಡೆಡ್ ಬ್ಯಾಂಕ್ ಖಾತೆ)",
+            "plainExplanation": "ನೇರ ಸರ್ಕಾರಿ ವರ್ಗಾವಣೆಗಾಗಿ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜೋಡಿಸಲಾದ ಆಧಾರ್ ಕಾರ್ಡ್.",
+            "whereToGet": "ಬ್ಯಾಂಕ್ ಶಾಖೆ (ಆಧಾರ್ ಸೀಡಿಂಗ್ ಫಾರ್ಮ್ ನೀಡಿ) ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ IPPB ಖಾತೆ."
+          }
+        }
+      },
+      {
+        "name": "Scheduled Tribe (ST) Caste Certificate",
+        "plainExplanation": "Government certificate confirming your Scheduled Tribe status.",
+        "whereToGet": "Tehsildar / Revenue Divisional Office or Village Secretariat / CSC center.",
+        "i18n": {
+          "hi-IN": {
+            "name": "अनुसूचित जनजाति (ST) जाति प्रमाण पत्र",
+            "plainExplanation": "आपकी अनुसूचित जनजाति (ST) श्रेणी को प्रमाणित करने वाला सरकारी पत्र।",
+            "whereToGet": "तहसीलदार / SDM ऑफिस या ग्राम सचिवालय / CSC केंद्र।"
+          },
+          "te-IN": {
+            "name": "షెడ్యూల్డ్ ట్రైబ్ (ST) కుల ధృవీకరణ పత్రం",
+            "plainExplanation": "మీ ST వర్గాన్ని నిర్ధారించే ప్రభుత్వ సర్టిఫికెట్.",
+            "whereToGet": "తహసీల్దార్ / RDO ఆఫీసు లేదా గ్రామ సచివాలయం / మీసేవ కేంద్రం."
+          },
+          "ta-IN": {
+            "name": "பழங்குடியினர் (ST) சாதிச் சான்றிதழ்",
+            "plainExplanation": "நீங்கள் ST பிரிவைச் சேர்ந்தவர் என்பதை உறுதிப்படுத்தும் அரசு சான்றிதழ்.",
+            "whereToGet": "கோட்டாட்சியர் (RDO) / தாலுகா அலுவலகம் அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ಪರಿಶಿಷ್ಟ ಪಂಗಡ (ST) ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ನಿಮ್ಮ ST ವರ್ಗವನ್ನು ದೃಢೀಕರಿಸುವ ಸರ್ಕಾರಿ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ / ಉಪವಿಭಾಗಾಧಿಕಾರಿ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Annual Family Income Certificate",
+        "plainExplanation": "Certificate showing yearly household income is Rs 2.5 lakh or below.",
+        "whereToGet": "Tehsildar (MRO) office or state e-District / MeeSeva portal.",
+        "i18n": {
+          "hi-IN": {
+            "name": "सालाना परिवार आय प्रमाण पत्र",
+            "plainExplanation": "प्रमाण पत्र जो दिखाता है कि परिवार की सालाना आय ₹2.5 लाख या उससे कम है।",
+            "whereToGet": "तहसीलदार ऑफिस या राज्य ई-डिस्ट्रिक्ट / जन सेवा केंद्र।"
+          },
+          "te-IN": {
+            "name": "వార్షిక కుటుంబ ఆదాయ ధృవీకరణ పత్రం",
+            "plainExplanation": "కుటుంబ వార్షిక ఆదాయం ₹2.5 లక్షలు లేదా అంతకంటే తక్కువ అని చూపే సర్టిఫికెట్.",
+            "whereToGet": "తహసీల్దార్ (MRO) ఆఫీసు లేదా మీసేవ / గ్రామ సచివాలయం."
+          },
+          "ta-IN": {
+            "name": "ஆண்டு குடும்ப வருமானச் சான்றிதழ்",
+            "plainExplanation": "குடும்ப ஆண்டு வருமானம் ₹2.5 லட்சம் அல்லது அதற்கும் குறைவாக உள்ளதைக் காட்டும் சான்றிதழ்.",
+            "whereToGet": "தாலுகா அலுவலகம் அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ವಾರ್ಷಿಕ ಕುಟುಂಬ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹2.5 ಲಕ್ಷ ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಇದೆ ಎಂದು ತೋರಿಸುವ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Bonafide & Fee Receipt",
+        "plainExplanation": "Proof from your college or school that you are enrolled and paid admission fees.",
+        "whereToGet": "School Principal or College Principal / Accounts Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "बोनाफाइड और फीस रसीद",
+            "plainExplanation": "स्कूल या कॉलेज से प्रमाण कि आपका दाखिला हो चुका है और फीस जमा हुई है।",
+            "whereToGet": "स्कूल प्रिंसिपल या कॉलेज अकाउंट्स ऑफिस।"
+          },
+          "te-IN": {
+            "name": "బోనఫైడ్ మరియు ఫీజు రసీదు",
+            "plainExplanation": "మీరు కాలేజీ లేదా స్కూల్‌లో చేరి ఫీజు కట్టారని తెలిపే రసీదు మరియు ధృవీకరణ పత్రం.",
+            "whereToGet": "స్కూల్ ప్రిన్సిపాల్ లేదా కాలేజీ అకౌంట్స్ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "போனஃபைட் & கட்டண ரசீது",
+            "plainExplanation": "நீங்கள் கல்லூரி அல்லது பள்ளியில் சேர்ந்து கட்டணம் செலுத்தியதற்கான சான்று.",
+            "whereToGet": "பள்ளி முதல்வர் அல்லது கல்லூரி கணக்கு அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಬೋನಫೈಡ್ ಮತ್ತು ಶುಲ್ಕ ರಸೀದಿ",
+            "plainExplanation": "ನೀವು ಶಾಲೆ/ಕಾಲೇಜಿನಲ್ಲಿ ದಾಖಲಾಗಿ ಶುಲ್ಕ ಪಾವತಿಸಿದ್ದೀರಿ ಎಂಬುದಕ್ಕೆ ಪುರಾವೆ.",
+            "whereToGet": "ಶಾಲಾ ಪ್ರಾಂಶುಪಾಲರು ಅಥವಾ ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      }
+    ],
+    "sourceType": "government",
+    "provider": "Central Govt (NSP)"
+  },
+  {
+    "id": "pm-yasasvi-post-matric-obc",
+    "name": "PM-YASASVI / NSP Post-Matric Scholarship for OBC, EBC & DNT",
+    "level": "Central Government",
+    "states": [
+      "ALL"
+    ],
+    "classes": [
+      "11th",
+      "12th",
+      "diploma",
+      "degree",
+      "btech",
+      "pg"
+    ],
+    "categories": [
+      "OBC",
+      "BC"
+    ],
+    "maxIncome": 250000,
+    "benefit": "Rs 5,000 to Rs 20,000 per year academic allowance plus tuition fee support depending on your course group.",
+    "i18n": {
+      "hi-IN": {
+        "name": "PM-YASASVI / NSP पोस्ट-मैट्रिक छात्रवृत्ति (OBC, EBC और DNT)",
+        "level": "केंद्र सरकार",
+        "benefit": "आपके कोर्स के अनुसार हर साल ₹5,000 से ₹20,000 तक पढ़ाई भत्ता और ट्यूशन फीस सहायता।",
+        "provider": "केंद्र सरकार (NSP)"
+      },
+      "te-IN": {
+        "name": "PM-YASASVI / NSP పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (OBC, BC విద్యార్థుల కోసం)",
+        "level": "కేంద్ర ప్రభుత్వం",
+        "benefit": "మీ కోర్సును బట్టి సంవత్సరానికి ₹5,000 నుండి ₹20,000 వరకు విద్యా భృతి మరియు ఫీజు సహాయం.",
+        "provider": "కేంద్ర ప్రభుత్వం (NSP)"
+      },
+      "ta-IN": {
+        "name": "PM-YASASVI / NSP போஸ்ட்-மெட்ரிக் உதவித்தொகை (OBC, BC மாணவர்களுக்கு)",
+        "level": "மத்திய அரசு",
+        "benefit": "உங்கள் படிப்பைப் பொறுத்து ஆண்டுக்கு ₹5,000 முதல் ₹20,000 வரை கல்வி உதவித்தொகை மற்றும் கட்டண உதவி.",
+        "provider": "மத்திய அரசு (NSP)"
+      },
+      "kn-IN": {
+        "name": "PM-YASASVI / NSP ಪೋಸ್ಟ್-ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ (OBC, BC ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ)",
+        "level": "ಕೇಂದ್ರ ಸರ್ಕಾರ",
+        "benefit": "ನಿಮ್ಮ ಕೋರ್ಸ್ ಆಧಾರದ ಮೇಲೆ ವರ್ಷಕ್ಕೆ ₹5,000 ರಿಂದ ₹20,000 ವರೆಗೆ ಶೈಕ್ಷಣಿಕ ಭತ್ಯೆ ಮತ್ತು ಶುಲ್ಕ ನೆರವು.",
+        "provider": "ಕೇಂದ್ರ ಸರ್ಕಾರ (NSP)"
+      }
+    },
+    "documents": [
+      {
+        "name": "OBC / BC Non-Creamy Layer Certificate",
+        "plainExplanation": "Official certificate confirming you belong to OBC/BC category.",
+        "whereToGet": "Tehsildar office, Village Secretariat, or CSC / e-District center.",
+        "i18n": {
+          "hi-IN": {
+            "name": "OBC / BC नॉन-क्रीमी लेयर प्रमाण पत्र",
+            "plainExplanation": "सरकारी प्रमाण पत्र जो पुष्टि करता है कि आप OBC या BC वर्ग से हैं।",
+            "whereToGet": "तहसीलदार ऑफिस, ग्राम सचिवालय या CSC / ई-डिस्ट्रिक्ट केंद्र।"
+          },
+          "te-IN": {
+            "name": "OBC / BC నాన్-క్రీమీ లేయర్ సర్టిఫికెట్",
+            "plainExplanation": "మీరు OBC లేదా BC వర్గానికి చెందినవారని నిర్ధారించే ప్రభుత్వ పత్రం.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు, గ్రామ సచివాలయం లేదా మీసేవ కేంద్రం."
+          },
+          "ta-IN": {
+            "name": "OBC / BC சாதிச் சான்றிதழ்",
+            "plainExplanation": "நீங்கள் OBC அல்லது BC பிரிவைச் சேர்ந்தவர் என்பதை உறுதிப்படுத்தும் அரசு சான்றிதழ்.",
+            "whereToGet": "தாலுகா அலுவலகம், VAO அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "OBC / BC ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ನೀವು OBC ಅಥವಾ BC ವರ್ಗಕ್ಕೆ ಸೇರಿದವರು ಎಂದು ದೃಢೀಕರಿಸುವ ಸರ್ಕಾರಿ ದಾಖಲೆ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ, ನಾಡಕಚೇರಿ ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರ."
+          }
+        }
+      },
+      {
+        "name": "Family Income Certificate",
+        "plainExplanation": "Proof that total family income from all sources is up to Rs 2.5 lakh per year.",
+        "whereToGet": "Tehsildar (MRO) office or Village Secretariat.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार का आय प्रमाण पत्र",
+            "plainExplanation": "प्रमाण कि परिवार की कुल सालाना आय ₹2.5 लाख तक है।",
+            "whereToGet": "तहसीलदार ऑफिस या ग्राम सचिवालय।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ ధృవీకరణ పత్రం",
+            "plainExplanation": "కుటుంబ మొత్తం సంవత్సర ఆదాయం ₹2.5 లక్షల వరకు ఉందని చూపే పత్రం.",
+            "whereToGet": "తహసీల్దార్ (MRO) ఆఫీసు లేదా గ్రామ సచివాలయం."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்றிதழ்",
+            "plainExplanation": "குடும்ப ஆண்டு வருமானம் ₹2.5 லட்சத்திற்குள் உள்ளது என்பதற்கான சான்று.",
+            "whereToGet": "தாலுகா அலுவலகம் அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬದ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಕುಟುಂಬದ ಒಟ್ಟು ವಾರ್ಷಿಕ ಆದಾಯ ₹2.5 ಲಕ್ಷದೊಳಗಿದೆ ಎಂಬುದಕ್ಕೆ ದಾಖಲೆ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Bonafide Certificate & Last Exam Marksheet",
+        "plainExplanation": "Confirmation of current class enrollment and proof of passing your previous exam.",
+        "whereToGet": "Your School Principal or College Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "बोनाफाइड प्रमाण पत्र और पिछली मार्कशीट",
+            "plainExplanation": "वर्तमान कक्षा में दाखिले का प्रमाण और पिछली परीक्षा पास करने की मार्कशीट।",
+            "whereToGet": "आपके स्कूल के प्रिंसिपल या कॉलेज ऑफिस से।"
+          },
+          "te-IN": {
+            "name": "బోనఫైడ్ సర్టిఫికెట్ మరియు గత మార్క్‌షీట్",
+            "plainExplanation": "ప్రస్తుత తరగతిలో చదువుతున్నట్లు ధృవీకరణ మరియు గత పరీక్ష పాస్ అయిన మార్క్‌షీట్.",
+            "whereToGet": "మీ స్కూల్ ప్రిన్సిపాల్ లేదా కాలేజీ ఆఫీసులో."
+          },
+          "ta-IN": {
+            "name": "போனஃபைட் சான்றிதழ் & முந்தைய மதிப்பெண் பட்டியல்",
+            "plainExplanation": "தற்போதைய வகுப்புச் சேர்க்கை உறுதிப்படுத்தல் மற்றும் முந்தைய தேர்வு மதிப்பெண் பட்டியல்.",
+            "whereToGet": "உங்கள் பள்ளி முதல்வர் அல்லது கல்லூரி அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಬೋನಫೈಡ್ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಹಿಂದಿನ ಅಂಕಪಟ್ಟಿ",
+            "plainExplanation": "ಪ್ರಸ್ತುತ ತರಗತಿಯಲ್ಲಿ ದಾಖಲಾತಿ ದೃಢೀಕರಣ ಮತ್ತು ಹಿಂದಿನ ಪರೀಕ್ಷೆ ಪಾಸಾದ ಅಂಕಪಟ್ಟಿ.",
+            "whereToGet": "ನಿಮ್ಮ ಶಾಲಾ ಪ್ರಾಂಶುಪಾಲರು ಅಥವಾ ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar-Seeded Bank Passbook",
+        "plainExplanation": "Bank account in the student's own name linked with Aadhaar for DBT payment.",
+        "whereToGet": "Your Bank branch or nearest India Post Payments Bank.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार से जुड़ा बैंक पासबुक",
+            "plainExplanation": "DBT पेमेंट के लिए छात्र के अपने नाम से आधार-लिंक्ड बैंक खाता।",
+            "whereToGet": "आपकी बैंक शाखा या नजदीकी इंडिया पोस्ट पेमेंट्स बैंक।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ సీడెడ్ బ్యాంక్ పాస్‌బుక్",
+            "plainExplanation": "DBT డబ్బుల కోసం విద్యార్థి పేరుపై ఆధార్ లింక్ అయిన బ్యాంక్ ఖాతా.",
+            "whereToGet": "మీ బ్యాంక్ బ్రాంచ్ లేదా సమీప ఇండియా పోస్ట్ పేమెంట్స్ బ్యాంక్."
+          },
+          "ta-IN": {
+            "name": "ஆதார் இணைக்கப்பட்ட வங்கி பாஸ்புக்",
+            "plainExplanation": "DBT பணம் பெற மாணவரின் பெயரில் ஆதாருடன் இணைக்கப்பட்ட வங்கிக் கணக்கு.",
+            "whereToGet": "உங்கள் வங்கிக் கிளை அல்லது அருகிலுள்ள தபால் நிலைய வங்கி."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಜೋಡಿಸಿದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "plainExplanation": "DBT ಹಣಕ್ಕಾಗಿ ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರಿನಲ್ಲಿ ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಖಾತೆ.",
+            "whereToGet": "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ ಅಥವಾ ಹತ್ತಿರದ ಇಂಡಿಯಾ ಪೋಸ್ಟ್ ಪೇಮೆಂಟ್ಸ್ ಬ್ಯಾಂಕ್."
+          }
+        }
+      }
+    ],
+    "sourceType": "government",
+    "provider": "Central Govt (NSP)"
+  },
+  {
+    "id": "nmms",
+    "name": "National Means-cum-Merit Scholarship (NMMS)",
+    "level": "Central Government",
+    "states": [
+      "ALL"
+    ],
+    "classes": [
+      "9th",
+      "10th",
+      "11th",
+      "12th"
+    ],
+    "categories": [
+      "SC",
+      "ST",
+      "OBC",
+      "BC",
+      "EWS",
+      "General",
+      "Minority"
+    ],
+    "maxIncome": 350000,
+    "benefit": "Rs 12,000 per year (Rs 1,000 every month) from Class 9 to Class 12 for students studying in government or aided schools.",
+    "i18n": {
+      "hi-IN": {
+        "name": "राष्ट्रीय आय एवं योग्यता आधारित छात्रवृत्ति (NMMS)",
+        "level": "केंद्र सरकार",
+        "benefit": "सरकारी या सहायता प्राप्त स्कूलों में कक्षा 9 से 12 तक हर साल ₹12,000 (₹1,000 प्रति माह)।",
+        "provider": "केंद्र सरकार (NSP)"
+      },
+      "te-IN": {
+        "name": "నేషనల్ మీన్స్-కమ్-మెరిట్ స్కాలర్‌షిప్ (NMMS)",
+        "level": "కేంద్ర ప్రభుత్వం",
+        "benefit": "ప్రభుత్వ లేదా ఎయిడెడ్ స్కూళ్లలో 9 నుండి 12వ తరగతి వరకు ఏటా ₹12,000 (నెలకు ₹1,000).",
+        "provider": "కేంద్ర ప్రభుత్వం (NSP)"
+      },
+      "ta-IN": {
+        "name": "தேசிய வருவாய் வழி மற்றும் தகுதி உதவித்தொகை (NMMS)",
+        "level": "மத்திய அரசு",
+        "benefit": "அரசு மற்றும் அரசு உதவி பெறும் பள்ளிகளில் 9 முதல் 12ஆம் வகுப்பு வரை ஆண்டுக்கு ₹12,000 (மாதம் ₹1,000).",
+        "provider": "மத்திய அரசு (NSP)"
+      },
+      "kn-IN": {
+        "name": "ರಾಷ್ಟ್ರೀಯ ಆದಾಯ ಮತ್ತು ಅರ್ಹತಾ ವಿದ್ಯಾರ್ಥಿವೇತನ (NMMS)",
+        "level": "ಕೇಂದ್ರ ಸರ್ಕಾರ",
+        "benefit": "ಸರ್ಕಾರಿ ಅಥವಾ ಅನುದಾನಿತ ಶಾಲೆಗಳಲ್ಲಿ 9 ರಿಂದ 12ನೇ ತರಗತಿಯವರೆಗೆ ವರ್ಷಕ್ಕೆ ₹12,000 (ತಿಂಗಳಿಗೆ ₹1,000).",
+        "provider": "ಕೇಂದ್ರ ಸರ್ಕಾರ (NSP)"
+      }
+    },
+    "documents": [
+      {
+        "name": "NMMS Exam Selection / State Merit Proof",
+        "plainExplanation": "Scorecard or roll number showing you passed the state-level NMMS Class 8 exam.",
+        "whereToGet": "Your Government/Aided School Headmaster or State SCERT/Education Department website.",
+        "i18n": {
+          "hi-IN": {
+            "name": "NMMS परीक्षा चयन / मेरिट प्रमाण",
+            "plainExplanation": "स्कोरकार्ड या रोल नंबर जो दिखाता है कि आपने कक्षा 8 की NMMS परीक्षा पास की है।",
+            "whereToGet": "आपके स्कूल के हेडमास्टर या राज्य शिक्षा विभाग की वेबसाइट से।"
+          },
+          "te-IN": {
+            "name": "NMMS పరీక్ష ఎంపిక / మెరిట్ పత్రం",
+            "plainExplanation": "మీరు 8వ తరగతి రాష్ట్ర స్థాయి NMMS పరీక్ష పాస్ అయినట్లు చూపే స్కోర్‌కార్డ్ లేదా రోల్ నంబర్.",
+            "whereToGet": "మీ స్కూల్ హెడ్‌మాస్టర్ లేదా రాష్ట్ర SCERT వెబ్‌సైట్ నుండి."
+          },
+          "ta-IN": {
+            "name": "NMMS தேர்வுத் தகுதி / மதிப்பெண் சான்று",
+            "plainExplanation": "நீங்கள் 8ஆம் வகுப்பு NMMS தேர்வில் தேர்ச்சி பெற்றதைக் காட்டும் மதிப்பெண் அட்டை.",
+            "whereToGet": "உங்கள் பள்ளித் தலைமை ஆசிரியர் அல்லது மாநில கல்வித் துறை இணையதளம்."
+          },
+          "kn-IN": {
+            "name": "NMMS ಪರೀಕ್ಷೆ ಆಯ್ಕೆ / ಮೆರಿಟ್ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ನೀವು 8ನೇ ತರಗತಿಯ NMMS ಪರೀಕ್ಷೆಯಲ್ಲಿ ತೇರ್ಗಡೆಯಾಗಿರುವುದನ್ನು ತೋರಿಸುವ ಅಂಕಪಟ್ಟಿ.",
+            "whereToGet": "ನಿಮ್ಮ ಶಾಲಾ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು ಅಥವಾ ರಾಜ್ಯ ಶಿಕ್ಷಣ ಇಲಾಖೆ ವೆಬ್‌ಸೈಟ್."
+          }
+        }
+      },
+      {
+        "name": "Family Income Certificate",
+        "plainExplanation": "Official document proving parents' yearly income is Rs 3.5 lakh or less.",
+        "whereToGet": "Tehsildar office, Village Secretariat, or CSC center.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार का आय प्रमाण पत्र",
+            "plainExplanation": "सरकारी कागज जो साबित करता है कि माता-पिता की सालाना आय ₹3.5 लाख या उससे कम है।",
+            "whereToGet": "तहसीलदार ऑफिस, ग्राम सचिवालय या CSC केंद्र।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ ధృవీకరణ పత్రం",
+            "plainExplanation": "తల్లిదండ్రుల వార్షిక ఆదాయం ₹3.5 లక్షలు లేదా తక్కువ ఉందని చూపే ప్రభుత్వ పత్రం.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు, గ్రామ సచివాలయం లేదా మీసేవ కేంద్రం."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்றிதழ்",
+            "plainExplanation": "பெற்றோரின் ஆண்டு வருமானம் ₹3.5 லட்சம் அல்லது அதற்கும் குறைவாக உள்ளதற்கான அரசு ஆவணம்.",
+            "whereToGet": "தாலுகா அலுவலகம் அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬದ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಪೋಷಕರ ವಾರ್ಷಿಕ ಆದಾಯ ₹3.5 ಲಕ್ಷ ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಇದೆ ಎಂದು ಸಾಬೀತುಪಡಿಸುವ ದಾಖಲೆ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Bonafide Student Certificate (Govt/Aided School)",
+        "plainExplanation": "Letter from your school confirming regular attendance in Class 9, 10, 11, or 12.",
+        "whereToGet": "Your School Principal / Headmaster.",
+        "i18n": {
+          "hi-IN": {
+            "name": "स्कूल बोनाफाइड प्रमाण पत्र (सरकारी/सहायता प्राप्त स्कूल)",
+            "plainExplanation": "आपके स्कूल का पत्र जो कक्षा 9 से 12 में नियमित पढ़ाई की पुष्टि करता है।",
+            "whereToGet": "आपके स्कूल के प्रिंसिपल / हेडमास्टर।"
+          },
+          "te-IN": {
+            "name": "స్కూల్ బోనఫైడ్ సర్టిఫికెట్ (ప్రభుత్వ/ఎయిడెడ్ స్కూల్)",
+            "plainExplanation": "మీరు 9, 10, 11 లేదా 12వ తరగతి క్రమంగా చదువుతున్నట్లు స్కూల్ ఇచ్చే లేఖ.",
+            "whereToGet": "మీ స్కూల్ ప్రిన్సిపాల్ / హెడ్‌మాస్టర్."
+          },
+          "ta-IN": {
+            "name": "பள்ளி போனஃபைட் சான்றிதழ் (அரசு/உதவி பெறும் பள்ளி)",
+            "plainExplanation": "9 முதல் 12ஆம் வகுப்பில் தொடர்ந்து படிப்பதை உறுதிப்படுத்தும் பள்ளிச் சான்றிதழ்.",
+            "whereToGet": "உங்கள் பள்ளி முதல்வர் / தலைமை ஆசிரியர்."
+          },
+          "kn-IN": {
+            "name": "ಶಾಲಾ ಬೋನಫೈಡ್ ಪ್ರಮಾಣಪತ್ರ (ಸರ್ಕಾರಿ/ಅನುದಾನಿತ ಶಾಲೆ)",
+            "plainExplanation": "9 ರಿಂದ 12ನೇ ತರಗತಿಯಲ್ಲಿ ನಿಯಮಿತ ಹಾಜರಾತಿ ಇರುವುದನ್ನು ದೃಢೀಕರಿಸುವ ಶಾಲಾ ಪತ್ರ.",
+            "whereToGet": "ನಿಮ್ಮ ಶಾಲಾ ಪ್ರಾಂಶುಪಾಲರು / ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar Card & Bank Passbook",
+        "plainExplanation": "Student's Aadhaar and Aadhaar-seeded bank account to receive Rs 1,000 monthly.",
+        "whereToGet": "Aadhaar center and your Bank branch for DBT Aadhaar seeding.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार कार्ड और बैंक पासबुक",
+            "plainExplanation": "हर महीने ₹1,000 पाने के लिए छात्र का आधार और आधार-सीडेड बैंक खाता।",
+            "whereToGet": "आधार केंद्र और DBT सीडिंग के लिए आपकी बैंक शाखा।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ కార్డు మరియు బ్యాంక్ పాస్‌బుక్",
+            "plainExplanation": "నెలకు ₹1,000 పొందడానికి విద్యార్థి ఆధార్ మరియు ఆధార్ సీడెడ్ బ్యాంక్ ఖాతా.",
+            "whereToGet": "ఆధార్ కేంద్రం మరియు DBT సీడింగ్ కోసం మీ బ్యాంక్ బ్రాంచ్."
+          },
+          "ta-IN": {
+            "name": "ஆதார் அட்டை & வங்கி பாஸ்புக்",
+            "plainExplanation": "மாதம் ₹1,000 பெற மாணவரின் ஆதார் மற்றும் ஆதார் இணைக்கப்பட்ட வங்கிக் கணக்கு.",
+            "whereToGet": "ஆதார் மையம் மற்றும் DBT சீடிங்கிற்கான உங்கள் வங்கிக் கிளை."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "plainExplanation": "ತಿಂಗಳಿಗೆ ₹1,000 ಪಡೆಯಲು ವಿದ್ಯಾರ್ಥಿಯ ಆಧಾರ್ ಮತ್ತು ಆಧಾರ್ ಜೋಡಿಸಿದ ಬ್ಯಾಂಕ್ ಖಾತೆ.",
+            "whereToGet": "ಆಧಾರ್ ಕೇಂದ್ರ ಮತ್ತು DBT ಸೀಡಿಂಗ್‌ಗಾಗಿ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ."
+          }
+        }
+      }
+    ],
+    "sourceType": "government",
+    "provider": "Central Govt (NSP)"
+  },
+  {
+    "id": "csss-college-university",
+    "name": "Central Sector Scheme of Scholarships (CSSS) for College Students",
+    "level": "Central Government",
+    "states": [
+      "ALL"
+    ],
+    "classes": [
+      "degree",
+      "btech",
+      "pg"
+    ],
+    "categories": [
+      "SC",
+      "ST",
+      "OBC",
+      "BC",
+      "EWS",
+      "General",
+      "Minority"
+    ],
+    "maxIncome": 450000,
+    "benefit": "Rs 12,000 per year for the first 3 years of graduation and Rs 20,000 per year for 4th/5th year and post-graduation.",
+    "i18n": {
+      "hi-IN": {
+        "name": "केंद्रीय क्षेत्र कॉलेज छात्रवृत्ति योजना (CSSS)",
+        "level": "केंद्र सरकार",
+        "benefit": "ग्रेजुएशन के पहले 3 साल ₹12,000 प्रति वर्ष और 4वें/5वें वर्ष व PG में ₹20,000 प्रति वर्ष।",
+        "provider": "केंद्र सरकार (NSP)"
+      },
+      "te-IN": {
+        "name": "సెంట్రల్ సెక్టార్ కాలేజీ స్కాలర్‌షిప్ స్కీమ్ (CSSS)",
+        "level": "కేంద్ర ప్రభుత్వం",
+        "benefit": "డిగ్రీ మొదటి 3 ఏళ్ళు ఏటా ₹12,000 మరియు 4వ/5వ ఏడాది లేదా పీజీకి ఏటా ₹20,000.",
+        "provider": "కేంద్ర ప్రభుత్వం (NSP)"
+      },
+      "ta-IN": {
+        "name": "மத்தியத் துறை கல்லூரி உதவித்தொகைத் திட்டம் (CSSS)",
+        "level": "மத்திய அரசு",
+        "benefit": "பட்டப்படிப்பு முதல் 3 ஆண்டுகளுக்கு ஆண்டுக்கு ₹12,000 மற்றும் 4/5ஆம் ஆண்டு, முதுகலைக்கு ₹20,000.",
+        "provider": "மத்திய அரசு (NSP)"
+      },
+      "kn-IN": {
+        "name": "ಕೇಂದ್ರ ವಲಯ ಕಾಲೇಜು ವಿದ್ಯಾರ್ಥಿವೇತನ ಯೋಜನೆ (CSSS)",
+        "level": "ಕೇಂದ್ರ ಸರ್ಕಾರ",
+        "benefit": "ಪದವಿಯ ಮೊದಲ 3 ವರ್ಷ ವರ್ಷಕ್ಕೆ ₹12,000 ಮತ್ತು 4ನೇ/5ನೇ ವರ್ಷ ಹಾಗೂ ಪಿಜಿಗೆ ವರ್ಷಕ್ಕೆ ₹20,000.",
+        "provider": "ಕೇಂದ್ರ ಸರ್ಕಾರ (NSP)"
+      }
+    },
+    "documents": [
+      {
+        "name": "Class 12 Board Marksheet (Top 20 Percentile)",
+        "plainExplanation": "Your 12th board certificate showing high marks (above 80th percentile in your state board).",
+        "whereToGet": "Your 12th School / Junior College or DigiLocker.",
+        "i18n": {
+          "hi-IN": {
+            "name": "12वीं बोर्ड मार्कशीट (टॉप 20 परसेंटाइल)",
+            "plainExplanation": "आपकी 12वीं की मार्कशीट जिसमें राज्य बोर्ड में 80 परसेंटाइल से अधिक अंक हों।",
+            "whereToGet": "आपका 12वीं का स्कूल / जूनियर कॉलेज या डिजिलॉकर।"
+          },
+          "te-IN": {
+            "name": "12వ తరగతి మార్క్‌షీట్ (టాప్ 20 పర్సెంటైల్)",
+            "plainExplanation": "మీ రాష్ట్ర బోర్డులో 80వ పర్సెంటైల్ పైన మార్కులు ఉన్నట్లు చూపే ఇంటర్ మార్క్‌షీట్.",
+            "whereToGet": "మీ జూనియర్ కాలేజీ లేదా డిజీలాకర్ నుండి."
+          },
+          "ta-IN": {
+            "name": "12ஆம் வகுப்பு மதிப்பெண் பட்டியல் (முதல் 20% மதிப்பெண்)",
+            "plainExplanation": "மாநிலத் தேர்வில் 80%க்கும் மேல் தகுதி மதிப்பெண் பெற்றதைக் காட்டும் 12ஆம் வகுப்புச் சான்றிதழ்.",
+            "whereToGet": "உங்கள் பள்ளி அல்லது டிஜிலாக்கர் (DigiLocker)."
+          },
+          "kn-IN": {
+            "name": "12ನೇ ತರಗತಿ / ಪಿಯುಸಿ ಅಂಕಪಟ್ಟಿ (ಟಾಪ್ 20 ಪರ್ಸೆಂಟೈಲ್)",
+            "plainExplanation": "ರಾಜ್ಯ ಬೋರ್ಡ್‌ನಲ್ಲಿ 80 ಪರ್ಸೆಂಟೈಲ್‌ಗಿಂತ ಹೆಚ್ಚು ಅಂಕಗಳನ್ನು ತೋರಿಸುವ ಪಿಯುಸಿ ಅಂಕಪಟ್ಟಿ.",
+            "whereToGet": "ನಿಮ್ಮ ಪಿಯು ಕಾಲೇಜು ಅಥವಾ ಡಿಜಿಲಾಕರ್ (DigiLocker)."
+          }
+        }
+      },
+      {
+        "name": "Parental Income Certificate",
+        "plainExplanation": "Official proof that total family income is below Rs 4.5 lakh per year.",
+        "whereToGet": "Tehsildar office, Village Secretariat, or e-District center.",
+        "i18n": {
+          "hi-IN": {
+            "name": "माता-पिता का आय प्रमाण पत्र",
+            "plainExplanation": "सरकारी प्रमाण कि परिवार की कुल सालाना आय ₹4.5 लाख से कम है।",
+            "whereToGet": "तहसीलदार ऑफिस, ग्राम सचिवालय या ई-डिस्ट्रिक्ट केंद्र।"
+          },
+          "te-IN": {
+            "name": "తల్లిదండ్రుల ఆదాయ ధృవీకరణ పత్రం",
+            "plainExplanation": "కుటుంబ మొత్తం వార్షిక ఆదాయం ₹4.5 లక్షల లోపు ఉందని చూపే ప్రభుత్వ పత్రం.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు, గ్రామ సచివాలయం లేదా మీసేవ కేంద్రం."
+          },
+          "ta-IN": {
+            "name": "பெற்றோர் வருமானச் சான்றிதழ்",
+            "plainExplanation": "குடும்ப ஆண்டு வருமானம் ₹4.5 லட்சத்திற்குள் உள்ளது என்பதைக் காட்டும் அரசு ஆவணம்.",
+            "whereToGet": "தாலுகா அலுவலகம் அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ಪೋಷಕರ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಒಟ್ಟು ಕುಟುಂಬ ಆದಾಯ ವರ್ಷಕ್ಕೆ ₹4.5 ಲಕ್ಷದೊಳಗಿದೆ ಎಂದು ತೋರಿಸುವ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "College Bonafide Certificate",
+        "plainExplanation": "Signed letter proving regular full-time admission in a recognized college or university.",
+        "whereToGet": "Your College Principal or Registrar Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "कॉलेज बोनाफाइड प्रमाण पत्र",
+            "plainExplanation": "हस्ताक्षरित पत्र जो मान्यता प्राप्त कॉलेज या विश्वविद्यालय में नियमित दाखिले की पुष्टि करता है।",
+            "whereToGet": "आपके कॉलेज के प्रिंसिपल या रजिस्ट्रार ऑफिस।"
+          },
+          "te-IN": {
+            "name": "కాలేజీ బోనఫైడ్ సర్టిఫికెట్",
+            "plainExplanation": "గుర్తింపు పొందిన కాలేజీ లేదా యూనివర్సిటీలో రెగ్యులర్ విద్యార్థిగా చదువుతున్నట్లు తెలిపే లేఖ.",
+            "whereToGet": "మీ కాలేజీ ప్రిన్సిపాల్ లేదా రిజిస్ట్రార్ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "கல்லூரி போனஃபைட் சான்றிதழ்",
+            "plainExplanation": "அங்கீகரிக்கப்பட்ட கல்லூரி அல்லது பல்கலைக்கழகத்தில் முழுநேர மாணவர் என்பதைக் காட்டும் கடிதம்.",
+            "whereToGet": "உங்கள் கல்லூரி முதல்வர் அல்லது பதிவாளர் அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಕಾಲೇಜು ಬೋನಫೈಡ್ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಮಾನ್ಯತೆ ಪಡೆದ ಕಾಲೇಜು ಅಥವಾ ವಿಶ್ವವಿದ್ಯಾಲಯದಲ್ಲಿ ಪೂರ್ಣಾವಧಿ ದಾಖಲಾತಿ ದೃಢೀಕರಿಸುವ ಪತ್ರ.",
+            "whereToGet": "ನಿಮ್ಮ ಕಾಲೇಜು ಪ್ರಾಂಶುಪಾಲರು ಅಥವಾ ರಿಜಿಸ್ಟ್ರಾರ್ ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar-Linked Bank Account Details",
+        "plainExplanation": "Student's personal bank account with IFSC and Aadhaar seeding enabled.",
+        "whereToGet": "Your Bank branch (ask for NPCI/DBT Aadhaar seeding).",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार-लिंक्ड बैंक खाता विवरण",
+            "plainExplanation": "IFSC और आधार सीडिंग वाला छात्र का अपना बैंक खाता।",
+            "whereToGet": "आपकी बैंक शाखा (NPCI/DBT आधार सीडिंग करवाएं)।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ లింక్ అయిన బ్యాంక్ ఖాతా వివరాలు",
+            "plainExplanation": "IFSC కోడ్ మరియు ఆధార్ సీడింగ్ ఉన్న విద్యార్థి సొంత బ్యాంక్ ఖాతా.",
+            "whereToGet": "మీ బ్యాంక్ బ్రాంచ్ (NPCI/DBT ఆధార్ సీడింగ్ అడగండి)."
+          },
+          "ta-IN": {
+            "name": "ஆதார் இணைக்கப்பட்ட வங்கிக் கணக்கு விவரம்",
+            "plainExplanation": "IFSC மற்றும் ஆதார் சீடிங் கொண்ட மாணவரின் சொந்த வங்கிக் கணக்கு.",
+            "whereToGet": "உங்கள் வங்கிக் கிளை (NPCI/DBT ஆதார் சீடிங் கேட்கவும்)."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಜೋಡಿಸಿದ ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರಗಳು",
+            "plainExplanation": "IFSC ಮತ್ತು ಆಧಾರ್ ಸೀಡಿಂಗ್ ಹೊಂದಿರುವ ವಿದ್ಯಾರ್ಥಿಯ ಸ್ವಂತ ಬ್ಯಾಂಕ್ ಖಾತೆ.",
+            "whereToGet": "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ (NPCI/DBT ಆಧಾರ್ ಸೀಡಿಂಗ್ ಕೇಳಿ)."
+          }
+        }
+      }
+    ],
+    "sourceType": "government",
+    "provider": "Central Govt (NSP)"
+  },
+  {
+    "id": "aicte-pragati",
+    "name": "AICTE Pragati Scholarship for Girl Students",
+    "level": "Central Government (AICTE)",
+    "states": [
+      "ALL"
+    ],
+    "classes": [
+      "diploma",
+      "btech"
+    ],
+    "categories": [
+      "SC",
+      "ST",
+      "OBC",
+      "BC",
+      "EWS",
+      "General",
+      "Minority"
+    ],
+    "maxIncome": 800000,
+    "benefit": "Rs 50,000 every year for up to 4 years for girl students pursuing technical diploma or B.Tech/B.E. courses.",
+    "i18n": {
+      "hi-IN": {
+        "name": "AICTE प्रगति छात्रवृत्ति (छात्राओं के लिए)",
+        "level": "केंद्र सरकार (AICTE)",
+        "benefit": "टेक्निकल डिप्लोमा या B.Tech करने वाली छात्राओं को 4 साल तक हर साल ₹50,000।",
+        "provider": "केंद्र सरकार (AICTE / NSP)"
+      },
+      "te-IN": {
+        "name": "AICTE ప్రగతి స్కాలర్‌షిప్ (బాలికల కోసం)",
+        "level": "కేంద్ర ప్రభుత్వం (AICTE)",
+        "benefit": "టెక్నికల్ డిప్లొమా లేదా బీటెక్ చదివే విద్యార్థినులకు 4 ఏళ్ల వరకు ఏటా ₹50,000.",
+        "provider": "కేంద్ర ప్రభుత్వం (AICTE / NSP)"
+      },
+      "ta-IN": {
+        "name": "AICTE பிரகதி உதவித்தொகை (மாணவிகளுக்கு)",
+        "level": "மத்திய அரசு (AICTE)",
+        "benefit": "தொழில்நுட்ப டிப்ளமோ அல்லது பி.டெக் படிக்கும் மாணவிகளுக்கு 4 ஆண்டுகள் வரை ஆண்டுக்கு ₹50,000.",
+        "provider": "மத்திய அரசு (AICTE / NSP)"
+      },
+      "kn-IN": {
+        "name": "AICTE ಪ್ರಗತಿ ವಿದ್ಯಾರ್ಥಿವೇತನ (ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗೆ)",
+        "level": "ಕೇಂದ್ರ ಸರ್ಕಾರ (AICTE)",
+        "benefit": "ತಾಂತ್ರಿಕ ಡಿಪ್ಲೊಮಾ ಅಥವಾ ಬಿ.ಟೆಕ್ ಓದುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗೆ 4 ವರ್ಷಗಳವರೆಗೆ ವರ್ಷಕ್ಕೆ ₹50,000.",
+        "provider": "ಕೇಂದ್ರ ಸರ್ಕಾರ (AICTE / NSP)"
+      }
+    },
+    "documents": [
+      {
+        "name": "AICTE College Admission Letter & Bonafide",
+        "plainExplanation": "Proof that you took admission in an AICTE-approved Polytechnic Diploma or Engineering college.",
+        "whereToGet": "Your Polytechnic or Engineering College Admission Cell / Principal.",
+        "i18n": {
+          "hi-IN": {
+            "name": "AICTE कॉलेज एडमिशन पत्र और बोनाफाइड",
+            "plainExplanation": "प्रमाण कि आपका दाखिला AICTE मान्यता प्राप्त पॉलिटेक्निक या इंजीनियरिंग कॉलेज में हुआ है।",
+            "whereToGet": "आपके पॉलिटेक्निक या इंजीनियरिंग कॉलेज का एडमिशन सेल / प्रिंसिपल।"
+          },
+          "te-IN": {
+            "name": "AICTE కాలేజీ అడ్మిషన్ లెటర్ & బోనఫైడ్",
+            "plainExplanation": "AICTE ఆమోదిత పాలిటెక్నిక్ లేదా ఇంజనీరింగ్ కాలేజీలో అడ్మిషన్ పొందినట్లు ధృవీకరణ.",
+            "whereToGet": "మీ పాలిటెక్నిక్ లేదా ఇంజనీరింగ్ కాలేజీ అడ్మిషన్ సెల్ / ప్రిన్సిపాల్."
+          },
+          "ta-IN": {
+            "name": "AICTE கல்லூரி சேர்க்கைக் கடிதம் & போனஃபைட்",
+            "plainExplanation": "AICTE அங்கீகாரம் பெற்ற பாலிடெக்னிக் அல்லது பொறியியல் கல்லூரியில் சேர்ந்ததற்கான சான்று.",
+            "whereToGet": "உங்கள் பாலிடெக்னிக் அல்லது பொறியியல் கல்லூரி சேர்க்கைப் பிரிவு / முதல்வர்."
+          },
+          "kn-IN": {
+            "name": "AICTE ಕಾಲೇಜು ಪ್ರವೇಶ ಪತ್ರ ಮತ್ತು ಬೋನಫೈಡ್",
+            "plainExplanation": "AICTE ಅನುಮೋದಿತ ಪಾಲಿಟೆಕ್ನಿಕ್ ಅಥವಾ ಎಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜಿನಲ್ಲಿ ಪ್ರವೇಶ ಪಡೆದಿರುವುದಕ್ಕೆ ಪುರಾವೆ.",
+            "whereToGet": "ನಿಮ್ಮ ಪಾಲಿಟೆಕ್ನಿಕ್ ಅಥವಾ ಎಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜು ಪ್ರವೇಶ ವಿಭಾಗ / ಪ್ರಾಂಶುಪಾಲರು."
+          }
+        }
+      },
+      {
+        "name": "Family Income Certificate",
+        "plainExplanation": "Official paper showing family income is up to Rs 8 lakh per year.",
+        "whereToGet": "Tehsildar office, Village Secretariat, or CSC center.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार का आय प्रमाण पत्र",
+            "plainExplanation": "सरकारी कागज जो दिखाता है कि परिवार की सालाना आय ₹8 लाख तक है।",
+            "whereToGet": "तहसीलदार ऑफिस, ग्राम सचिवालय या CSC केंद्र।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ ధృవీకరణ పత్రం",
+            "plainExplanation": "కుటుంబ వార్షిక ఆదాయం ₹8 లక్షల లోపు ఉందని చూపే ప్రభుత్వ పత్రం.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు, గ్రామ సచివాలయం లేదా మీసేవ కేంద్రం."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்றிதழ்",
+            "plainExplanation": "குடும்ப ஆண்டு வருமானம் ₹8 லட்சத்திற்குள் உள்ளது என்பதைக் காட்டும் அரசு ஆவணம்.",
+            "whereToGet": "தாலுகா அலுவலகம் அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬದ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹8 ಲಕ್ಷದೊಳಗಿದೆ ಎಂದು ತೋರಿಸುವ ಸರ್ಕಾರಿ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "10th / 12th Marksheet & Tuition Fee Receipt",
+        "plainExplanation": "Your qualifying board marksheet and college fee payment receipt.",
+        "whereToGet": "Previous School for marksheet and current College Accounts Office for receipt.",
+        "i18n": {
+          "hi-IN": {
+            "name": "10वीं / 12वीं मार्कशीट और ट्यूशन फीस रसीद",
+            "plainExplanation": "आपकी पिछली बोर्ड मार्कशीट और कॉलेज की फीस रसीद।",
+            "whereToGet": "मार्कशीट पिछले स्कूल से और फीस रसीद वर्तमान कॉलेज ऑफिस से।"
+          },
+          "te-IN": {
+            "name": "10వ / 12వ మార్క్‌షీట్ మరియు ఫీజు రసీదు",
+            "plainExplanation": "మీ బోర్డు పరీక్ష మార్క్‌షీట్ మరియు కాలేజీ ఫీజు చెల్లింపు రసీదు.",
+            "whereToGet": "మార్క్‌షీట్ మునుపటి స్కూల్ నుండి మరియు రసీదు కాలేజీ అకౌంట్స్ ఆఫీసు నుండి."
+          },
+          "ta-IN": {
+            "name": "10 / 12ஆம் வகுப்பு மதிப்பெண் பட்டியல் & கட்டண ரசீது",
+            "plainExplanation": "தகுதித் தேர்வு மதிப்பெண் பட்டியல் மற்றும் கல்லூரி கட்டண ரசீது.",
+            "whereToGet": "மதிப்பெண் பட்டியல் முந்தைய பள்ளியில், ரசீது கல்லூரி கணக்கு அலுவலகத்தில்."
+          },
+          "kn-IN": {
+            "name": "10ನೇ / 12ನೇ ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಶುಲ್ಕ ರಸೀದಿ",
+            "plainExplanation": "ಹಿಂದಿನ ಬೋರ್ಡ್ ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಕಾಲೇಜು ಶುಲ್ಕ ಪಾವತಿ ರಸೀದಿ.",
+            "whereToGet": "ಅಂಕಪಟ್ಟಿ ಹಿಂದಿನ ಶಾಲೆಯಿಂದ ಮತ್ತು ರಸೀದಿ ಕಾಲೇಜು ಕಚೇರಿಯಿಂದ."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar-Seeded Bank Account & Declaration",
+        "plainExplanation": "Student's bank account passbook plus parents' signed declaration (max 2 girl children per family).",
+        "whereToGet": "Bank branch for DBT seeding; College Office for declaration format.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार-सीडेड बैंक खाता और घोषणा पत्र",
+            "plainExplanation": "छात्रा का बैंक पासबुक और माता-पिता का हस्ताक्षरित घोषणा पत्र (प्रति परिवार अधिकतम 2 बेटियाँ)।",
+            "whereToGet": "DBT सीडिंग के लिए बैंक शाखा; घोषणा पत्र के लिए कॉलेज ऑफिस।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ సీడెడ్ బ్యాంక్ ఖాతా & డిక్లరేషన్",
+            "plainExplanation": "విద్యార్థిని బ్యాంక్ పాస్‌బుక్ మరియు తల్లిదండ్రుల సంతకం చేసిన డిక్లరేషన్ (కుటుంబంలో గరిష్టంగా ఇద్దరు బాలికలకు).",
+            "whereToGet": "DBT సీడింగ్ కోసం బ్యాంక్ బ్రాంచ్; డిక్లరేషన్ ఫారమ్ కోసం కాలేజీ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "ஆதார் இணைக்கப்பட்ட வங்கிக் கணக்கு & உறுதிமொழிப் படிவம்",
+            "plainExplanation": "மாணவியின் வங்கி பாஸ்புக் மற்றும் பெற்றோர் கையெழுத்திட்ட உறுதிமொழிப் படிவம்.",
+            "whereToGet": "DBT சீடிங்கிற்கு வங்கிக் கிளை; உறுதிமொழிப் படிவத்திற்கு கல்லூரி அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಸೀಡೆಡ್ ಬ್ಯಾಂಕ್ ಖಾತೆ ಮತ್ತು ಘೋಷಣೆ ಪತ್ರ",
+            "plainExplanation": "ವಿದ್ಯಾರ್ಥಿನಿಯ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಮತ್ತು ಪೋಷಕರ ಸಹಿ ಮಾಡಿದ ಘೋಷಣೆ ಪತ್ರ.",
+            "whereToGet": "DBT ಸೀಡಿಂಗ್‌ಗಾಗಿ ಬ್ಯಾಂಕ್ ಶಾಖೆ; ಘೋಷಣೆ ಪತ್ರಕ್ಕಾಗಿ ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      }
+    ],
+    "sourceType": "government",
+    "provider": "Central Govt (AICTE / NSP)"
+  },
+  {
+    "id": "nsp-pre-matric-sc",
+    "name": "NSP Pre-Matric Scholarship for SC Students (Class 9 & 10)",
+    "level": "Central Government",
+    "states": [
+      "ALL"
+    ],
+    "classes": [
+      "9th",
+      "10th"
+    ],
+    "categories": [
+      "SC"
+    ],
+    "maxIncome": 250000,
+    "benefit": "Rs 3,500 per year for day scholars or Rs 7,000 per year for hostellers to cover books, uniforms, and school costs.",
+    "i18n": {
+      "hi-IN": {
+        "name": "NSP प्री-मैट्रिक छात्रवृत्ति — SC छात्र (कक्षा 9 और 10)",
+        "level": "केंद्र सरकार",
+        "benefit": "किताबों और यूनिफॉर्म के लिए डे-स्कॉलर को ₹3,500 और हॉस्टलर को ₹7,000 प्रति वर्ष।",
+        "provider": "केंद्र सरकार (NSP)"
+      },
+      "te-IN": {
+        "name": "NSP ప్రీ-మెట్రిక్ స్కాలర్‌షిప్ — SC విద్యార్థులు (9, 10 తరగతులు)",
+        "level": "కేంద్ర ప్రభుత్వం",
+        "benefit": "పుస్తకాలు, యూనిఫామ్ ఖర్చుల కోసం డే స్కాలర్లకు ఏటా ₹3,500 లేదా హాస్టల్ విద్యార్థులకు ₹7,000.",
+        "provider": "కేంద్ర ప్రభుత్వం (NSP)"
+      },
+      "ta-IN": {
+        "name": "NSP ப்ரீ-மெட்ரிக் உதவித்தொகை — SC மாணவர்கள் (வகுப்பு 9 & 10)",
+        "level": "மத்திய அரசு",
+        "benefit": "புத்தகங்கள் மற்றும் சீருடை செலவுகளுக்கு ஆண்டுக்கு ₹3,500 (விடுதி மாணவர்களுக்கு ₹7,000).",
+        "provider": "மத்திய அரசு (NSP)"
+      },
+      "kn-IN": {
+        "name": "NSP ಪ್ರೀ-ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ — SC ವಿದ್ಯಾರ್ಥಿಗಳು (9 & 10ನೇ ತರಗತಿ)",
+        "level": "ಕೇಂದ್ರ ಸರ್ಕಾರ",
+        "benefit": "ಪುಸ್ತಕ ಮತ್ತು ಸಮವಸ್ತ್ರ ವೆಚ್ಚಕ್ಕಾಗಿ ಡೇ ಸ್ಕಾಲರ್‌ಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹3,500 ಅಥವಾ ಹಾಸ್ಟೆಲ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ₹7,000.",
+        "provider": "ಕೇಂದ್ರ ಸರ್ಕಾರ (NSP)"
+      }
+    },
+    "documents": [
+      {
+        "name": "SC Caste Certificate",
+        "plainExplanation": "Official paper showing the student belongs to Scheduled Caste.",
+        "whereToGet": "Village Secretariat, MeeSeva / CSC center, or Tehsildar office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "SC जाति प्रमाण पत्र",
+            "plainExplanation": "सरकारी कागज जो दर्शाता है कि छात्र अनुसूचित जाति वर्ग से है।",
+            "whereToGet": "ग्राम सचिवालय, CSC केंद्र या तहसीलदार ऑफिस।"
+          },
+          "te-IN": {
+            "name": "SC కుల ధృవీకరణ పత్రం",
+            "plainExplanation": "విద్యార్థి షెడ్యూల్డ్ క్యాస్ట్ వర్గానికి చెందినవారని చూపే ప్రభుత్వ పత్రం.",
+            "whereToGet": "గ్రామ సచివాలయం, మీసేవ కేంద్రం లేదా తహసీల్దార్ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "SC சாதிச் சான்றிதழ்",
+            "plainExplanation": "மாணவர் பட்டியலின (SC) பிரிவைச் சேர்ந்தவர் என்பதைக் காட்டும் அரசு ஆவணம்.",
+            "whereToGet": "VAO அலுவலகம், இ-சேவை மையம் அல்லது தாலுகா அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "SC ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ವಿದ್ಯಾರ್ಥಿ ಪರಿಶಿಷ್ಟ ಜಾತಿ ವರ್ಗಕ್ಕೆ ಸೇರಿದವರು ಎಂದು ತೋರಿಸುವ ಸರ್ಕಾರಿ ಪತ್ರ.",
+            "whereToGet": "ನಾಡಕಚೇರಿ, ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರ ಅಥವಾ ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Family Income Certificate",
+        "plainExplanation": "Certificate confirming family income is Rs 2.5 lakh per year or less.",
+        "whereToGet": "Tehsildar (MRO) office or Village Secretariat.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार का आय प्रमाण पत्र",
+            "plainExplanation": "प्रमाण पत्र कि परिवार की सालाना आय ₹2.5 लाख या कम है।",
+            "whereToGet": "तहसीलदार ऑफिस या ग्राम सचिवालय।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ ధృవీకరణ పత్రం",
+            "plainExplanation": "కుటుంబ ఆదాయం ఏటా ₹2.5 లక్షలు లేదా తక్కువ ఉందని చూపే పత్రం.",
+            "whereToGet": "తహసీల్దార్ (MRO) ఆఫీసు లేదా గ్రామ సచివాలయం."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்றிதழ்",
+            "plainExplanation": "குடும்ப வருமானம் ஆண்டுக்கு ₹2.5 லட்சம் அல்லது அதற்கும் குறைவாக உள்ளதைக் காட்டும் சான்றிதழ்.",
+            "whereToGet": "தாலுகா அலுவலகம் அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬದ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಕುಟುಂಬದ ಆದಾಯ ವರ್ಷಕ್ಕೆ ₹2.5 ಲಕ್ಷ ಅಥವಾ ಕಡಿಮೆ ಇದೆ ಎಂದು ದೃಢೀಕರಿಸುವ ಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "School Bonafide & Attendance Proof",
+        "plainExplanation": "Verification from your school that you are studying in Class 9 or 10.",
+        "whereToGet": "Your High School Headmaster / Principal.",
+        "i18n": {
+          "hi-IN": {
+            "name": "स्कूल बोनाफाइड और उपस्थिति प्रमाण",
+            "plainExplanation": "आपके स्कूल से प्रमाण कि आप कक्षा 9 या 10 में पढ़ रहे हैं।",
+            "whereToGet": "आपके हाई स्कूल के हेडमास्टर / प्रिंसिपल।"
+          },
+          "te-IN": {
+            "name": "స్కూల్ బోనఫైడ్ & హాజరు ధృవీకరణ",
+            "plainExplanation": "మీరు 9 లేదా 10వ తరగతి చదువుతున్నట్లు మీ స్కూల్ ఇచ్చే ధృవీకరణ.",
+            "whereToGet": "మీ హైస్కూల్ హెడ్‌మాస్టర్ / ప్రిన్సిపాల్."
+          },
+          "ta-IN": {
+            "name": "பள்ளி போனஃபைட் & வருகைப் பதிவு சான்று",
+            "plainExplanation": "நீங்கள் 9 அல்லது 10ஆம் வகுப்பு படிக்கிறீர்கள் என்பதற்கான பள்ளி உறுதிப்படுத்தல்.",
+            "whereToGet": "உங்கள் உயர்நிலைப் பள்ளித் தலைமை ஆசிரியர் / முதல்வர்."
+          },
+          "kn-IN": {
+            "name": "ಶಾಲಾ ಬೋನಫೈಡ್ ಮತ್ತು ಹಾಜರಾತಿ ಪ್ರಮಾಣ",
+            "plainExplanation": "ನೀವು 9 ಅಥವಾ 10ನೇ ತರಗತಿಯಲ್ಲಿ ಓದುತ್ತಿದ್ದೀರಿ ಎಂಬ ಶಾಲೆಯ ದೃಢೀಕರಣ.",
+            "whereToGet": "ನಿಮ್ಮ ಪ್ರೌಢಶಾಲೆಯ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು / ಪ್ರಾಂಶುಪಾಲರು."
+          }
+        }
+      },
+      {
+        "name": "Student Aadhaar & Bank Passbook",
+        "plainExplanation": "Student's Aadhaar linked to a student or joint bank account.",
+        "whereToGet": "Bank branch or nearest Post Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "छात्र का आधार और बैंक पासबुक",
+            "plainExplanation": "छात्र या संयुक्त बैंक खाते से जुड़ा आधार कार्ड।",
+            "whereToGet": "बैंक शाखा या नजदीकी पोस्ट ऑफिस।"
+          },
+          "te-IN": {
+            "name": "విద్యార్థి ఆధార్ & బ్యాంక్ పాస్‌బుక్",
+            "plainExplanation": "విద్యార్థి లేదా జాయింట్ బ్యాంక్ ఖాతాతో లింక్ అయిన ఆధార్ కార్డు.",
+            "whereToGet": "బ్యాంక్ బ్రాంచ్ లేదా సమీప పోస్ట్ ఆఫీస్."
+          },
+          "ta-IN": {
+            "name": "மாணவர் ஆதார் & வங்கி பாஸ்புக்",
+            "plainExplanation": "மாணவர் அல்லது கூட்டு வங்கிக் கணக்குடன் இணைக்கப்பட்ட ஆதார் அட்டை.",
+            "whereToGet": "வங்கிக் கிளை அல்லது அருகிலுள்ள தபால் நிலையம்."
+          },
+          "kn-IN": {
+            "name": "ವಿದ್ಯಾರ್ಥಿ ಆಧಾರ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "plainExplanation": "ವಿದ್ಯಾರ್ಥಿ ಅಥವಾ ಜಂಟಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜೋಡಿಸಲಾದ ಆಧಾರ್ ಕಾರ್ಡ್.",
+            "whereToGet": "ಬ್ಯಾಂಕ್ ಶಾಖೆ ಅಥವಾ ಹತ್ತಿರದ ಅಂಚೆ ಕಚೇರಿ."
+          }
+        }
+      }
+    ],
+    "sourceType": "government",
+    "provider": "Central Govt (NSP)"
+  },
+  {
+    "id": "nsp-pre-matric-st",
+    "name": "NSP Pre-Matric Scholarship for ST Students (Class 9 & 10)",
+    "level": "Central Government",
+    "states": [
+      "ALL"
+    ],
+    "classes": [
+      "9th",
+      "10th"
+    ],
+    "categories": [
+      "ST"
+    ],
+    "maxIncome": 250000,
+    "benefit": "Rs 225 to Rs 525 monthly allowance plus Rs 750 to Rs 1,000 annual book grant directly to the student's bank account.",
+    "i18n": {
+      "hi-IN": {
+        "name": "NSP प्री-मैट्रिक छात्रवृत्ति — ST छात्र (कक्षा 9 और 10)",
+        "level": "केंद्र सरकार",
+        "benefit": "हर महीने ₹225 से ₹525 भत्ता और किताबों के लिए सालाना ₹750 से ₹1,000 सीधे बैंक खाते में।",
+        "provider": "केंद्र सरकार (NSP)"
+      },
+      "te-IN": {
+        "name": "NSP ప్రీ-మెట్రిక్ స్కాలర్‌షిప్ — ST విద్యార్థులు (9, 10 తరగతులు)",
+        "level": "కేంద్ర ప్రభుత్వం",
+        "benefit": "నెలకు ₹225 నుండి ₹525 భృతి మరియు ఏటా ₹750 నుండి ₹1,000 పుస్తకాల సహాయం నేరుగా బ్యాంక్ ఖాతాలోకి.",
+        "provider": "కేంద్ర ప్రభుత్వం (NSP)"
+      },
+      "ta-IN": {
+        "name": "NSP ப்ரீ-மெட்ரிக் உதவித்தொகை — ST மாணவர்கள் (வகுப்பு 9 & 10)",
+        "level": "மத்திய அரசு",
+        "benefit": "மாதம் ₹225 முதல் ₹525 வரை உதவித்தொகை மற்றும் ஆண்டுக்கு ₹750 முதல் ₹1,000 வரை புத்தக மானியம்.",
+        "provider": "மத்திய அரசு (NSP)"
+      },
+      "kn-IN": {
+        "name": "NSP ಪ್ರೀ-ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ — ST ವಿದ್ಯಾರ್ಥಿಗಳು (9 & 10ನೇ ತರಗತಿ)",
+        "level": "ಕೇಂದ್ರ ಸರ್ಕಾರ",
+        "benefit": "ತಿಂಗಳಿಗೆ ₹225 ರಿಂದ ₹525 ಭತ್ಯೆ ಮತ್ತು ವರ್ಷಕ್ಕೆ ₹750 ರಿಂದ ₹1,000 ಪುಸ್ತಕ ಅನುದಾನ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ.",
+        "provider": "ಕೇಂದ್ರ ಸರ್ಕಾರ (NSP)"
+      }
+    },
+    "documents": [
+      {
+        "name": "ST Caste Certificate",
+        "plainExplanation": "Official Scheduled Tribe certificate issued by the revenue officer.",
+        "whereToGet": "Tehsildar office, Tribal Welfare office, or CSC / Village Secretariat.",
+        "i18n": {
+          "hi-IN": {
+            "name": "ST जाति प्रमाण पत्र",
+            "plainExplanation": "राजस्व अधिकारी द्वारा जारी अनुसूचित जनजाति प्रमाण पत्र।",
+            "whereToGet": "तहसीलदार ऑफिस, जनजातीय कल्याण ऑफिस या ग्राम सचिवालय।"
+          },
+          "te-IN": {
+            "name": "ST కుల ధృవీకరణ పత్రం",
+            "plainExplanation": "రెవెన్యూ అధికారి జారీ చేసిన షెడ్యూల్డ్ ట్రైబ్ సర్టిఫికెట్.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు, గిరిజన సంక్షేమ ఆఫీసు లేదా గ్రామ సచివాలయం."
+          },
+          "ta-IN": {
+            "name": "ST சாதிச் சான்றிதழ்",
+            "plainExplanation": "வருவாய்த் துறை அதிகாரி வழங்கிய பழங்குடியினர் (ST) சான்றிதழ்.",
+            "whereToGet": "தாலுகா அலுவலகம், பழங்குடியினர் நல அலுவலகம் அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ST ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಕಂದಾಯ ಅಧಿಕಾರಿಯಿಂದ ನೀಡಲಾದ ಪರಿಶಿಷ್ಟ ಪಂಗಡ (ST) ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ, ಬುಡಕಟ್ಟು ಕಲ್ಯಾಣ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Family Income Certificate",
+        "plainExplanation": "Proof that total parents' income is up to Rs 2.5 lakh per annum.",
+        "whereToGet": "Tehsildar office or Village Secretariat.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार का आय प्रमाण पत्र",
+            "plainExplanation": "प्रमाण कि माता-पिता की सालाना आय ₹2.5 लाख तक है।",
+            "whereToGet": "तहसीलदार ऑफिस या ग्राम सचिवालय।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ ధృవీకరణ పత్రం",
+            "plainExplanation": "తల్లిదండ్రుల వార్షిక ఆదాయం ₹2.5 లక్షల వరకు ఉందని చూపే పత్రం.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు లేదా గ్రామ సచివాలయం."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்றிதழ்",
+            "plainExplanation": "பெற்றோரின் ஆண்டு வருமானம் ₹2.5 லட்சத்திற்குள் உள்ளது என்பதற்கான சான்று.",
+            "whereToGet": "தாலுகா அலுவலகம் அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬದ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಪೋಷಕರ ವಾರ್ಷಿಕ ಆದಾಯ ₹2.5 ಲಕ್ಷದೊಳಗಿದೆ ಎಂದು ತೋರಿಸುವ ಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "School Bonafide Certificate",
+        "plainExplanation": "Confirmation letter from your school showing you are enrolled in Class 9 or 10.",
+        "whereToGet": "Your School Headmaster / Principal.",
+        "i18n": {
+          "hi-IN": {
+            "name": "स्कूल बोनाफाइड प्रमाण पत्र",
+            "plainExplanation": "आपके स्कूल का पत्र जो कक्षा 9 या 10 में पढ़ाई की पुष्टि करता है।",
+            "whereToGet": "आपके स्कूल के हेडमास्टर / प्रिंसिपल।"
+          },
+          "te-IN": {
+            "name": "స్కూల్ బోనఫైడ్ సర్టిఫికెట్",
+            "plainExplanation": "మీరు 9 లేదా 10వ తరగతి చదువుతున్నట్లు స్కూల్ ఇచ్చే ధృవీకరణ పత్రం.",
+            "whereToGet": "మీ స్కూల్ హెడ్‌మాస్టర్ / ప్రిన్సిపాల్."
+          },
+          "ta-IN": {
+            "name": "பள்ளி போனஃபைட் சான்றிதழ்",
+            "plainExplanation": "நீங்கள் 9 அல்லது 10ஆம் வகுப்பில் படிக்கிறீர்கள் என்று பள்ளி தரும் கடிதம்.",
+            "whereToGet": "உங்கள் பள்ளித் தலைமை ஆசிரியர் / முதல்வர்."
+          },
+          "kn-IN": {
+            "name": "ಶಾಲಾ ಬೋನಫೈಡ್ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ನೀವು 9 ಅಥವಾ 10ನೇ ತರಗತಿಯಲ್ಲಿ ಓದುತ್ತಿದ್ದೀರಿ ಎಂದು ಶಾಲೆ ನೀಡುವ ಪತ್ರ.",
+            "whereToGet": "ನಿಮ್ಮ ಶಾಲಾ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು / ಪ್ರಾಂಶುಪಾಲರು."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar-Seeded Bank Account",
+        "plainExplanation": "Active bank account linked with Aadhaar for direct benefit transfer.",
+        "whereToGet": "Bank branch or India Post Payments Bank.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार-सीडेड बैंक खाता",
+            "plainExplanation": "DBT भुगतान के लिए आधार से जुड़ा सक्रिय बैंक खाता।",
+            "whereToGet": "बैंक शाखा या इंडिया पोस्ट पेमेंट्स बैंक।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ సీడెడ్ బ్యాంక్ ఖాతా",
+            "plainExplanation": "డైరెక్ట్ బెనిఫిట్ ట్రాన్స్‌ఫర్ కోసం ఆధార్‌తో అనుసంధానమైన బ్యాంక్ ఖాతా.",
+            "whereToGet": "బ్యాంక్ బ్రాంచ్ లేదా ఇండియా పోస్ట్ పేమెంట్స్ బ్యాంక్."
+          },
+          "ta-IN": {
+            "name": "ஆதார் இணைக்கப்பட்ட வங்கிக் கணக்கு",
+            "plainExplanation": "நேரடிப் பணப் பரிமாற்றத்திற்காக ஆதாருடன் இணைக்கப்பட்ட வங்கிக் கணக்கு.",
+            "whereToGet": "வங்கிக் கிளை அல்லது இந்தியா போஸ்ட் பேமெண்ட்ஸ் வங்கி."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಸೀಡೆಡ್ ಬ್ಯಾಂಕ್ ಖಾತೆ",
+            "plainExplanation": "ನೇರ ಲಾಭ ವರ್ಗಾವಣೆಗಾಗಿ ಆಧಾರ್ ಜೋಡಿಸಿದ ಸಕ್ರಿಯ ಬ್ಯಾಂಕ್ ಖಾತೆ.",
+            "whereToGet": "ಬ್ಯಾಂಕ್ ಶಾಖೆ ಅಥವಾ ಇಂಡಿಯಾ ಪೋಸ್ಟ್ ಪೇಮೆಂಟ್ಸ್ ಬ್ಯಾಂಕ್."
+          }
+        }
+      }
+    ],
+    "sourceType": "government",
+    "provider": "Central Govt (NSP)"
+  },
+  {
+    "id": "nsp-minority-post-matric",
+    "name": "NSP Post-Matric Scholarship for Minorities",
+    "level": "Central Government",
+    "states": [
+      "ALL"
+    ],
+    "classes": [
+      "11th",
+      "12th",
+      "diploma",
+      "degree",
+      "btech",
+      "pg"
+    ],
+    "categories": [
+      "Minority"
+    ],
+    "maxIncome": 200000,
+    "benefit": "Up to Rs 3,000 admission/tuition fee support plus Rs 230 to Rs 570 monthly maintenance allowance.",
+    "i18n": {
+      "hi-IN": {
+        "name": "NSP अल्पसंख्यक पोस्ट-मैट्रिक छात्रवृत्ति",
+        "level": "केंद्र सरकार",
+        "benefit": "₹3,000 तक एडमिशन/ट्यूशन फीस सहायता और ₹230 से ₹570 मासिक भत्ता।",
+        "provider": "केंद्र सरकार (NSP)"
+      },
+      "te-IN": {
+        "name": "NSP మైనారిటీ పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్",
+        "level": "కేంద్ర ప్రభుత్వం",
+        "benefit": "₹3,000 వరకు ట్యూషన్ ఫీజు సహాయం మరియు నెలకు ₹230 నుండి ₹570 వరకు భృతి.",
+        "provider": "కేంద్ర ప్రభుత్వం (NSP)"
+      },
+      "ta-IN": {
+        "name": "NSP சிறுபான்மையினர் போஸ்ட்-மெட்ரிக் உதவித்தொகை",
+        "level": "மத்திய அரசு",
+        "benefit": "₹3,000 வரை கல்விக்கட்டண உதவியுடன் மாதம் ₹230 முதல் ₹570 வரை பராமரிப்புத் தொகை.",
+        "provider": "மத்திய அரசு (NSP)"
+      },
+      "kn-IN": {
+        "name": "NSP ಅಲ್ಪಸಂಖ್ಯಾತ ಪೋಸ್ಟ್-ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "level": "ಕೇಂದ್ರ ಸರ್ಕಾರ",
+        "benefit": "₹3,000 ವರೆಗೆ ಪ್ರವೇಶ/ಬೋಧನಾ ಶುಲ್ಕ ನೆರವು ಮತ್ತು ತಿಂಗಳಿಗೆ ₹230 ರಿಂದ ₹570 ಭತ್ಯೆ.",
+        "provider": "ಕೇಂದ್ರ ಸರ್ಕಾರ (NSP)"
+      }
+    },
+    "documents": [
+      {
+        "name": "Minority Community Self-Declaration",
+        "plainExplanation": "Simple signed declaration stating you belong to Muslim, Christian, Sikh, Buddhist, Jain, or Parsi community.",
+        "whereToGet": "Downloaded from NSP portal or filled at School/College office or CSC.",
+        "i18n": {
+          "hi-IN": {
+            "name": "अल्पसंख्यक समुदाय स्व-घोषणा पत्र",
+            "plainExplanation": "हस्ताक्षरित घोषणा कि आप मुस्लिम, ईसाई, सिख, बौद्ध, जैन या पारसी समुदाय से हैं।",
+            "whereToGet": "NSP पोर्टल से डाउनलोड करें या स्कूल/कॉलेज ऑफिस / CSC से भरें।"
+          },
+          "te-IN": {
+            "name": "మైనారిటీ కమ్యూనిటీ సెల్ఫ్ డిక్లరేషన్",
+            "plainExplanation": "మీరు ముస్లిం, క్రిస్టియన్, సిక్కు, బౌద్ధ, జైన లేదా పార్సీ వర్గానికి చెందినవారని సంతకం చేసిన పత్రం.",
+            "whereToGet": "NSP పోర్టల్ నుండి లేదా స్కూల్/కాలేజీ ఆఫీసు / CSC వద్ద తీసుకోవచ్చు."
+          },
+          "ta-IN": {
+            "name": "சிறுபான்மையினர் சுய உறுதிமொழிப் படிவம்",
+            "plainExplanation": "நீங்கள் முஸ்லிம், கிறிஸ்தவர், சீக்கியர், பௌத்தர், சமணர் அல்லது பார்சி பிரிவைச் சேர்ந்தவர் என்ற உறுதிமொழி.",
+            "whereToGet": "NSP இணையதளம் அல்லது பள்ளி/கல்லூரி அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಅಲ್ಪಸಂಖ್ಯಾತ ಸಮುದಾಯದ ಸ್ವಯಂ ಘೋಷಣೆ ಪತ್ರ",
+            "plainExplanation": "ನೀವು ಮುಸ್ಲಿಂ, ಕ್ರಿಶ್ಚಿಯನ್, ಸಿಖ್, ಬೌದ್ಧ, ಜೈನ ಅಥವಾ ಪಾರ್ಸಿ ಸಮುದಾಯದವರು ಎಂಬ ಘೋಷಣೆ ಪತ್ರ.",
+            "whereToGet": "NSP ಪೋರ್ಟಲ್ ಅಥವಾ ಶಾಲೆ/ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Family Income Certificate",
+        "plainExplanation": "Official document proving annual family income is Rs 2 lakh or below.",
+        "whereToGet": "Tehsildar office, Village Secretariat, or e-District center.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार का आय प्रमाण पत्र",
+            "plainExplanation": "सरकारी कागज जो साबित करता है कि सालाना पारिवारिक आय ₹2 लाख या उससे कम है।",
+            "whereToGet": "तहसीलदार ऑफिस, ग्राम सचिवालय या ई-डिस्ट्रिक्ट केंद्र।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ ధృవీకరణ పత్రం",
+            "plainExplanation": "కుటుంబ వార్షిక ఆదాయం ₹2 లక్షలు లేదా తక్కువ అని నిరూపించే పత్రం.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు, గ్రామ సచివాలయం లేదా మీసేవ కేంద్రం."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்றிதழ்",
+            "plainExplanation": "குடும்ப ஆண்டு வருமானம் ₹2 லட்சம் அல்லது அதற்கும் குறைவாக உள்ளதைக் காட்டும் ஆவணம்.",
+            "whereToGet": "தாலுகா அலுவலகம் அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬದ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹2 ಲಕ್ಷ ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಇದೆ ಎಂದು ಸಾಬೀತುಪಡಿಸುವ ಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Domicile / Residence Certificate",
+        "plainExplanation": "Proof that you are a permanent resident of your state.",
+        "whereToGet": "Tehsildar office, Village Secretariat, or CSC center.",
+        "i18n": {
+          "hi-IN": {
+            "name": "निवास (डोमिसाइल) प्रमाण पत्र",
+            "plainExplanation": "प्रमाण कि आप अपने राज्य के स्थायी निवासी हैं।",
+            "whereToGet": "तहसीलदार ऑफिस, ग्राम सचिवालय या CSC केंद्र।"
+          },
+          "te-IN": {
+            "name": "నివాస (డొమిసైల్) ధృవీకరణ పత్రం",
+            "plainExplanation": "మీరు మీ రాష్ట్రంలో శాశ్వత నివాసి అని తెలిపే పత్రం.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు, గ్రామ సచివాలయం లేదా మీసేవ కేంద్రం."
+          },
+          "ta-IN": {
+            "name": "இருப்பிடச் சான்றிதழ் (டொமிசைல்)",
+            "plainExplanation": "நீங்கள் உங்கள் மாநிலத்தின் நிரந்தர குடியிருப்பாளர் என்பதற்கான சான்று.",
+            "whereToGet": "தாலுகா அலுவலகம் அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ವಾಸಸ್ಥಳ ಪ್ರಮಾಣಪತ್ರ (ಡೊಮಿಸೈಲ್)",
+            "plainExplanation": "ನೀವು ನಿಮ್ಮ ರಾಜ್ಯದ ಶಾಶ್ವತ ನಿವಾಸಿ ಎಂಬುದಕ್ಕೆ ಪುರಾವೆ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Bonafide, Previous Marksheet & Bank Passbook",
+        "plainExplanation": "Proof of current enrollment, 50%+ marks in last exam, and Aadhaar-seeded bank account.",
+        "whereToGet": "School/College Principal and your Bank branch.",
+        "i18n": {
+          "hi-IN": {
+            "name": "बोनाफाइड, पिछली मार्कशीट और बैंक पासबुक",
+            "plainExplanation": "दाखिले का प्रमाण, पिछली परीक्षा में 50%+ अंक और आधार-सीडेड बैंक खाता।",
+            "whereToGet": "स्कूल/कॉलेज प्रिंसिपल और आपकी बैंक शाखा।"
+          },
+          "te-IN": {
+            "name": "బోనఫైడ్, గత మార్క్‌షీట్ & బ్యాంక్ పాస్‌బుక్",
+            "plainExplanation": "ప్రస్తుత తరగతి ధృవీకరణ, గత పరీక్షలో 50%+ మార్కులు మరియు ఆధార్ సీడెడ్ బ్యాంక్ ఖాతా.",
+            "whereToGet": "స్కూల్/కాలేజీ ప్రిన్సిపాల్ మరియు మీ బ్యాంక్ బ్రాంచ్."
+          },
+          "ta-IN": {
+            "name": "போனஃபைட், மதிப்பெண் பட்டியல் & வங்கி பாஸ்புக்",
+            "plainExplanation": "படிப்புச் சான்று, முந்தைய தேர்வில் 50%+ மதிப்பெண் மற்றும் ஆதார் இணைக்கப்பட்ட வங்கிக் கணக்கு.",
+            "whereToGet": "பள்ளி/கல்லூரி முதல்வர் மற்றும் உங்கள் வங்கிக் கிளை."
+          },
+          "kn-IN": {
+            "name": "ಬೋನಫೈಡ್, ಹಿಂದಿನ ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "plainExplanation": "ಪ್ರಸ್ತುತ ದಾಖಲಾತಿ, ಹಿಂದಿನ ಪರೀಕ್ಷೆಯಲ್ಲಿ 50%+ ಅಂಕಗಳು ಮತ್ತು ಆಧಾರ್ ಜೋಡಿಸಿದ ಬ್ಯಾಂಕ್ ಖಾತೆ.",
+            "whereToGet": "ಶಾಲೆ/ಕಾಲೇಜು ಪ್ರಾಂಶುಪಾಲರು ಮತ್ತು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ."
+          }
+        }
+      }
+    ],
+    "sourceType": "government",
+    "provider": "Central Govt (NSP)"
+  },
+  {
+    "id": "ap-jvd-post-matric",
+    "name": "Andhra Pradesh Post-Matric Scholarship (Jagananna Vidya Deevena / RTF)",
+    "level": "State Government (Andhra Pradesh)",
+    "states": [
+      "Andhra Pradesh"
+    ],
+    "classes": [
+      "11th",
+      "12th",
+      "diploma",
+      "degree",
+      "btech",
+      "pg"
+    ],
+    "categories": [
+      "SC",
+      "ST",
+      "OBC",
+      "BC",
+      "EWS",
+      "Minority"
+    ],
+    "maxIncome": 250000,
+    "benefit": "Full tuition fee reimbursement for ITI, Polytechnic, Degree, B.Tech, and PG courses plus annual hostel/mess assistance.",
+    "i18n": {
+      "hi-IN": {
+        "name": "आंध्र प्रदेश पोस्ट-मैट्रिक छात्रवृत्ति (विद्या दीवेना / RTF)",
+        "level": "राज्य सरकार (आंध्र प्रदेश)",
+        "benefit": "ITI, पॉलिटेक्निक, डिग्री, B.Tech और PG कोर्स की पूरी ट्यूशन फीस भरपाई और सालाना हॉस्टल सहायता।",
+        "provider": "राज्य सरकार (आंध्र प्रदेश)"
+      },
+      "te-IN": {
+        "name": "ఆంధ్రప్రదేశ్ పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (విద్యా దీవెన / RTF)",
+        "level": "రాష్ట్ర ప్రభుత్వం (ఆంధ్రప్రదేశ్)",
+        "benefit": "ఐటీఐ, పాలిటెక్నిక్, డిగ్రీ, బీటెక్ మరియు పీజీ కోర్సులకు పూర్తి ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్ మరియు వార్షిక హాస్టల్ సహాయం.",
+        "provider": "రాష్ట్ర ప్రభుత్వం (ఆంధ్రప్రదేశ్)"
+      },
+      "ta-IN": {
+        "name": "ஆந்திரப் பிரதேச போஸ்ட்-மெட்ரிக் உதவித்தொகை (வித்யா தீவென / RTF)",
+        "level": "மாநில அரசு (ஆந்திரப் பிரதேசம்)",
+        "benefit": "ITI, பாலிடெக்னிக், பட்டப்படிப்பு, பி.டெக் மற்றும் முதுகலைப் படிப்புகளுக்கு முழு கல்விக்கட்டணத் திரும்பப்பெறுதல்.",
+        "provider": "மாநில அரசு (ஆந்திரப் பிரதேசம்)"
+      },
+      "kn-IN": {
+        "name": "ಆಂಧ್ರಪ್ರದೇಶ ಪೋಸ್ಟ್-ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ (ವಿದ್ಯಾ ದೀವನೆ / RTF)",
+        "level": "ರಾಜ್ಯ ಸರ್ಕಾರ (ಆಂಧ್ರಪ್ರದೇಶ)",
+        "benefit": "ಐಟಿಐ, ಪಾಲಿಟೆಕ್ನಿಕ್, ಪದವಿ, ಬಿ.ಟೆಕ್ ಮತ್ತು ಪಿಜಿ ಕೋರ್ಸ್‌ಗಳಿಗೆ ಸಂಪೂರ್ಣ ಶುಲ್ಕ ಮರುಪಾವತಿ.",
+        "provider": "ರಾಜ್ಯ ಸರ್ಕಾರ (ಆಂಧ್ರಪ್ರದೇಶ)"
+      }
+    },
+    "documents": [
+      {
+        "name": "Rice Card / Income Certificate",
+        "plainExplanation": "Official family income proof showing annual income is Rs 2.5 lakh or less.",
+        "whereToGet": "Grama / Ward Sachivalayam (Village Secretariat) or MRO office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "राइस कार्ड / आय प्रमाण पत्र",
+            "plainExplanation": "परिवार की सालाना आय ₹2.5 लाख या उससे कम दिखाने वाला सरकारी प्रमाण।",
+            "whereToGet": "ग्राम / वार्ड सचिवालय या MRO ऑफिस।"
+          },
+          "te-IN": {
+            "name": "రైస్ కార్డు / ఆదాయ ధృవీకరణ పత్రం",
+            "plainExplanation": "కుటుంబ వార్షిక ఆదాయం ₹2.5 లక్షలు లేదా తక్కువ అని చూపే ప్రభుత్వ ఆదాయ పత్రం.",
+            "whereToGet": "గ్రామ / వార్డు సచివాలయం లేదా MRO (తహసీల్దార్) ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "ரேஷன் அட்டை / வருமானச் சான்றிதழ்",
+            "plainExplanation": "குடும்ப ஆண்டு வருமானம் ₹2.5 லட்சம் அல்லது அதற்கும் குறைவு என்பதைக் காட்டும் அரசு ஆவணம்.",
+            "whereToGet": "கிராம செயலகம் அல்லது MRO அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ರೈಸ್ ಕಾರ್ಡ್ / ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹2.5 ಲಕ್ಷ ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಇದೆ ಎಂದು ತೋರಿಸುವ ದಾಖಲೆ.",
+            "whereToGet": "ಗ್ರಾಮ / ವಾರ್ಡ್ ಸಚಿವಾಲಯ ಅಥವಾ MRO ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Integrated Caste & Residence Certificate",
+        "plainExplanation": "Certificate showing your SC/ST/BC/EWS/Minority category and Andhra Pradesh residence.",
+        "whereToGet": "Grama Sachivalayam or MeeSeva center.",
+        "i18n": {
+          "hi-IN": {
+            "name": "एकीकृत जाति और निवास प्रमाण पत्र",
+            "plainExplanation": "प्रमाण पत्र जो आपकी श्रेणी और आंध्र प्रदेश निवास को दर्शाता है।",
+            "whereToGet": "ग्राम सचिवालय या मीसेवा (MeeSeva) केंद्र।"
+          },
+          "te-IN": {
+            "name": "ఇంటిగ్రేటెడ్ కుల మరియు నివాస ధృవీకరణ పత్రం",
+            "plainExplanation": "మీ SC/ST/BC/EWS/మైనారిటీ వర్గం మరియు ఆంధ్రప్రదేశ్ నివాసాన్ని తెలిపే పత్రం.",
+            "whereToGet": "గ్రామ సచివాలయం లేదా మీసేవ కేంద్రం."
+          },
+          "ta-IN": {
+            "name": "ஒருங்கிணைந்த சாதி மற்றும் இருப்பிடச் சான்றிதழ்",
+            "plainExplanation": "உங்கள் பிரிவு மற்றும் ஆந்திரப் பிரதேச இருப்பிடத்தைக் காட்டும் சான்றிதழ்.",
+            "whereToGet": "கிராம செயலகம் அல்லது மீசேவா மையம்."
+          },
+          "kn-IN": {
+            "name": "ಸಂಯೋಜಿತ ಜಾತಿ ಮತ್ತು ವಾಸಸ್ಥಳ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ನಿಮ್ಮ ವರ್ಗ ಮತ್ತು ಆಂಧ್ರಪ್ರದೇಶದ ವಾಸಸ್ಥಳವನ್ನು ತೋರಿಸುವ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ಗ್ರಾಮ ಸಚಿವಾಲಯ ಅಥವಾ ಮೀಸೇವಾ ಕೇಂದ್ರ."
+          }
+        }
+      },
+      {
+        "name": "College Bonafide & Attendance (75%)",
+        "plainExplanation": "Proof from your college that you are regularly attending classes.",
+        "whereToGet": "Your Junior College, Degree College, or Engineering College Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "कॉलेज बोनाफाइड और उपस्थिति (75%)",
+            "plainExplanation": "आपके कॉलेज से प्रमाण कि आप नियमित रूप से कक्षाओं में जा रहे हैं।",
+            "whereToGet": "आपका जूनियर, डिग्री या इंजीनियरिंग कॉलेज ऑफिस।"
+          },
+          "te-IN": {
+            "name": "కాలేజీ బోనఫైడ్ & హాజరు (75%)",
+            "plainExplanation": "మీరు కాలేజీకి క్రమంగా హాజరవుతున్నారని తెలిపే ధృవీకరణ పత్రం.",
+            "whereToGet": "మీ జూనియర్, డిగ్రీ లేదా ఇంజనీరింగ్ కాలేజీ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "கல்லூரி போனஃபைட் & வருகை (75%)",
+            "plainExplanation": "நீங்கள் கல்லூரி வகுப்புகளுக்குத் தொடர்ந்து வருகிறீர்கள் என்பதற்கான சான்று.",
+            "whereToGet": "உங்கள் கல்லூரி அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಕಾಲೇಜು ಬೋನಫೈಡ್ ಮತ್ತು ಹಾಜರಾತಿ (75%)",
+            "plainExplanation": "ನೀವು ನಿಯಮಿತವಾಗಿ ಕಾಲೇಜಿಗೆ ಹಾಜರಾಗುತ್ತಿದ್ದೀರಿ ಎಂಬುದಕ್ಕೆ ಪುರಾವೆ.",
+            "whereToGet": "ನಿಮ್ಮ ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar-Seeded Bank Account (NPCI Mapped)",
+        "plainExplanation": "Bank account linked with Aadhaar (mother's or student's as required) for DBT release.",
+        "whereToGet": "Bank branch and Biometric eKYC at Grama Sachivalayam.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार-सीडेड बैंक खाता (NPCI मैप्ड)",
+            "plainExplanation": "DBT भुगतान के लिए आधार से जुड़ा बैंक खाता और बायोमेट्रिक eKYC।",
+            "whereToGet": "बैंक शाखा और ग्राम सचिवालय में बायोमेट्रिक eKYC।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ సీడెడ్ బ్యాంక్ ఖాతా (NPCI మ్యాప్డ్)",
+            "plainExplanation": "DBT డబ్బులు జమ కావడానికి ఆధార్‌తో అనుసంధానించిన బ్యాంక్ ఖాతా.",
+            "whereToGet": "బ్యాంక్ బ్రాంచ్ మరియు గ్రామ సచివాలయంలో బయోమెట్రిక్ eKYC."
+          },
+          "ta-IN": {
+            "name": "ஆதார் இணைக்கப்பட்ட வங்கிக் கணக்கு (NPCI)",
+            "plainExplanation": "DBT பணம் வர ஆதாருடன் இணைக்கப்பட்ட வங்கிக் கணக்கு மற்றும் பயோமெட்ரிக் eKYC.",
+            "whereToGet": "வங்கிக் கிளை மற்றும் கிராம செயலகம்."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಸೀಡೆಡ್ ಬ್ಯಾಂಕ್ ಖಾತೆ (NPCI ಮ್ಯಾಪ್ಡ್)",
+            "plainExplanation": "DBT ಬಿಡುಗಡೆಗಾಗಿ ಆಧಾರ್ ಜೋಡಿಸಿದ ಬ್ಯಾಂಕ್ ಖಾತೆ ಮತ್ತು ಬಯೋಮೆಟ್ರಿಕ್ eKYC.",
+            "whereToGet": "ಬ್ಯಾಂಕ್ ಶಾಖೆ ಮತ್ತು ಗ್ರಾಮ ಸಚಿವಾಲಯ."
+          }
+        }
+      }
+    ],
+    "sourceType": "government",
+    "provider": "State Govt (Andhra Pradesh)"
+  },
+  {
+    "id": "tn-post-matric",
+    "name": "Tamil Nadu State Post-Matric Scholarship (Adi Dravidar / BC / MBC / UMIS)",
+    "level": "State Government (Tamil Nadu)",
+    "states": [
+      "Tamil Nadu"
+    ],
+    "classes": [
+      "11th",
+      "12th",
+      "diploma",
+      "degree",
+      "btech",
+      "pg"
+    ],
+    "categories": [
+      "SC",
+      "ST",
+      "OBC",
+      "BC",
+      "Minority"
+    ],
+    "maxIncome": 250000,
+    "benefit": "Full tuition fee waiver plus Rs 2,500 to Rs 14,400 annual maintenance allowance directly to your Aadhaar-seeded bank account via TN UMIS.",
+    "i18n": {
+      "hi-IN": {
+        "name": "तमिलनाडु राज्य पोस्ट-मैट्रिक छात्रवृत्ति (ADW / BC / UMIS)",
+        "level": "राज्य सरकार (तमिलनाडु)",
+        "benefit": "ट्यूशन फीस माफी और TN UMIS के जरिए ₹2,500 से ₹14,400 सालाना भत्ता सीधे बैंक खाते में।",
+        "provider": "राज्य सरकार (तमिलनाडु)"
+      },
+      "te-IN": {
+        "name": "తమిళనాడు రాష్ట్ర పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (ADW / BC / UMIS)",
+        "level": "రాష్ట్ర ప్రభుత్వం (తమిళనాడు)",
+        "benefit": "ట్యూషన్ ఫీజు మాఫీ మరియు ఏటా ₹2,500 నుండి ₹14,400 వరకు భృతి నేరుగా బ్యాంక్ ఖాతాలోకి.",
+        "provider": "రాష్ట్ర ప్రభుత్వం (తమిళనాడు)"
+      },
+      "ta-IN": {
+        "name": "தமிழ்நாடு மாநில போஸ்ட்-மெட்ரிக் உதவித்தொகை (ஆதிதிராவிடர் / BC / MBC / UMIS)",
+        "level": "மாநில அரசு (தமிழ்நாடு)",
+        "benefit": "முழு கல்விக்கட்டணத் தள்ளுபடி மற்றும் TN UMIS மூலம் ஆண்டுக்கு ₹2,500 முதல் ₹14,400 வரை பராமரிப்புத் தொகை நேரடியாக வங்கிக் கணக்கில்.",
+        "provider": "மாநில அரசு (தமிழ்நாடு)"
+      },
+      "kn-IN": {
+        "name": "ತಮಿಳುನಾಡು ರಾಜ್ಯ ಪೋಸ್ಟ್-ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ (ADW / BC / UMIS)",
+        "level": "ರಾಜ್ಯ ಸರ್ಕಾರ (ತಮಿಳುನಾಡು)",
+        "benefit": "ಸಂಪೂರ್ಣ ಬೋಧನಾ ಶುಲ್ಕ ಮನ್ನಾ ಮತ್ತು ವರ್ಷಕ್ಕೆ ₹2,500 ರಿಂದ ₹14,400 ವರೆಗೆ ಭತ್ಯೆ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ.",
+        "provider": "ರಾಜ್ಯ ಸರ್ಕಾರ (ತಮಿಳುನಾಡು)"
+      }
+    },
+    "documents": [
+      {
+        "name": "Tamil Nadu Community (Caste) Certificate",
+        "plainExplanation": "Official community certificate showing SC, ST, BC, MBC, or DNC status.",
+        "whereToGet": "Tamil Nadu e-Sevai Maiyam or Taluk (Tahsildar) Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "तमिलनाडु समुदाय (जाति) प्रमाण पत्र",
+            "plainExplanation": "SC, ST, BC, MBC या DNC श्रेणी का आधिकारिक प्रमाण पत्र।",
+            "whereToGet": "तमिलनाडु ई-सेवा केंद्र (e-Sevai) या तालुका ऑफिस।"
+          },
+          "te-IN": {
+            "name": "తమిళనాడు కమ్యూనిటీ (కుల) సర్టిఫికెట్",
+            "plainExplanation": "SC, ST, BC, MBC లేదా DNC వర్గాన్ని చూపే అధికారిక పత్రం.",
+            "whereToGet": "తమిళనాడు e-Sevai కేంద్రం లేదా తాలూకా ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "தமிழ்நாடு சாதிச் சான்றிதழ் (Community Certificate)",
+            "plainExplanation": "நீங்கள் SC, ST, BC, MBC அல்லது DNC பிரிவைச் சேர்ந்தவர் என்பதைக் காட்டும் அரசு சான்றிதழ்.",
+            "whereToGet": "தமிழ்நாடு இ-சேவை மையம் (e-Sevai) அல்லது தாலுகா (வட்டாட்சியர்) அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ತಮಿಳುನಾಡು ಸಮುದಾಯ (ಜಾತಿ) ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "SC, ST, BC ಅಥವಾ MBC ವರ್ಗವನ್ನು ತೋರಿಸುವ ಅಧಿಕೃತ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ತಮಿಳುನಾಡು ಇ-ಸೇವಾ ಕೇಂದ್ರ ಅಥವಾ ತಾಲ್ಲೂಕು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Family Income Certificate",
+        "plainExplanation": "Certificate showing annual parental income is within Rs 2.5 lakh.",
+        "whereToGet": "e-Sevai Maiyam / Village Administrative Officer (VAO) / Taluk Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार का आय प्रमाण पत्र",
+            "plainExplanation": "प्रमाण पत्र कि सालाना पारिवारिक आय ₹2.5 लाख के भीतर है।",
+            "whereToGet": "ई-सेवा केंद्र, VAO या तालुका ऑफिस।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ ధృవీకరణ పత్రం",
+            "plainExplanation": "తల్లిదండ్రుల వార్షిక ఆదాయం ₹2.5 లక్షలలోపు ఉందని చూపే పత్రం.",
+            "whereToGet": "e-Sevai కేంద్రం, VAO లేదా తాలూకా ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்றிதழ்",
+            "plainExplanation": "பெற்றோரின் ஆண்டு வருமானம் ₹2.5 லட்சத்திற்குள் உள்ளது என்பதைக் காட்டும் சான்றிதழ்.",
+            "whereToGet": "இ-சேவை மையம், கிராம நிர்வாக அலுவலர் (VAO) அல்லது வட்டாட்சியர் அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬದ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಪೋಷಕರ ವಾರ್ಷಿಕ ಆದಾಯ ₹2.5 ಲಕ್ಷದೊಳಗಿದೆ ಎಂದು ತೋರಿಸುವ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ಇ-ಸೇವಾ ಕೇಂದ್ರ, VAO ಅಥವಾ ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "UMIS Student ID & College Bonafide",
+        "plainExplanation": "Your Tamil Nadu UMIS registration number and college enrollment certificate.",
+        "whereToGet": "Your College Scholarship Nodal Officer / Principal Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "UMIS छात्र ID और कॉलेज बोनाफाइड",
+            "plainExplanation": "आपका तमिलनाडु UMIS नंबर और कॉलेज नामांकन प्रमाण पत्र।",
+            "whereToGet": "आपके कॉलेज का छात्रवृत्ति नोडल ऑफिस / प्रिंसिपल।"
+          },
+          "te-IN": {
+            "name": "UMIS విద్యార్థి ID & కాలేజీ బోనఫైడ్",
+            "plainExplanation": "మీ తమిళనాడు UMIS రిజిస్ట్రేషన్ నంబర్ మరియు కాలేజీ ధృవీకరణ.",
+            "whereToGet": "మీ కాలేజీ స్కాలర్‌షిప్ నోడల్ ఆఫీసర్ / ప్రిన్సిపాల్."
+          },
+          "ta-IN": {
+            "name": "UMIS மாணவர் எண் & கல்லூரி போனஃபைட்",
+            "plainExplanation": "உங்கள் தமிழ்நாடு UMIS பதிவு எண் மற்றும் கல்லூரி படிப்புச் சான்றிதழ்.",
+            "whereToGet": "உங்கள் கல்லூரி உதவித்தொகை நோடல் அதிகாரி / முதல்வர் அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "UMIS ವಿದ್ಯಾರ್ಥಿ ID ಮತ್ತು ಕಾಲೇಜು ಬೋನಫೈಡ್",
+            "plainExplanation": "ನಿಮ್ಮ ತಮಿಳುನಾಡು UMIS ನೋಂದಣಿ ಸಂಖ್ಯೆ ಮತ್ತು ಕಾಲೇಜು ದಾಖಲಾತಿ ಪತ್ರ.",
+            "whereToGet": "ನಿಮ್ಮ ಕಾಲೇಜು ವಿದ್ಯಾರ್ಥಿವೇತನ ನೋಡಲ್ ಅಧಿಕಾರಿ / ಪ್ರಾಂಶುಪಾಲರು."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar-Seeded Bank Account",
+        "plainExplanation": "Student's active bank account linked with Aadhaar and NPCI for DBT.",
+        "whereToGet": "Your Bank branch (ask for NPCI Aadhaar seeding).",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार-सीडेड बैंक खाता",
+            "plainExplanation": "DBT के लिए आधार और NPCI से जुड़ा सक्रिय बैंक खाता।",
+            "whereToGet": "आपकी बैंक शाखा।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ సీడెడ్ బ్యాంక్ ఖాతా",
+            "plainExplanation": "DBT కోసం ఆధార్ మరియు NPCIతో అనుసంధానమైన బ్యాంక్ ఖాతా.",
+            "whereToGet": "మీ బ్యాంక్ బ్రాంచ్."
+          },
+          "ta-IN": {
+            "name": "ஆதார் இணைக்கப்பட்ட வங்கிக் கணக்கு",
+            "plainExplanation": "DBT பணப் பரிமாற்றத்திற்காக ஆதார் மற்றும் NPCI உடன் இணைக்கப்பட்ட வங்கிக் கணக்கு.",
+            "whereToGet": "உங்கள் வங்கிக் கிளை (NPCI ஆதார் சீடிங் செய்யவும்)."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಸೀಡೆಡ್ ಬ್ಯಾಂಕ್ ಖಾತೆ",
+            "plainExplanation": "DBT ಗಾಗಿ ಆಧಾರ್ ಮತ್ತು NPCI ಜೋಡಿಸಲಾದ ಸಕ್ರಿಯ ಬ್ಯಾಂಕ್ ಖಾತೆ.",
+            "whereToGet": "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ."
+          }
+        }
+      }
+    ],
+    "sourceType": "government",
+    "provider": "State Govt (Tamil Nadu)"
+  },
+  {
+    "id": "ka-ssp-post-matric",
+    "name": "Karnataka SSP Post-Matric Scholarship (Vidyasiri / Fee Concession)",
+    "level": "State Government (Karnataka)",
+    "states": [
+      "Karnataka"
+    ],
+    "classes": [
+      "11th",
+      "12th",
+      "diploma",
+      "degree",
+      "btech",
+      "pg"
+    ],
+    "categories": [
+      "SC",
+      "ST",
+      "OBC",
+      "BC",
+      "EWS",
+      "Minority"
+    ],
+    "maxIncome": 250000,
+    "benefit": "Full tuition fee reimbursement plus Rs 1,500 per month Vidyasiri food & accommodation assistance via Karnataka State Scholarship Portal (SSP).",
+    "i18n": {
+      "hi-IN": {
+        "name": "कर्नाटक SSP पोस्ट-मैट्रिक छात्रवृत्ति (विद्यासिरी)",
+        "level": "राज्य सरकार (कर्नाटक)",
+        "benefit": "कर्नाटक SSP पोर्टल के जरिए फीस भरपाई और ₹1,500 प्रति माह विद्यासिरी भोजन/आवास सहायता।",
+        "provider": "राज्य सरकार (कर्नाटक)"
+      },
+      "te-IN": {
+        "name": "కర్ణాటక SSP పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (విద్యాసిరి)",
+        "level": "రాష్ట్ర ప్రభుత్వం (కర్ణాటక)",
+        "benefit": "కర్ణాటక SSP ద్వారా ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్ మరియు నెలకు ₹1,500 విద్యాసిరి భోజన/వసతి సహాయం.",
+        "provider": "రాష్ట్ర ప్రభుత్వం (కర్ణాటక)"
+      },
+      "ta-IN": {
+        "name": "கர்நாடக SSP போஸ்ட்-மெட்ரிக் உதவித்தொகை (வித்யாசிரி)",
+        "level": "மாநில அரசு (கர்நாடகா)",
+        "benefit": "கர்நாடக SSP மூலம் முழு கல்விக்கட்டணத் திரும்பப்பெறுதல் மற்றும் மாதம் ₹1,500 வித்யாசிரி உணவு/தங்குமிட உதவி.",
+        "provider": "மாநில அரசு (கர்நாடகா)"
+      },
+      "kn-IN": {
+        "name": "ಕರ್ನಾಟಕ SSP ಪೋಸ್ಟ್-ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ (ವಿದ್ಯಾಸಿರಿ / ಶುಲ್ಕ ವಿನಾಯಿತಿ)",
+        "level": "ರಾಜ್ಯ ಸರ್ಕಾರ (ಕರ್ನಾಟಕ)",
+        "benefit": "ಕರ್ನಾಟಕ SSP ಪೋರ್ಟಲ್ ಮೂಲಕ ಸಂಪೂರ್ಣ ಬೋಧನಾ ಶುಲ್ಕ ಮರುಪಾವತಿ ಮತ್ತು ತಿಂಗಳಿಗೆ ₹1,500 ವಿದ್ಯಾಸಿರಿ ಊಟ ಹಾಗೂ ವಸತಿ ನೆರವು.",
+        "provider": "ರಾಜ್ಯ ಸರ್ಕಾರ (ಕರ್ನಾಟಕ)"
+      }
+    },
+    "documents": [
+      {
+        "name": "RD Number Caste & Income Certificate",
+        "plainExplanation": "Karnataka Revenue Department Caste and Income certificate with 15-digit RD number.",
+        "whereToGet": "Nadakacheri (Atalji Janasnehi Kendra), Grama One, or Tehsildar Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "RD नंबर जाति और आय प्रमाण पत्र",
+            "plainExplanation": "15 अंकों के RD नंबर वाला कर्नाटक जाति और आय प्रमाण पत्र।",
+            "whereToGet": "नाडकचेरी, ग्राम वन या तहसीलदार ऑफिस।"
+          },
+          "te-IN": {
+            "name": "RD నంబర్ కుల & ఆదాయ ధృవీకరణ పత్రం",
+            "plainExplanation": "15 అంకెల RD నంబర్ ఉన్న కర్ణాటక కుల మరియు ఆదాయ పత్రం.",
+            "whereToGet": "నాడకచేరి, గ్రామ వన్ లేదా తహసీల్దార్ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "RD எண் சாதி & வருமானச் சான்றிதழ்",
+            "plainExplanation": "15 இலக்க RD எண் கொண்ட கர்நாடக சாதி மற்றும் வருமானச் சான்றிதழ்.",
+            "whereToGet": "நாடகச்சேரி, கிராமா ஒன் அல்லது தாலுகா அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "RD ಸಂಖ್ಯೆಯ ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "15 ಅಂಕಿಯ RD ಸಂಖ್ಯೆ ಹೊಂದಿರುವ ಕರ್ನಾಟಕ ಕಂದಾಯ ಇಲಾಖೆಯ ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ನಾಡಕಚೇರಿ (ಅಟಲ್‌ಜಿ ಜನಸ್ನೇಹಿ ಕೇಂದ್ರ), ಗ್ರಾಮ ಒನ್ ಅಥವಾ ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "SATS ID / College Bonafide & Fee Receipt",
+        "plainExplanation": "Karnataka student SATS/University ID and college fee payment receipt.",
+        "whereToGet": "Your PUC, Diploma, Degree, or Engineering College Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "SATS ID / कॉलेज बोनाफाइड और फीस रसीद",
+            "plainExplanation": "कर्नाटक छात्र SATS / यूनिवर्सिटी ID और कॉलेज फीस रसीद।",
+            "whereToGet": "आपका PUC, डिग्री या इंजीनियरिंग कॉलेज ऑफिस।"
+          },
+          "te-IN": {
+            "name": "SATS ID / కాలేజీ బోనఫైడ్ & ఫీజు రసీదు",
+            "plainExplanation": "కర్ణాటక విద్యార్థి SATS / యూనివర్సిటీ ID మరియు ఫీజు రసీదు.",
+            "whereToGet": "మీ PUC, డిగ్రీ లేదా ఇంజనీరింగ్ కాలేజీ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "SATS ID / கல்லூரி போனஃபைட் & கட்டண ரசீது",
+            "plainExplanation": "கர்நாடக மாணவர் SATS / பல்கலைக்கழக எண் மற்றும் கட்டண ரசீது.",
+            "whereToGet": "உங்கள் PUC, பட்டப்படிப்பு அல்லது பொறியியல் கல்லூரி அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "SATS ID / ಕಾಲೇಜು ಬೋನಫೈಡ್ ಮತ್ತು ಶುಲ್ಕ ರಸೀದಿ",
+            "plainExplanation": "ಕರ್ನಾಟಕ ವಿದ್ಯಾರ್ಥಿ SATS / ವಿಶ್ವವಿದ್ಯಾಲಯ ID ಮತ್ತು ಕಾಲೇಜು ಶುಲ್ಕ ರಸೀದಿ.",
+            "whereToGet": "ನಿಮ್ಮ ಪಿಯುಸಿ, ಡಿಪ್ಲೊಮಾ, ಪದವಿ ಅಥವಾ ಎಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Kutumba ID & e-Attestation",
+        "plainExplanation": "Karnataka Kutumba family ID and online college e-Attestation ID.",
+        "whereToGet": "Karnataka Kutumba Portal and your College e-Attestation Officer.",
+        "i18n": {
+          "hi-IN": {
+            "name": "कुटुम्ब ID और ई-अटेस्टेशन",
+            "plainExplanation": "कर्नाटक कुटुम्ब परिवार ID और कॉलेज ऑनलाइन ई-अटेस्टेशन नंबर।",
+            "whereToGet": "कर्नाटक कुटुम्ब पोर्टल और कॉलेज ई-अटेस्टेशन अधिकारी।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ID & ఇ-అటెస్టేషన్",
+            "plainExplanation": "కర్ణాటక కుటుంబ ఫ్యామిలీ ID మరియు కాలేజీ ఇ-అటెస్టేషన్.",
+            "whereToGet": "కర్ణాటక కుటుంబ పోర్టల్ మరియు మీ కాలేజీ అధికారి."
+          },
+          "ta-IN": {
+            "name": "குடும்ப ID & இ-சான்றொப்பம் (e-Attestation)",
+            "plainExplanation": "கர்நாடக குடும்ப அடையாள எண் மற்றும் கல்லூரி e-Attestation எண்.",
+            "whereToGet": "கர்நாடக குடும்ப போர்ட்டல் மற்றும் கல்லூரி அதிகாரி."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬ ID ಮತ್ತು ಇ-ಅಟೆಸ್ಟೇಶನ್ (e-Attestation)",
+            "plainExplanation": "ಕರ್ನಾಟಕ ಕುಟುಂಬ ಐಡಿ ಮತ್ತು ಕಾಲೇಜು ಆನ್‌ಲೈನ್ ಇ-ಅಟೆಸ್ಟೇಶನ್ ಸಂಖ್ಯೆ.",
+            "whereToGet": "ಕರ್ನಾಟಕ ಕುಟುಂಬ ಪೋರ್ಟಲ್ ಮತ್ತು ನಿಮ್ಮ ಕಾಲೇಜು ಇ-ಅಟೆಸ್ಟೇಶನ್ ಅಧಿಕಾರಿ."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar-Seeded Bank Account (NPCI)",
+        "plainExplanation": "Student's Aadhaar-mapped bank account for SSP direct DBT.",
+        "whereToGet": "Your Bank branch (ask for NPCI mapping / Aadhaar seeding).",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार-सीडेड बैंक खाता (NPCI)",
+            "plainExplanation": "SSP DBT के लिए छात्र का आधार-मैप्ड बैंक खाता।",
+            "whereToGet": "आपकी बैंक शाखा।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ సీడెడ్ బ్యాంక్ ఖాతా (NPCI)",
+            "plainExplanation": "SSP నేరుగా డబ్బులు పంపడానికి ఆధార్ మ్యాప్ అయిన బ్యాంక్ ఖాతా.",
+            "whereToGet": "మీ బ్యాంక్ బ్రాంచ్."
+          },
+          "ta-IN": {
+            "name": "ஆதார் இணைக்கப்பட்ட வங்கிக் கணக்கு (NPCI)",
+            "plainExplanation": "SSP நேரடி பணப் பரிமாற்றத்திற்கான ஆதார் இணைக்கப்பட்ட வங்கிக் கணக்கு.",
+            "whereToGet": "உங்கள் வங்கிக் கிளை."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಸೀಡೆಡ್ ಬ್ಯಾಂಕ್ ಖಾತೆ (NPCI)",
+            "plainExplanation": "SSP ನೇರ DBT ವರ್ಗಾವಣೆಗಾಗಿ ಆಧಾರ್ ಮ್ಯಾಪ್ ಮಾಡಿದ ವಿದ್ಯಾರ್ಥಿಯ ಬ್ಯಾಂಕ್ ಖಾತೆ.",
+            "whereToGet": "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ (NPCI ಮ್ಯಾಪಿಂಗ್ ಕೇಳಿ)."
+          }
+        }
+      }
+    ],
+    "sourceType": "government",
+    "provider": "State Govt (Karnataka)"
+  },
+  {
+    "id": "up-post-matric",
+    "name": "Uttar Pradesh Post-Matric Scholarship (Dashmottar Scheme)",
+    "level": "State Government (Uttar Pradesh)",
+    "states": [
+      "Uttar Pradesh"
+    ],
+    "classes": [
+      "11th",
+      "12th",
+      "diploma",
+      "degree",
+      "btech",
+      "pg"
+    ],
+    "categories": [
+      "SC",
+      "ST",
+      "OBC",
+      "EWS",
+      "General",
+      "Minority"
+    ],
+    "maxIncome": 250000,
+    "benefit": "Tuition fee reimbursement and monthly scholarship allowance sent directly to Aadhaar-seeded bank accounts.",
+    "i18n": {
+      "hi-IN": {
+        "name": "उत्तर प्रदेश पोस्ट-मैट्रिक छात्रवृत्ति (दशमोत्तर योजना)",
+        "level": "राज्य सरकार (उत्तर प्रदेश)",
+        "benefit": "शुल्क प्रतिपूर्ति (फीस वापसी) और मासिक छात्रवृत्ति सीधे आधार-सीडेड बैंक खाते में।",
+        "provider": "राज्य सरकार (उत्तर प्रदेश)"
+      },
+      "te-IN": {
+        "name": "ఉత్తరప్రదేశ్ పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (దశమోత్తర పథకం)",
+        "level": "రాష్ట్ర ప్రభుత్వం (ఉత్తరప్రదేశ్)",
+        "benefit": "ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్ మరియు నెలవారీ భృతి నేరుగా ఆధార్ సీడెడ్ బ్యాంక్ ఖాతాలోకి.",
+        "provider": "రాష్ట్ర ప్రభుత్వం (ఉత్తరప్రదేశ్)"
+      },
+      "ta-IN": {
+        "name": "உத்தரப் பிரதேச போஸ்ட்-மெட்ரிக் உதவித்தொகை (தஸ்மோத்தர் திட்டம்)",
+        "level": "மாநில அரசு (உத்தரப் பிரதேசம்)",
+        "benefit": "கல்விக்கட்டணத் திரும்பப்பெறுதல் மற்றும் மாதாந்திர உதவித்தொகை நேரடியாக வங்கிக் கணக்கில்.",
+        "provider": "மாநில அரசு (உத்தரப் பிரதேசம்)"
+      },
+      "kn-IN": {
+        "name": "ಉತ್ತರ ಪ್ರದೇಶ ಪೋಸ್ಟ್-ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ (ದಶಮೋತ್ತರ ಯೋಜನೆ)",
+        "level": "ರಾಜ್ಯ ಸರ್ಕಾರ (ಉತ್ತರ ಪ್ರದೇಶ)",
+        "benefit": "ಬೋಧನಾ ಶುಲ್ಕ ಮರುಪಾವತಿ ಮತ್ತು ಮಾಸಿಕ ವಿದ್ಯಾರ್ಥಿವೇತನ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ.",
+        "provider": "ರಾಜ್ಯ ಸರ್ಕಾರ (ಉತ್ತರ ಪ್ರದೇಶ)"
+      }
+    },
+    "documents": [
+      {
+        "name": "UP Domicile (Niwas Praman Patra)",
+        "plainExplanation": "Certificate proving you live permanently in Uttar Pradesh.",
+        "whereToGet": "Tehsil / Lokvani / Jan Seva Kendra (CSC) via e-District UP.",
+        "i18n": {
+          "hi-IN": {
+            "name": "यूपी निवास प्रमाण पत्र",
+            "plainExplanation": "प्रमाण पत्र कि आप उत्तर प्रदेश के स्थायी निवासी हैं।",
+            "whereToGet": "तहसील / लोकवाणी / जन सेवा केंद्र (CSC) ई-डिस्ट्रिक्ट यूपी द्वारा।"
+          },
+          "te-IN": {
+            "name": "UP నివాస ధృవీకరణ పత్రం",
+            "plainExplanation": "మీరు ఉత్తరప్రదేశ్ శాశ్వత నివాసి అని నిరూపించే పత్రం.",
+            "whereToGet": "తహసీల్ / జన్ సేవా కేంద్రం (CSC)."
+          },
+          "ta-IN": {
+            "name": "உ.பி. இருப்பிடச் சான்றிதழ்",
+            "plainExplanation": "நீங்கள் உத்தரப் பிரதேசத்தின் நிரந்தர குடியிருப்பாளர் என்பதற்கான சான்று.",
+            "whereToGet": "தாலுகா / ஜன் சேவா கேந்திரா (CSC)."
+          },
+          "kn-IN": {
+            "name": "ಯುಪಿ ವಾಸಸ್ಥಳ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ನೀವು ಉತ್ತರ ಪ್ರದೇಶದ ಶಾಶ್ವತ ನಿವಾಸಿ ಎಂಬುದಕ್ಕೆ ದಾಖಲೆ.",
+            "whereToGet": "ತಹಶೀಲ್ / ಜನ ಸೇವಾ ಕೇಂದ್ರ (CSC)."
+          }
+        }
+      },
+      {
+        "name": "Income Certificate (Aay Praman Patra)",
+        "plainExplanation": "Proof that family income is within Rs 2 lakh (General/OBC/Minority) or Rs 2.5 lakh (SC/ST).",
+        "whereToGet": "Tehsildar office or Jan Seva Kendra (e-District UP).",
+        "i18n": {
+          "hi-IN": {
+            "name": "आय प्रमाण पत्र (ई-डिस्ट्रिक्ट UP)",
+            "plainExplanation": "प्रमाण कि परिवार की आय ₹2 लाख (Gen/OBC/Minority) या ₹2.5 लाख (SC/ST) के भीतर है।",
+            "whereToGet": "तहसीलदार ऑफिस या जन सेवा केंद्र (e-District UP)।"
+          },
+          "te-IN": {
+            "name": "ఆదాయ ధృవీకరణ పత్రం (ఆయ్ ప్రమాణ్ పత్ర్)",
+            "plainExplanation": "కుటుంబ ఆదాయం ₹2 లక్షలు (OBC/Gen) లేదా ₹2.5 లక్షలు (SC/ST) లోపు ఉందని చూపే పత్రం.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు లేదా జన్ సేవా కేంద్రం."
+          },
+          "ta-IN": {
+            "name": "வருமானச் சான்றிதழ் (e-District UP)",
+            "plainExplanation": "குடும்ப வருமானம் ₹2 லட்சம் (OBC/Gen) அல்லது ₹2.5 லட்சம் (SC/ST)க்குள் உள்ளதற்கான சான்று.",
+            "whereToGet": "தாலுகா அலுவலகம் அல்லது ஜன் சேவா கேந்திரா."
+          },
+          "kn-IN": {
+            "name": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ (e-District UP)",
+            "plainExplanation": "ಕುಟುಂಬ ಆದಾಯ ₹2 ಲಕ್ಷ (OBC/Gen) ಅಥವಾ ₹2.5 ಲಕ್ಷ (SC/ST) ಒಳಗಿದೆ ಎಂಬುದಕ್ಕೆ ಪುರಾವೆ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ಜನ ಸೇವಾ ಕೇಂದ್ರ."
+          }
+        }
+      },
+      {
+        "name": "Caste Certificate (Jati Praman Patra)",
+        "plainExplanation": "Required for SC, ST, and OBC students to claim reserved category benefits.",
+        "whereToGet": "Tehsildar office or Jan Seva Kendra.",
+        "i18n": {
+          "hi-IN": {
+            "name": "जाति प्रमाण पत्र",
+            "plainExplanation": "SC, ST और OBC छात्रों के लिए आरक्षित छात्रवृत्ति का लाभ लेने हेतु आवश्यक।",
+            "whereToGet": "तहसीलदार ऑफिस या जन सेवा केंद्र।"
+          },
+          "te-IN": {
+            "name": "కుల ధృవీకరణ పత్రం",
+            "plainExplanation": "SC, ST మరియు OBC విద్యార్థులకు రిజర్వ్‌డ్ ప్రయోజనాల కోసం అవసరం.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు లేదా జన్ సేవా కేంద్రం."
+          },
+          "ta-IN": {
+            "name": "சாதிச் சான்றிதழ்",
+            "plainExplanation": "SC, ST மற்றும் OBC மாணவர்களுக்கு இடஒதுக்கீட்டுச் சலுகை பெறத் தேவை.",
+            "whereToGet": "தாலுகா அலுவலகம் அல்லது ஜன் சேவா கேந்திரா."
+          },
+          "kn-IN": {
+            "name": "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "SC, ST ಮತ್ತು OBC ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೀಸಲಾತಿ ಸೌಲಭ್ಯ ಪಡೆಯಲು ಅಗತ್ಯ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ಜನ ಸೇವಾ ಕೇಂದ್ರ."
+          }
+        }
+      },
+      {
+        "name": "Fee Receipt, Bonafide & Aadhaar-Seeded Bank Passbook",
+        "plainExplanation": "College fee receipt, enrollment confirmation, and NPCI-mapped bank account.",
+        "whereToGet": "School/College Office and your Bank branch.",
+        "i18n": {
+          "hi-IN": {
+            "name": "फीस रसीद, बोनाफाइड और आधार-सीडेड बैंक पासबुक",
+            "plainExplanation": "कॉलेज फीस रसीद, दाखिले का प्रमाण और NPCI-मैप्ड बैंक खाता।",
+            "whereToGet": "स्कूल/कॉलेज ऑफिस और आपकी बैंक शाखा।"
+          },
+          "te-IN": {
+            "name": "ఫీజు రసీదు, బోనఫైడ్ & ఆధార్ సీడెడ్ బ్యాంక్ పాస్‌బుక్",
+            "plainExplanation": "కాలేజీ ఫీజు రసీదు, ఎన్‌రోల్‌మెంట్ ధృవీకరణ మరియు NPCI-మ్యాప్డ్ బ్యాంక్ ఖాతా.",
+            "whereToGet": "స్కూల్/కాలేజీ ఆఫీసు మరియు మీ బ్యాంక్ బ్రాంచ్."
+          },
+          "ta-IN": {
+            "name": "கட்டண ரசீது, போனஃபைட் & வங்கி பாஸ்புக்",
+            "plainExplanation": "கல்லூரி கட்டண ரசீது, படிப்புச் சான்று மற்றும் NPCI இணைக்கப்பட்ட வங்கிக் கணக்கு.",
+            "whereToGet": "பள்ளி/கல்லூரி அலுவலகம் மற்றும் உங்கள் வங்கிக் கிளை."
+          },
+          "kn-IN": {
+            "name": "ಶುಲ್ಕ ರಸೀದಿ, ಬೋನಫೈಡ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "plainExplanation": "ಕಾಲೇಜು ಶುಲ್ಕ ರಸೀದಿ, ದಾಖಲಾತಿ ದೃಢೀಕರಣ ಮತ್ತು NPCI ಮ್ಯಾಪ್ ಆದ ಬ್ಯಾಂಕ್ ಖಾತೆ.",
+            "whereToGet": "ಶಾಲೆ/ಕಾಲೇಜು ಕಚೇರಿ ಮತ್ತು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ."
+          }
+        }
+      }
+    ],
+    "sourceType": "government",
+    "provider": "State Govt (Uttar Pradesh)"
+  },
+  {
+    "id": "mahadbt-post-matric",
+    "name": "Maharashtra MahaDBT Post-Matric Scholarship",
+    "level": "State Government (Maharashtra)",
+    "states": [
+      "Maharashtra"
+    ],
+    "classes": [
+      "11th",
+      "12th",
+      "diploma",
+      "degree",
+      "btech",
+      "pg"
+    ],
+    "categories": [
+      "SC",
+      "ST",
+      "OBC",
+      "BC",
+      "EWS",
+      "General",
+      "Minority"
+    ],
+    "maxIncome": 800000,
+    "benefit": "50% to 100% tuition and exam fee waiver plus maintenance allowance under MahaDBT State Post-Matric schemes.",
+    "i18n": {
+      "hi-IN": {
+        "name": "महाराष्ट्र MahaDBT पोस्ट-मैट्रिक छात्रवृत्ति",
+        "level": "राज्य सरकार (महाराष्ट्र)",
+        "benefit": "MahaDBT के तहत 50% से 100% ट्यूशन व परीक्षा शुल्क माफी और निर्वाह भत्ता।",
+        "provider": "राज्य सरकार (महाराष्ट्र)"
+      },
+      "te-IN": {
+        "name": "మహారాష్ట్ర MahaDBT పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్",
+        "level": "రాష్ట్ర ప్రభుత్వం (మహారాష్ట్ర)",
+        "benefit": "MahaDBT పథకాల కింద 50% నుండి 100% వరకు ట్యూషన్ మరియు పరీక్ష ఫీజు మాఫీ + భృతి.",
+        "provider": "రాష్ట్ర ప్రభుత్వం (మహారాಷ್ಟ్ర)"
+      },
+      "ta-IN": {
+        "name": "மகாராஷ்டிரா MahaDBT போஸ்ட்-மெட்ரிக் உதவித்தொகை",
+        "level": "மாநில அரசு (மகாராஷ்டிரா)",
+        "benefit": "MahaDBT திட்டங்களின் கீழ் 50% முதல் 100% கல்வி மற்றும் தேர்வுக் கட்டணத் தள்ளுபடி + உதவித்தொகை.",
+        "provider": "மாநில அரசு (மகாராஷ்டிரா)"
+      },
+      "kn-IN": {
+        "name": "ಮಹಾರಾಷ್ಟ್ರ MahaDBT ಪೋಸ್ಟ್-ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "level": "ರಾಜ್ಯ ಸರ್ಕಾರ (ಮಹಾರಾಷ್ಟ್ರ)",
+        "benefit": "MahaDBT ಯೋಜನೆಗಳಡಿ 50% ರಿಂದ 100% ಬೋಧನಾ ಮತ್ತು ಪರೀಕ್ಷಾ ಶುಲ್ಕ ಮನ್ನಾ + ಭತ್ಯೆ.",
+        "provider": "ರಾಜ್ಯ ಸರ್ಕಾರ (ಮಹಾರಾಷ್ಟ್ರ)"
+      }
+    },
+    "documents": [
+      {
+        "name": "Maharashtra Domicile Certificate",
+        "plainExplanation": "Official proof that you have lived in Maharashtra for 15+ years or completed 10th/12th there.",
+        "whereToGet": "Tehsildar office, Setu Kendra, or Aaple Sarkar Seva Kendra.",
+        "i18n": {
+          "hi-IN": {
+            "name": "महाराष्ट्र अधिवास (डोमिसाइल) प्रमाण पत्र",
+            "plainExplanation": "सरकारी प्रमाण कि आप 15+ वर्षों से महाराष्ट्र में रहते हैं या वहीं से 10वीं/12वीं की है।",
+            "whereToGet": "तहसीलदार ऑफिस, सेतु केंद्र या आपले सरकार सेवा केंद्र।"
+          },
+          "te-IN": {
+            "name": "మహారాష్ట్ర డొమిసైల్ సర్టిఫికెట్",
+            "plainExplanation": "మీరు 15+ ఏళ్లుగా మహారాష్ట్రలో నివసిస్తున్నారని లేదా అక్కడే 10/12వ చదివారని చూపే పత్రం.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు, సేతు కేంద్రం లేదా ఆప్లే సర్కార్ సేవా కేంద్రం."
+          },
+          "ta-IN": {
+            "name": "மகாராஷ்டிரா இருப்பிடச் சான்றிதழ்",
+            "plainExplanation": "நீங்கள் 15+ ஆண்டுகளாக மகாராஷ்டிராவில் வசிக்கிறீர்கள் என்பதற்கான அரசுச் சான்று.",
+            "whereToGet": "தாலுகா அலுவலகம், சேது கேந்திரா அல்லது ஆப்லே சர்க்கார் மையம்."
+          },
+          "kn-IN": {
+            "name": "ಮಹಾರಾಷ್ಟ್ರ ವಾಸಸ್ಥಳ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ನೀವು 15+ ವರ್ಷಗಳಿಂದ ಮಹಾರಾಷ್ಟ್ರದಲ್ಲಿ ವಾಸಿಸುತ್ತಿದ್ದೀರಿ ಎಂಬುದಕ್ಕೆ ಸರ್ಕಾರಿ ದಾಖಲೆ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ, ಸೇತು ಕೇಂದ್ರ ಅಥವಾ ಆಪ್ಲೆ ಸರ್ಕಾರ್ ಸೇವಾ ಕೇಂದ್ರ."
+          }
+        }
+      },
+      {
+        "name": "Family Income Certificate (Tehsildar)",
+        "plainExplanation": "Official income proof (up to Rs 2.5 lakh for full SC/ST benefit, up to Rs 8 lakh for EBC/OBC fee waiver).",
+        "whereToGet": "Tehsildar office or MahaOnline / Aaple Sarkar Kendra.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार का आय प्रमाण पत्र (तहसीलदार)",
+            "plainExplanation": "सरकारी आय प्रमाण (SC/ST के लिए ₹2.5 लाख तक, EBC/OBC शुल्क माफी के लिए ₹8 लाख तक)।",
+            "whereToGet": "तहसीलदार ऑफिस या महाऑनलाइन / आपले सरकार केंद्र।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ ధృవీకరణ పత్రం (తహసీల్దార్)",
+            "plainExplanation": "SC/ST పూర్తి ప్రయోజనాలకు ₹2.5 లక్షలు, EBC/OBC ఫీజు మాఫీకి ₹8 లక్షల లోపు ఆదాయ పత్రం.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు లేదా ఆప్లే సర్కార్ కేంద్రం."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்றிதழ் (வட்டாட்சியர்)",
+            "plainExplanation": "SC/ST-க்கு ₹2.5 லட்சம், EBC/OBC கட்டணச் சலுகைக்கு ₹8 லட்சம் வரையிலான வருமானச் சான்று.",
+            "whereToGet": "தாலுகா அலுவலகம் அல்லது ஆப்லே சர்க்கார் மையம்."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬದ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ (ತಹಶೀಲ್ದಾರ್)",
+            "plainExplanation": "SC/ST ಪೂರ್ಣ ಲಾಭಕ್ಕೆ ₹2.5 ಲಕ್ಷ, EBC/OBC ಶುಲ್ಕ ವಿನಾಯಿತಿಗೆ ₹8 ಲಕ್ಷದೊಳಗಿನ ಆದಾಯ ಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ಆಪ್ಲೆ ಸರ್ಕಾರ್ ಕೇಂದ್ರ."
+          }
+        }
+      },
+      {
+        "name": "Caste & Caste Validity Certificate",
+        "plainExplanation": "Caste certificate (and Validity for professional courses like B.Tech) for SC/ST/OBC/VJNT.",
+        "whereToGet": "Sub-Divisional Officer (SDO) / Tehsildar and Caste Scrutiny Committee.",
+        "i18n": {
+          "hi-IN": {
+            "name": "जाति और जाति वैधता प्रमाण पत्र",
+            "plainExplanation": "SC/ST/OBC/VJNT के लिए जाति प्रमाण पत्र (और B.Tech जैसे कोर्स के लिए वैलिडिटी)।",
+            "whereToGet": "SDO / तहसीलदार ऑफिस और जाति जांच समिति।"
+          },
+          "te-IN": {
+            "name": "కుల మరియు కుల ధృవీకరణ (వాలిడిటీ) పత్రం",
+            "plainExplanation": "SC/ST/OBC/VJNT విద్యార్థుల కోసం కుల పత్రం (బీటెక్ వంటి కోర్సులకు వాలిడిటీ పత్రం).",
+            "whereToGet": "SDO / తహసీల్దార్ ఆఫీసు మరియు క్యాస్ట్ స్క్రూటినీ కమిటీ."
+          },
+          "ta-IN": {
+            "name": "சாதி & சாதிச் செல்லுபடி சான்றிதழ்",
+            "plainExplanation": "SC/ST/OBC/VJNT மாணவர்களுக்கான சாதி மற்றும் செல்லுபடி சான்றிதழ்.",
+            "whereToGet": "SDO / தாலுகா அலுவலகம் மற்றும் சாதி ஆய்வுக் குழு."
+          },
+          "kn-IN": {
+            "name": "ಜಾತಿ ಮತ್ತು ಜಾತಿ ಸಿಂಧುತ್ವ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "SC/ST/OBC/VJNT ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಜಾತಿ ಮತ್ತು ಸಿಂಧುತ್ವ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "SDO / ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಮತ್ತು ಜಾತಿ ಪರಿಶೀಲನಾ ಸಮಿತಿ."
+          }
+        }
+      },
+      {
+        "name": "Bonafide, CAP Allotment & Aadhaar-Seeded Bank Account",
+        "plainExplanation": "College enrollment letter, previous marksheet, and Aadhaar-linked bank passbook.",
+        "whereToGet": "College Administrative Office and your Bank branch.",
+        "i18n": {
+          "hi-IN": {
+            "name": "बोनाफाइड, CAP अलॉटमेंट और आधार-सीडेड बैंक खाता",
+            "plainExplanation": "कॉलेज दाखिला पत्र, पिछली मार्कशीट और आधार से जुड़ा बैंक पासबुक।",
+            "whereToGet": "कॉलेज एडमिनिस्ट्रेटिव ऑफिस और आपकी बैंक शाखा।"
+          },
+          "te-IN": {
+            "name": "బోనఫైడ్, CAP అలాట్‌మెంట్ & ఆధార్ సీడెడ్ బ్యాంక్ ఖాతా",
+            "plainExplanation": "కాలేజీ ఎన్‌రోల్‌మెంట్ పత్రం, గత మార్క్‌షీట్ మరియు ఆధార్ లింక్ అయిన బ్యాంక్ పాస్‌బుక్.",
+            "whereToGet": "కాలేజీ అడ్మినిస్ట్రేటివ్ ఆఫీసు మరియు మీ బ్యాంక్ బ్రాంచ్."
+          },
+          "ta-IN": {
+            "name": "போனஃபைட், CAP ஒதுக்கீடு & ஆதார் இணைக்கப்பட்ட வங்கிக் கணக்கு",
+            "plainExplanation": "கல்லூரி சேர்க்கைக் கடிதம், முந்தைய மதிப்பெண் பட்டியல் மற்றும் ஆதார் இணைக்கப்பட்ட பாஸ்புக்.",
+            "whereToGet": "கல்லூரி அலுவலகம் மற்றும் உங்கள் வங்கிக் கிளை."
+          },
+          "kn-IN": {
+            "name": "ಬೋನಫೈಡ್, CAP ಹಂಚಿಕೆ ಪತ್ರ ಮತ್ತು ಆಧಾರ್ ಜೋಡಿಸಿದ ಬ್ಯಾಂಕ್ ಖಾತೆ",
+            "plainExplanation": "ಕಾಲೇಜು ದಾಖಲಾತಿ ಪತ್ರ, ಹಿಂದಿನ ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್.",
+            "whereToGet": "ಕಾಲೇಜು ಕಚೇರಿ ಮತ್ತು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ."
+          }
+        }
+      }
+    ],
+    "sourceType": "government",
+    "provider": "State Govt (Maharashtra)"
+  }
+]

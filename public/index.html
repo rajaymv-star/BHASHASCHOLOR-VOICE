@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BhashaScholar Voice — Scholarship Saathi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans+Kannada:wght@400;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700;800&family=Noto+Sans+Telugu:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%231E3A8A'/><text x='50%25' y='56%25' font-size='34' text-anchor='middle' fill='%23ffffff'>🎓</text></svg>"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="desktop-stage">
+    <div class="app-shell">
+      <!-- 1. Persistent Top Anti-Fraud Banner -->
+      <div class="anti-fraud-banner" role="alert" aria-live="polite">
+        <span class="anti-fraud-badge" aria-hidden="true">🛡️</span>
+        <span id="antiFraudBannerText" class="anti-fraud-copy">
+          <strong data-i18n="antiFraudBannerStrong">100% Free Govt &amp; Bank/CSR Service</strong><span data-i18n="antiFraudBannerRest"> — Government AND genuine Bank/CSR scholarships are 100% free; never pay any agent or cyber café for approval.</span>
+        </span>
+      </div>
+
+      <!-- STARTUP 5-LANGUAGE SELECTION SCREEN -->
+      <section id="languageWelcomeScreen" class="welcome-screen" aria-label="Choose your language">
+        <div class="welcome-hero-card">
+          <div class="welcome-emblem" aria-hidden="true">
+            <svg width="42" height="42" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="22" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.45)" stroke-width="1.5"/>
+              <path d="M24 11L9 18L24 25L39 18L24 11Z" fill="#FFFFFF"/>
+              <path d="M14 21.5V28.5C14 31.8 18.5 34.5 24 34.5C29.5 34.5 34 31.8 34 28.5V21.5L24 26L14 21.5Z" fill="#FDE68A"/>
+              <path d="M37 20V29" stroke="#FDE68A" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h1 class="welcome-title">BhashaScholar Voice</h1>
+          <p class="welcome-tagline">Scholarship Saathi • Voice-First Rural Student Guide</p>
+          <p class="welcome-prompt">
+            Choose your language • अपनी भाषा चुनें • మీ భాషను ఎంచుకోండి • உங்கள் மொழியைத் தேர்ந்தெடுக்கவும் • ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ
+          </p>
+        </div>
+
+        <div class="language-grid" role="list">
+          <div class="language-tile-wrap" role="listitem">
+            <button type="button" class="language-tile" data-lang="en-IN">
+              <span class="lang-glyph" aria-hidden="true">A</span>
+              <span class="lang-tile-text">
+                <span class="lang-native">English</span>
+                <span class="lang-english">English (India)</span>
+              </span>
+              <span class="lang-arrow" aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="lang-preview-btn" data-preview-lang="en-IN" data-preview-text="Namaste! Welcome to BhashaScholar Voice." title="Preview English voice" aria-label="Preview English voice">🔊</button>
+          </div>
+
+          <div class="language-tile-wrap" role="listitem">
+            <button type="button" class="language-tile" data-lang="hi-IN">
+              <span class="lang-glyph" aria-hidden="true">अ</span>
+              <span class="lang-tile-text">
+                <span class="lang-native">हिन्दी</span>
+                <span class="lang-english">Hindi</span>
+              </span>
+              <span class="lang-arrow" aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="lang-preview-btn" data-preview-lang="hi-IN" data-preview-text="नमस्ते! ग्रामीण छात्रवृत्ति वॉयस असिस्टेंट में आपका स्वागत है।" title="Preview Hindi voice" aria-label="Preview Hindi voice">🔊</button>
+          </div>
+
+          <div class="language-tile-wrap" role="listitem">
+            <button type="button" class="language-tile" data-lang="te-IN">
+              <span class="lang-glyph" aria-hidden="true">అ</span>
+              <span class="lang-tile-text">
+                <span class="lang-native">తెలుగు</span>
+                <span class="lang-english">Telugu</span>
+              </span>
+              <span class="lang-arrow" aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="lang-preview-btn" data-preview-lang="te-IN" data-preview-text="నమస్తే! గ్రామీణ స్కాలర్‌షిప్ వాయిస్ అసిస్టెంట్‌కు స్వాగతం." title="Preview Telugu voice" aria-label="Preview Telugu voice">🔊</button>
+          </div>
+
+          <div class="language-tile-wrap" role="listitem">
+            <button type="button" class="language-tile" data-lang="ta-IN">
+              <span class="lang-glyph" aria-hidden="true">அ</span>
+              <span class="lang-tile-text">
+                <span class="lang-native">தமிழ்</span>
+                <span class="lang-english">Tamil</span>
+              </span>
+              <span class="lang-arrow" aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="lang-preview-btn" data-preview-lang="ta-IN" data-preview-text="வணக்கம்! கிராமிய உதவித்தொகை குரல் உதவியாளருக்கு வரவேற்கிறோம்." title="Preview Tamil voice" aria-label="Preview Tamil voice">🔊</button>
+          </div>
+
+          <div class="language-tile-wrap" role="listitem">
+            <button type="button" class="language-tile" data-lang="kn-IN">
+              <span class="lang-glyph" aria-hidden="true">ಅ</span>
+              <span class="lang-tile-text">
+                <span class="lang-native">ಕನ್ನಡ</span>
+                <span class="lang-english">Kannada</span>
+              </span>
+              <span class="lang-arrow" aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="lang-preview-btn" data-preview-lang="kn-IN" data-preview-text="ನಮಸ್ಕಾರ! ಗ್ರಾಮೀಣ ವಿದ್ಯಾರ್ಥಿವೇತನ ಧ್ವನಿ ಸಹಾಯಕಕ್ಕೆ ಸ್ವಾಗತ." title="Preview Kannada voice" aria-label="Preview Kannada voice">🔊</button>
+          </div>
+        </div>
+
+        <div id="welcomeStatusPill" class="welcome-status-pill">
+          <span class="status-dot"></span>
+          <span id="welcomeStatusText" data-i18n="modeChecking">Checking mode...</span>
+        </div>
+      </section>
+
+      <!-- MAIN VOICE ASSISTANT SCREEN (hidden until language chosen) -->
+      <div id="mainAssistantScreen" class="main-assistant-screen hidden">
+        <!-- 2. Compact Civic-Tech Header -->
+        <header class="app-header">
+          <div class="header-top">
+            <div class="brand">
+              <div class="brand-logo" aria-hidden="true">🎓</div>
+              <div>
+                <h1 class="brand-title" data-i18n="appTitle">BhashaScholar Voice</h1>
+                <p class="brand-subtitle" data-i18n="appSubtitle">Scholarship Saathi • Rural Student Guide</p>
+              </div>
+            </div>
+            <div class="status-group">
+              <button
+                type="button"
+                id="changeLanguageBtn"
+                class="icon-pill-btn change-lang-btn"
+                data-i18n="changeLanguageBtn"
+              >
+                🌐 Change Language
+              </button>
+              <button
+                type="button"
+                id="ttsToggleBtn"
+                class="icon-pill-btn"
+                aria-pressed="true"
+                title="Toggle voice readback"
+                data-i18n="voiceOn"
+              >
+                🔊 Voice On
+              </button>
+              <div id="modeStatusPill" class="status-pill" aria-live="polite">
+                <span class="status-dot"></span>
+                <span id="modeStatusText" data-i18n="modeChecking">Checking mode...</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive 5-Step Progress Stepper -->
+          <nav class="step-progress" aria-label="Application Progress">
+            <button type="button" class="step-item active" data-step="1" title="Jump to Eligibility">
+              <span class="step-num" data-default-num="1">1</span>
+              <span class="step-label" data-i18n="stepEligibility">Eligibility</span>
+            </button>
+            <button type="button" class="step-item" data-step="2" title="Jump to Schemes">
+              <span class="step-num" data-default-num="2">2</span>
+              <span class="step-label" data-i18n="stepMatches">Schemes</span>
+            </button>
+            <button type="button" class="step-item" data-step="3" title="Jump to Documents">
+              <span class="step-num" data-default-num="3">3</span>
+              <span class="step-label" data-i18n="stepDocuments">Documents</span>
+            </button>
+            <button type="button" class="step-item" data-step="4" title="Jump to Form">
+              <span class="step-num" data-default-num="4">4</span>
+              <span class="step-label" data-i18n="stepGuidedForm">Form</span>
+            </button>
+            <button type="button" class="step-item" data-step="5" title="Jump to Confirm">
+              <span class="step-num" data-default-num="5">5</span>
+              <span class="step-label" data-i18n="stepConfirm">Confirm</span>
+            </button>
+          </nav>
+        </header>
+
+        <!-- 3. Conversation Stage -->
+        <main class="conversation-stage" id="conversationStage">
+          <!-- Live Student Profile Pill Bar -->
+          <section id="profileStrip" class="profile-strip hidden" aria-label="Captured Student Details"></section>
+
+          <!-- Scrollable Transcript Bubbles -->
+          <div id="transcriptList" class="transcript-list" aria-live="polite"></div>
+
+          <!-- Dynamic Stage Card Area -->
+          <section id="dynamicCardContainer" class="dynamic-card-container" aria-live="polite"></section>
+        </main>
+
+        <!-- 4. Centerpiece Microphone Dock & Tucked Fallback -->
+        <footer class="voice-dock">
+          <!-- Contextual Glossary Quick Chips -->
+          <div id="glossaryStrip" class="glossary-strip hidden" aria-label="Tap a term to hear plain meaning">
+            <span class="glossary-strip-title" data-i18n="glossaryTitle">Tap a term to hear simple meaning:</span>
+            <div id="glossaryChipsContainer" class="glossary-chips"></div>
+          </div>
+
+          <!-- Live Voice Status, Auto-Listen Pill, 5-Bar Equalizer & Interim Transcript -->
+          <div id="voiceLiveIndicator" class="voice-live-indicator">
+            <div class="voice-dock-top">
+              <div class="voice-status-row">
+                <div id="speakingWave" class="speaking-wave hidden" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+                <span id="voiceStatusLabel" data-i18n="readyVoice">Tap the mic and speak naturally</span>
+              </div>
+              <button
+                type="button"
+                id="autoListenBtn"
+                class="auto-listen-pill is-on"
+                aria-pressed="true"
+                data-i18n="autoListenOn"
+              >
+                🎙️ Auto-Listen On
+              </button>
+            </div>
+            <span id="interimTranscript" class="interim-transcript"></span>
+          </div>
+
+          <!-- Primary Voice Controls Row -->
+          <div class="mic-control-row">
+            <button type="button" id="helpTermBtn" class="helper-btn" title="Explain confusing words">
+              <span class="helper-icon" aria-hidden="true">❓</span>
+              <span data-i18n="helpTermBtn">What does this mean?</span>
+            </button>
+
+            <div class="mic-center-col">
+              <button type="button" id="micBtn" class="mic-btn" aria-label="Tap and Speak">
+                <span class="mic-ripple-ring ring-1" aria-hidden="true"></span>
+                <span class="mic-ripple-ring ring-2" aria-hidden="true"></span>
+                <span class="mic-icon" aria-hidden="true">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                    <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                    <line x1="12" y1="19" x2="12" y2="22"/>
+                  </svg>
+                </span>
+              </button>
+              <span class="mic-caption" id="micBtnLabel" data-i18n="tapSpeak">Tap &amp; Speak</span>
+            </div>
+
+            <div class="right-helpers">
+              <button type="button" id="repeatBtn" class="helper-btn" title="Repeat last question">
+                <span class="helper-icon" aria-hidden="true">🔁</span>
+                <span data-i18n="repeatBtn">Repeat</span>
+              </button>
+              <button type="button" id="restartBtn" class="helper-btn helper-btn-subtle" title="Start over">
+                <span class="helper-icon" aria-hidden="true">↺</span>
+                <span data-i18n="restartBtn">Start Over</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 5. Tucked Type-Instead / Sample Replies Drawer -->
+          <div class="fallback-wrapper">
+            <button
+              type="button"
+              id="fallbackToggleBtn"
+              class="fallback-toggle-btn"
+              aria-expanded="false"
+              aria-controls="fallbackPanel"
+            >
+              <span id="fallbackToggleText" data-i18n="fallbackToggle">⌨️ Type instead / Sample replies</span>
+              <span id="fallbackChevron">▸</span>
+            </button>
+
+            <div id="fallbackPanel" class="fallback-panel" aria-hidden="true">
+              <div class="fallback-panel-inner">
+                <div id="quickReplyChips" class="quick-reply-chips" aria-label="Sample student replies"></div>
+                <form id="textReplyForm" class="text-reply-form">
+                  <label for="textReplyInput" class="sr-only">Type your reply</label>
+                  <input
+                    type="text"
+                    id="textReplyInput"
+                    class="text-reply-input"
+                    placeholder="Type here (e.g., I want to apply for a scholarship)..."
+                    data-i18n-placeholder="inputPlaceholder"
+                    autocomplete="off"
+                  />
+                  <button type="submit" id="sendTextBtn" class="send-text-btn" data-i18n="sendBtn">Send</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <!-- WhatsApp Share Modal -->
+  <div id="whatsappShareModal" class="wa-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="waModalTitle">
+    <div class="wa-modal-card">
+      <div class="wa-modal-header">
+        <h2 id="waModalTitle" class="wa-modal-title" data-i18n="waModalTitle">Share with Family on WhatsApp</h2>
+        <button type="button" id="waModalCloseBtn" class="wa-modal-close" aria-label="Close">✕</button>
+      </div>
+      <div class="wa-modal-body">
+        <div class="wa-phone-group">
+          <label for="waPhoneInput" class="wa-phone-label" data-i18n="waPhoneLabel">Family WhatsApp Number (optional)</label>
+          <input
+            type="tel"
+            id="waPhoneInput"
+            class="wa-phone-input"
+            placeholder="e.g. 9876543210 (leave blank to pick contact)"
+            data-i18n-placeholder="waPhonePlaceholder"
+            autocomplete="tel"
+          />
+          <p id="waPhoneError" class="wa-phone-error hidden" role="alert"></p>
+        </div>
+        <textarea id="waModalPreview" class="wa-modal-preview" readonly rows="7" aria-label="WhatsApp message preview"></textarea>
+        <div id="waCopyToast" class="wa-copy-toast" role="status" aria-live="polite" data-i18n="waCopiedToast">✓ Copied!</div>
+      </div>
+      <div class="wa-modal-actions">
+        <button type="button" id="waCopyBtn" class="action-secondary-btn" data-i18n="waCopyBtn">📋 Copy Message</button>
+        <a id="waOpenLink" class="whatsapp-share-btn wa-modal-open-btn" href="https://wa.me/" target="_blank" rel="noopener noreferrer" data-i18n="waOpenBtn">Open WhatsApp →</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1186 @@
+[
+  {
+    "id": "hdfc-parivartan-ecss",
+    "sourceType": "private",
+    "provider": "HDFC Bank",
+    "name": "HDFC Bank Parivartan ECSS Programme",
+    "level": "Bank / Private CSR",
+    "states": ["ALL"],
+    "classes": ["1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th", "9th", "10th", "11th", "12th", "diploma", "degree", "btech", "pg"],
+    "categories": ["SC", "ST", "OBC", "BC", "EWS", "General", "Minority"],
+    "maxIncome": 250000,
+    "benefit": "₹15,000–₹18,000 for school/diploma and up to ₹75,000 for UG/PG students.",
+    "i18n": {
+      "hi-IN": {
+        "name": "HDFC बैंक परिवर्तन ECSS छात्रवृत्ति कार्यक्रम",
+        "level": "बैंक / प्राइवेट CSR",
+        "provider": "HDFC बैंक",
+        "benefit": "स्कूल/डिप्लोमा के लिए ₹15,000–₹18,000 और UG/PG छात्रों के लिए ₹75,000 तक की सहायता।"
+      },
+      "te-IN": {
+        "name": "HDFC బ్యాంక్ పరివర్తన్ ECSS స్కాలర్‌షిప్",
+        "level": "బ్యాంక్ / ప్రైవేట్ CSR",
+        "provider": "HDFC బ్యాంక్",
+        "benefit": "స్కూల్/డిప్లొమా విద్యార్థులకు ₹15,000–₹18,000 మరియు UG/PG వారికి ₹75,000 వరకు ఆర్థిక సహాయం."
+      },
+      "ta-IN": {
+        "name": "HDFC வங்கி பரிவர்த்தன் ECSS உதவித்தொகை",
+        "level": "வங்கி / தனியார் CSR",
+        "provider": "HDFC வங்கி",
+        "benefit": "பள்ளி/டிப்ளமோ மாணவர்களுக்கு ₹15,000–₹18,000 மற்றும் UG/PG மாணவர்களுக்கு ₹75,000 வரை உதவி."
+      },
+      "kn-IN": {
+        "name": "HDFC ಬ್ಯಾಂಕ್ ಪರಿವರ್ತನ್ ECSS ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "level": "ಬ್ಯಾಂಕ್ / ಖಾಸಗಿ CSR",
+        "provider": "HDFC ಬ್ಯಾಂಕ್",
+        "benefit": "ಶಾಲೆ/ಡಿಪ್ಲೊಮಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ₹15,000–₹18,000 ಮತ್ತು UG/PG ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ₹75,000 ವರೆಗೆ ನೆರವು."
+      }
+    },
+    "documents": [
+      {
+        "name": "Previous Year Marksheet",
+        "plainExplanation": "Marks card from your last passed school or college exam.",
+        "whereToGet": "Your School Principal or College Examination Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "पिछले साल की मार्कशीट",
+            "plainExplanation": "पिछली पास की गई कक्षा या परीक्षा की अंकतालिका।",
+            "whereToGet": "आपके स्कूल के प्रिंसिपल या कॉलेज परीक्षा विभाग से।"
+          },
+          "te-IN": {
+            "name": "గత సంవత్సరం మార్క్‌షీట్",
+            "plainExplanation": "మీరు చివరగా పాస్ అయిన తరగతి లేదా పరీక్ష మార్కుల పత్రం.",
+            "whereToGet": "మీ స్కూల్ ప్రిన్సిపాల్ లేదా కాలేజీ ఆఫీసులో."
+          },
+          "ta-IN": {
+            "name": "முந்தைய ஆண்டு மதிப்பெண் பட்டியல்",
+            "plainExplanation": "நீங்கள் கடைசியாக தேர்ச்சி பெற்ற வகுப்பின் மதிப்பெண் சான்றிதழ்.",
+            "whereToGet": "உங்கள் பள்ளி முதல்வர் அல்லது கல்லூரி அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಹಿಂದಿನ ವರ್ಷದ ಅಂಕಪಟ್ಟಿ",
+            "plainExplanation": "ನೀವು ಕೊನೆಯದಾಗಿ ತೇರ್ಗಡೆಯಾದ ತರಗತಿಯ ಅಂಕಪಟ್ಟಿ.",
+            "whereToGet": "ನಿಮ್ಮ ಶಾಲಾ ಪ್ರಾಂಶುಪಾಲರು ಅಥವಾ ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Family Income Proof",
+        "plainExplanation": "Certificate or official slip proving annual family income is ₹2.5 lakh or below.",
+        "whereToGet": "Gram Panchayat, Tehsildar (MRO) office, MeeSeva / CSC center.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार का आय प्रमाण पत्र",
+            "plainExplanation": "कागज जो दिखाता है कि परिवार की सालाना आय ₹2.5 लाख या उससे कम है।",
+            "whereToGet": "ग्राम पंचायत, तहसीलदार ऑफिस या जन सेवा केंद्र (CSC)।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ ధృవీకరణ పత్రం",
+            "plainExplanation": "కుటుంబ వార్షిక ఆదాయం ₹2.5 లక్షలు లేదా అంతకంటే తక్కువని చూపే పత్రం.",
+            "whereToGet": "గ్రామ పంచాయతీ, తహసీల్దార్ ఆఫీసు లేదా మీసేవ / CSC కేంద్రం."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்று",
+            "plainExplanation": "குடும்ப ஆண்டு வருமானம் ₹2.5 லட்சம் அல்லது அதற்கும் குறைவு என்பதற்கான சான்று.",
+            "whereToGet": "கிராம பஞ்சாயத்து, தாலுகா அலுவலகம் அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬದ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹2.5 ಲಕ್ಷ ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಇದೆ ಎಂಬುದಕ್ಕೆ ಪುರಾವೆ.",
+            "whereToGet": "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ, ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Fee Receipt / Current Admission Proof",
+        "plainExplanation": "Receipt or bonafide letter showing you took admission in the current academic year.",
+        "whereToGet": "Your School or College Admission / Accounts Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "फीस रसीद / दाखिला प्रमाण",
+            "plainExplanation": "रसीद या बोनाफाइड पत्र जो दिखाता है कि आप इस साल पढ़ रहे हैं।",
+            "whereToGet": "आपके स्कूल या कॉलेज के फीस काउंटर / ऑफिस से।"
+          },
+          "te-IN": {
+            "name": "ఫీజు రసీదు / అడ్మిషన్ పత్రం",
+            "plainExplanation": "ఈ సంవత్సరం మీరు చదువుతున్నారని చూపే ఫీజు రసీదు లేదా బోనఫైడ్.",
+            "whereToGet": "మీ స్కూల్ లేదా కాలేజీ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "கட்டண ரசீது / சேர்க்கைச் சான்று",
+            "plainExplanation": "நடப்பு ஆண்டில் படிக்கிறீர்கள் என்பதைக் காட்டும் கட்டண ரசீது அல்லது போனஃபைட்.",
+            "whereToGet": "உங்கள் பள்ளி அல்லது கல்லூரி கணக்கு அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಶುಲ್ಕ ರಸೀದಿ / ದಾಖಲಾತಿ ಪತ್ರ",
+            "plainExplanation": "ಪ್ರಸ್ತುತ ವರ್ಷದಲ್ಲಿ ನೀವು ಪ್ರವೇಶ ಪಡೆದಿರುವುದನ್ನು ತೋರಿಸುವ ರಸೀದಿ ಅಥವಾ ಬೋನಫೈಡ್.",
+            "whereToGet": "ನಿಮ್ಮ ಶಾಲೆ ಅಥವಾ ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar Card & Bank Passbook",
+        "plainExplanation": "Your 12-digit Aadhaar ID and bank passbook front page so HDFC CSR sends funds safely.",
+        "whereToGet": "Aadhaar Seva Kendra and your Bank branch (or parent/joint account for minors).",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार कार्ड और बैंक पासबुक",
+            "plainExplanation": "आपका आधार कार्ड और बैंक पासबुक का पहला पन्ना ताकि छात्रवृत्ति सीधे बैंक में आए।",
+            "whereToGet": "आधार केंद्र और आपकी बैंक शाखा।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ కార్డు మరియు బ్యాంక్ పాస్‌బుక్",
+            "plainExplanation": "స్కాలర్‌షిప్ డబ్బులు సురక్షితంగా రావడానికి ఆధార్ కార్డు మరియు బ్యాంక్ పాస్‌బుక్ మొదటి పేజీ.",
+            "whereToGet": "ఆధార్ కేంద్రం మరియు మీ బ్యాంక్ బ్రాంచ్."
+          },
+          "ta-IN": {
+            "name": "ஆதார் அட்டை & வங்கி பாஸ்புக்",
+            "plainExplanation": "உதவித்தொகை வங்கியில் சேர ஆதார் அட்டை மற்றும் வங்கி பாஸ்புக் முதல் பக்கம்.",
+            "whereToGet": "ஆதார் மையம் மற்றும் உங்கள் வங்கிக் கிளை."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "plainExplanation": "ವಿದ್ಯಾರ್ಥಿವೇತನ ನೇರವಾಗಿ ಬರಲು ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಮೊದಲ ಪುಟ.",
+            "whereToGet": "ಆಧಾರ್ ಕೇಂದ್ರ ಮತ್ತು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "lic-hfl-vidyadhan",
+    "sourceType": "private",
+    "provider": "LIC Housing Finance",
+    "name": "LIC HFL Vidyadhan Scholarship",
+    "level": "Bank / Private CSR",
+    "states": ["ALL"],
+    "classes": ["10th", "11th", "12th", "degree", "btech", "pg"],
+    "categories": ["SC", "ST", "OBC", "BC", "EWS", "General", "Minority"],
+    "maxIncome": 360000,
+    "benefit": "₹10,000–₹25,000 per year for Class 10, Class 11–12, UG, and PG students.",
+    "i18n": {
+      "hi-IN": {
+        "name": "LIC HFL विद्याधन छात्रवृत्ति",
+        "level": "बैंक / प्राइवेट CSR",
+        "provider": "LIC हाउसिंग फाइनेंस",
+        "benefit": "कक्षा 10, 11–12, UG और PG छात्रों के लिए ₹10,000–₹25,000 प्रति वर्ष।"
+      },
+      "te-IN": {
+        "name": "LIC HFL విద్యాధన్ స్కాలర్‌షిప్",
+        "level": "బ్యాంక్ / ప్రైవేట్ CSR",
+        "provider": "LIC హౌసింగ్ ఫైనాన్స్",
+        "benefit": "10వ తరగతి, ఇంటర్ (11–12), UG మరియు PG విద్యార్థులకు ఏటా ₹10,000–₹25,000."
+      },
+      "ta-IN": {
+        "name": "LIC HFL வித்யாதன் உதவித்தொகை",
+        "level": "வங்கி / தனியார் CSR",
+        "provider": "LIC ஹவுசிங் ஃபைனான்ஸ்",
+        "benefit": "10, 11–12 வகுப்பு, UG மற்றும் PG மாணவர்களுக்கு ஆண்டுக்கு ₹10,000–₹25,000."
+      },
+      "kn-IN": {
+        "name": "LIC HFL ವಿದ್ಯಾಧನ್ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "level": "ಬ್ಯಾಂಕ್ / ಖಾಸಗಿ CSR",
+        "provider": "LIC ಹೌಸಿಂಗ್ ಫೈನಾನ್ಸ್",
+        "benefit": "10ನೇ ತರಗತಿ, ಪಿಯುಸಿ (11–12), UG ಮತ್ತು PG ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹10,000–₹25,000."
+      }
+    },
+    "documents": [
+      {
+        "name": "Previous Academic Marksheet",
+        "plainExplanation": "Marks sheet of your last board or college exam showing qualifying marks.",
+        "whereToGet": "Your School or College Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "पिछली परीक्षा की मार्कशीट",
+            "plainExplanation": "पिछली बोर्ड या कॉलेज परीक्षा के अंकों का प्रमाण पत्र।",
+            "whereToGet": "आपके स्कूल या कॉलेज ऑफिस से।"
+          },
+          "te-IN": {
+            "name": "గత పరీక్ష మార్క్‌షీట్",
+            "plainExplanation": "చివరి బోర్డు లేదా కాలేజీ పరీక్ష మార్కుల సర్టిఫికెట్.",
+            "whereToGet": "మీ స్కూల్ లేదా కాలేజీ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "முந்தைய கல்வி மதிப்பெண் பட்டியல்",
+            "plainExplanation": "கடந்த பொதுத் தேர்வு அல்லது கல்லூரித் தேர்வு மதிப்பெண் பட்டியல்.",
+            "whereToGet": "உங்கள் பள்ளி அல்லது கல்லூரி அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಹಿಂದಿನ ಪರೀಕ್ಷೆಯ ಅಂಕಪಟ್ಟಿ",
+            "plainExplanation": "ಕೊನೆಯ ಬೋರ್ಡ್ ಅಥವಾ ಕಾಲೇಜು ಪರೀಕ್ಷೆಯ ಅಂಕಪಟ್ಟಿ.",
+            "whereToGet": "ನಿಮ್ಮ ಶಾಲೆ ಅಥವಾ ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Income Proof (Up to ₹3.6 Lakh)",
+        "plainExplanation": "Official income certificate showing total annual family income is within ₹3,60,000.",
+        "whereToGet": "Tehsildar (MRO), Gram Panchayat, or MeeSeva / CSC center.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आय प्रमाण पत्र (₹3.6 लाख तक)",
+            "plainExplanation": "सरकारी प्रमाण कि परिवार की सालाना आय ₹3,60,000 से अधिक नहीं है।",
+            "whereToGet": "तहसीलदार, ग्राम पंचायत या जन सेवा केंद्र (CSC)।"
+          },
+          "te-IN": {
+            "name": "ఆదాయ ధృవీకరణ పత్రం (₹3.6 లక్షలలోపు)",
+            "plainExplanation": "కుటుంబ వార్షిక ఆదాయం ₹3,60,000 లోపు ఉందని చూపే పత్రం.",
+            "whereToGet": "తహసీల్దార్ (MRO), గ్రామ పంచాయతీ లేదా మీసేవ."
+          },
+          "ta-IN": {
+            "name": "வருமானச் சான்று (₹3.6 லட்சத்திற்குள்)",
+            "plainExplanation": "குடும்ப ஆண்டு வருமானம் ₹3,60,000-க்குள் உள்ளதற்கான சான்று.",
+            "whereToGet": "தாலுகா அலுவலகம், கிராம பஞ்சாயத்து அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ (₹3.6 ಲಕ್ಷದೊಳಗೆ)",
+            "plainExplanation": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹3,60,000 ಒಳಗಿದೆ ಎಂದು ತೋರಿಸುವ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ, ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Admission & Fee Receipt",
+        "plainExplanation": "Fee receipt or college ID card confirming current enrollment.",
+        "whereToGet": "College Accounts Office or School Principal.",
+        "i18n": {
+          "hi-IN": {
+            "name": "प्रवेश और फीस रसीद",
+            "plainExplanation": "फीस रसीद या स्कूल/कॉलेज ID कार्ड जो वर्तमान पढ़ाई की पुष्टि करे।",
+            "whereToGet": "कॉलेज अकाउंट्स ऑफिस या स्कूल प्रिंसिपल।"
+          },
+          "te-IN": {
+            "name": "అడ్మిషన్ మరియు ఫీజు రసీదు",
+            "plainExplanation": "ప్రస్తుత చదువును నిర్ధారించే ఫీజు రసీదు లేదా కాలేజీ ID కార్డు.",
+            "whereToGet": "కాలేజీ అకౌంట్స్ ఆఫీసు లేదా స్కూల్ ప్రిన్సిపాల్."
+          },
+          "ta-IN": {
+            "name": "சேர்க்கை மற்றும் கட்டண ரசீது",
+            "plainExplanation": "தற்போதைய படிப்பை உறுதிப்படுத்தும் கட்டண ரசீது அல்லது அடையாள அட்டை.",
+            "whereToGet": "கல்லூரி கணக்கு அலுவலகம் அல்லது பள்ளி முதல்வர்."
+          },
+          "kn-IN": {
+            "name": "ದಾಖಲಾತಿ ಮತ್ತು ಶುಲ್ಕ ರಸೀದಿ",
+            "plainExplanation": "ಪ್ರಸ್ತುತ ದಾಖಲಾತಿಯನ್ನು ದೃಢೀಕರಿಸುವ ಶುಲ್ಕ ರಸೀದಿ ಅಥವಾ ಕಾಲೇಜು ID ಕಾರ್ಡ್.",
+            "whereToGet": "ಕಾಲೇಜು ಕಚೇರಿ ಅಥವಾ ಶಾಲಾ ಪ್ರಾಂಶುಪಾಲರು."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar Card & Bank Passbook",
+        "plainExplanation": "Photo ID (Aadhaar) and bank passbook copy with account number and IFSC code.",
+        "whereToGet": "Aadhaar Seva Kendra and your Bank branch.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार कार्ड और बैंक पासबुक",
+            "plainExplanation": "आधार पहचान पत्र और खाता संख्या व IFSC वाली बैंक पासबुक कॉपी।",
+            "whereToGet": "आधार केंद्र और आपकी बैंक शाखा।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ కార్డు మరియు బ్యాంక్ పాస్‌బుక్",
+            "plainExplanation": "ఆధార్ కార్డు మరియు ఖాతా నంబర్, IFSC కోడ్ ఉన్న బ్యాంక్ పాస్‌బుక్ కాపీ.",
+            "whereToGet": "ఆధార్ కేంద్రం మరియు మీ బ్యాంక్ బ్రాంచ్."
+          },
+          "ta-IN": {
+            "name": "ஆதார் அட்டை & வங்கி பாஸ்புக்",
+            "plainExplanation": "ஆதார் அட்டை மற்றும் கணக்கு எண், IFSC கொண்ட வங்கி பாஸ்புக் நகல்.",
+            "whereToGet": "ஆதார் மையம் மற்றும் உங்கள் வங்கிக் கிளை."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "plainExplanation": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಖಾತೆ ಸಂಖ್ಯೆ, IFSC ಕೋಡ್ ಇರುವ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಪ್ರತಿ.",
+            "whereToGet": "ಆಧಾರ್ ಕೇಂದ್ರ ಮತ್ತು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "lic-golden-jubilee",
+    "sourceType": "private",
+    "provider": "LIC Golden Jubilee Foundation",
+    "name": "LIC Golden Jubilee Scholarship",
+    "level": "Bank / Private CSR",
+    "states": ["ALL"],
+    "classes": ["11th", "12th", "diploma", "degree", "btech"],
+    "categories": ["SC", "ST", "OBC", "BC", "EWS", "General", "Minority"],
+    "maxIncome": 250000,
+    "benefit": "₹15,000–₹40,000 per year for Class 11–12, Diploma/ITI, and undergraduate degree courses.",
+    "i18n": {
+      "hi-IN": {
+        "name": "LIC गोल्डन जुबली छात्रवृत्ति",
+        "level": "बैंक / प्राइवेट CSR",
+        "provider": "LIC गोल्डन जुबली फाउंडेशन",
+        "benefit": "कक्षा 11–12, डिप्लोमा/ITI और ग्रेजुएशन छात्रों के लिए ₹15,000–₹40,000 प्रति वर्ष।"
+      },
+      "te-IN": {
+        "name": "LIC గోల్డెన్ జూబ్లీ స్కాలర్‌షిప్",
+        "level": "బ్యాంక్ / ప్రైవేట్ CSR",
+        "provider": "LIC గోల్డెన్ జూబ్లీ ఫౌండేషన్",
+        "benefit": "ఇంటర్ (11–12), డిప్లొమా/ITI మరియు డిగ్రీ కోర్సులకు ఏటా ₹15,000–₹40,000."
+      },
+      "ta-IN": {
+        "name": "LIC கோல்டன் ஜூபிலி உதவித்தொகை",
+        "level": "வங்கி / தனியார் CSR",
+        "provider": "LIC கோல்டன் ஜூபிலி அறக்கட்டளை",
+        "benefit": "11–12 வகுப்பு, டிப்ளமோ/ITI மற்றும் இளங்கலை படிப்புகளுக்கு ஆண்டுக்கு ₹15,000–₹40,000."
+      },
+      "kn-IN": {
+        "name": "LIC ಗೋಲ್ಡನ್ ಜುಬಿಲಿ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "level": "ಬ್ಯಾಂಕ್ / ಖಾಸಗಿ CSR",
+        "provider": "LIC ಗೋಲ್ಡನ್ ಜುಬಿಲಿ ಫೌಂಡೇಶನ್",
+        "benefit": "ಪಿಯುಸಿ (11–12), ಡಿಪ್ಲೊಮಾ/ITI ಮತ್ತು ಪದವಿ ಕೋರ್ಸ್‌ಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹15,000–₹40,000."
+      }
+    },
+    "documents": [
+      {
+        "name": "Class 10 / Class 12 Marksheet",
+        "plainExplanation": "Board exam marksheet showing at least 60% marks in your previous exam.",
+        "whereToGet": "Your School / College Office or DigiLocker.",
+        "i18n": {
+          "hi-IN": {
+            "name": "कक्षा 10 / 12 की मार्कशीट",
+            "plainExplanation": "बोर्ड परीक्षा की मार्कशीट (कम से कम 60% अंकों के साथ)।",
+            "whereToGet": "आपका स्कूल/कॉलेज या डिजिलॉकर।"
+          },
+          "te-IN": {
+            "name": "10వ / 12వ తరగతి మార్క్‌షీట్",
+            "plainExplanation": "కనీసం 60% మార్కులతో కూడిన బోర్డు పరీక్ష మార్క్‌షీట్.",
+            "whereToGet": "మీ స్కూల్/కాలేజీ లేదా డిజీలాకర్."
+          },
+          "ta-IN": {
+            "name": "10 / 12-ஆம் வகுப்பு மதிப்பெண் பட்டியல்",
+            "plainExplanation": "குறைந்தபட்சம் 60% மதிப்பெண்களுடன் கூடிய பொதுத் தேர்வு மதிப்பெண் பட்டியல்.",
+            "whereToGet": "உங்கள் பள்ளி/கல்லூரி அல்லது டிஜிலாக்கர்."
+          },
+          "kn-IN": {
+            "name": "10ನೇ / 12ನೇ ತರಗತಿ ಅಂಕಪಟ್ಟಿ",
+            "plainExplanation": "ಕನಿಷ್ಠ 60% ಅಂಕಗಳೊಂದಿಗೆ ಬೋರ್ಡ್ ಪರೀಕ್ಷೆಯ ಅಂಕಪಟ್ಟಿ.",
+            "whereToGet": "ನಿಮ್ಮ ಶಾಲೆ/ಕಾಲೇಜು ಅಥವಾ ಡಿಜಿಲಾಕರ್."
+          }
+        }
+      },
+      {
+        "name": "Income Certificate",
+        "plainExplanation": "Family annual income certificate proving income is ₹2.5 lakh or less.",
+        "whereToGet": "Tehsildar / MRO office, Village Secretariat, or MeeSeva.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आय प्रमाण पत्र",
+            "plainExplanation": "परिवार की सालाना आय ₹2.5 लाख या कम होने का प्रमाण।",
+            "whereToGet": "तहसीलदार ऑफिस, ग्राम सचिवालय या जन सेवा केंद्र।"
+          },
+          "te-IN": {
+            "name": "ఆదాయ ధృవీకరణ పత్రం",
+            "plainExplanation": "కుటుంబ ఆదాయం ₹2.5 లక్షలు లేదా అంతకంటే తక్కువని చూపే పత్రం.",
+            "whereToGet": "తహసీల్దార్ (MRO) ఆఫీసు, గ్రామ సచివాలయం లేదా మీసేవ."
+          },
+          "ta-IN": {
+            "name": "வருமானச் சான்றிதழ்",
+            "plainExplanation": "குடும்ப வருமானம் ₹2.5 லட்சம் அல்லது அதற்கும் குறைவு என்பதற்கான சான்று.",
+            "whereToGet": "தாலுகா அலுவலகம் அல்லது இ-சேவை மையம்."
+          },
+          "kn-IN": {
+            "name": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+            "plainExplanation": "ಕುಟುಂಬದ ಆದಾಯ ₹2.5 ಲಕ್ಷ ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಇದೆ ಎಂಬುದಕ್ಕೆ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Bonafide / Admission Letter",
+        "plainExplanation": "Signed letter or receipt from your current college/ITI proving admission.",
+        "whereToGet": "Your School, ITI, Polytechnic, or College Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "बोनाफाइड / प्रवेश पत्र",
+            "plainExplanation": "आपके वर्तमान कॉलेज या ITI से दाखिले का प्रमाण पत्र।",
+            "whereToGet": "आपका स्कूल, ITI, पॉलिटेक्निक या कॉलेज ऑफिस।"
+          },
+          "te-IN": {
+            "name": "బోనఫైడ్ / అడ్మిషన్ పత్రం",
+            "plainExplanation": "మీరు ప్రస్తుతం కాలేజీ లేదా ITI లో చేరారని చూపే పత్రం.",
+            "whereToGet": "మీ స్కూల్, ITI, పాలిటెక్నిక్ లేదా కాలేజీ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "போனஃபைட் / சேர்க்கைக் கடிதம்",
+            "plainExplanation": "தற்போதைய கல்லூரி அல்லது ITI-யில் சேர்ந்ததை உறுதிப்படுத்தும் கடிதம்.",
+            "whereToGet": "உங்கள் பள்ளி, ITI அல்லது கல்லூரி அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಬೋನಫೈಡ್ / ದಾಖಲಾತಿ ಪತ್ರ",
+            "plainExplanation": "ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಕಾಲೇಜು ಅಥವಾ ITI ಪ್ರವೇಶವನ್ನು ದೃಢೀಕರಿಸುವ ಪತ್ರ.",
+            "whereToGet": "ನಿಮ್ಮ ಶಾಲೆ, ITI ಅಥವಾ ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar Card & Bank Account Passbook",
+        "plainExplanation": "Aadhaar card and NEFT-enabled active student bank passbook.",
+        "whereToGet": "Aadhaar Kendra and your Bank branch.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार कार्ड और बैंक पासबुक",
+            "plainExplanation": "आधार कार्ड और NEFT चालू छात्र बैंक पासबुक।",
+            "whereToGet": "आधार केंद्र और आपकी बैंक शाखा।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ కార్డు మరియు బ్యాంక్ పాస్‌బుక్",
+            "plainExplanation": "ఆధార్ కార్డు మరియు NEFT ఉన్న విద్యార్థి బ్యాంక్ పాస్‌బుక్.",
+            "whereToGet": "ఆధార్ కేంద్రం మరియు మీ బ్యాంక్ బ్రాంచ్."
+          },
+          "ta-IN": {
+            "name": "ஆதார் அட்டை & வங்கி பாஸ்புக்",
+            "plainExplanation": "ஆதார் அட்டை மற்றும் NEFT வசதி கொண்ட மாணவர் வங்கி பாஸ்புக்.",
+            "whereToGet": "ஆதார் மையம் மற்றும் உங்கள் வங்கிக் கிளை."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "plainExplanation": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು NEFT ಸೌಲಭ್ಯವಿರುವ ವಿದ್ಯಾರ್ಥಿ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್.",
+            "whereToGet": "ಆಧಾರ್ ಕೇಂದ್ರ ಮತ್ತು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "federal-bank-hormis",
+    "sourceType": "private",
+    "provider": "Federal Bank",
+    "name": "Federal Bank Hormis Memorial Foundation Scholarship",
+    "level": "Bank / Private CSR",
+    "states": ["ALL"],
+    "classes": ["diploma", "degree", "btech"],
+    "categories": ["SC", "ST", "OBC", "BC", "EWS", "General", "Minority"],
+    "maxIncome": 300000,
+    "benefit": "₹20,000–₹1,00,000 per year for eligible UG and Diploma professional students.",
+    "i18n": {
+      "hi-IN": {
+        "name": "फेडरल बैंक हॉर्मिस मेमोरियल फाउंडेशन छात्रवृत्ति",
+        "level": "बैंक / प्राइवेट CSR",
+        "provider": "फेडरल बैंक",
+        "benefit": "UG और डिप्लोमा छात्रों के लिए सालाना ₹20,000–₹1,00,000 तक की ट्यूशन सहायता।"
+      },
+      "te-IN": {
+        "name": "ఫెడరల్ బ్యాంక్ హోర్మిస్ మెమోరియల్ స్కాలర్‌షిప్",
+        "level": "బ్యాంక్ / ప్రైవేట్ CSR",
+        "provider": "ఫెడరల్ బ్యాంక్",
+        "benefit": "అర్హులైన UG మరియు డిప్లొమా విద్యార్థులకు సంవత్సరానికి ₹20,000–₹1,00,000."
+      },
+      "ta-IN": {
+        "name": "பெடரல் வங்கி ஹார்மிஸ் மெமோரியல் உதவித்தொகை",
+        "level": "வங்கி / தனியார் CSR",
+        "provider": "பெடரல் வங்கி",
+        "benefit": "தகுதியுள்ள UG மற்றும் டிப்ளமோ மாணவர்களுக்கு ஆண்டுக்கு ₹20,000–₹1,00,000."
+      },
+      "kn-IN": {
+        "name": "ಫೆಡರಲ್ ಬ್ಯಾಂಕ್ ಹಾರ್ಮಿಸ್ ಮೆಮೋರಿಯಲ್ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "level": "ಬ್ಯಾಂಕ್ / ಖಾಸಗಿ CSR",
+        "provider": "ಫೆಡರಲ್ ಬ್ಯಾಂಕ್",
+        "benefit": "ಅರ್ಹ UG ಮತ್ತು ಡಿಪ್ಲೊಮಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹20,000–₹1,00,000 ನೆರವು."
+      }
+    },
+    "documents": [
+      {
+        "name": "Class 12 / Qualifying Marksheet",
+        "plainExplanation": "Marks sheet of Class 12 or qualifying entrance/diploma exam.",
+        "whereToGet": "Your School / College Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "12वीं / योग्यता परीक्षा की मार्कशीट",
+            "plainExplanation": "कक्षा 12 या प्रवेश परीक्षा की मार्कशीट।",
+            "whereToGet": "आपका स्कूल या कॉलेज ऑफिस।"
+          },
+          "te-IN": {
+            "name": "12వ తరగతి / అర్హత పరీక్ష మార్క్‌షీట్",
+            "plainExplanation": "ఇంటర్ (12వ తరగతి) లేదా ప్రవేశ పరీక్ష మార్క్‌షీట్.",
+            "whereToGet": "మీ స్కూల్ లేదా కాలేజీ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "12-ஆம் வகுப்பு மதிப்பெண் பட்டியல்",
+            "plainExplanation": "12-ஆம் வகுப்பு அல்லது தகுதித் தேர்வு மதிப்பெண் பட்டியல்.",
+            "whereToGet": "உங்கள் பள்ளி அல்லது கல்லூரி அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "12ನೇ ತರಗತಿ / ಅರ್ಹತಾ ಅಂಕಪಟ್ಟಿ",
+            "plainExplanation": "12ನೇ ತರಗತಿ (ಪಿಯುಸಿ) ಅಥವಾ ಪ್ರವೇಶ ಪರೀಕ್ಷೆಯ ಅಂಕಪಟ್ಟಿ.",
+            "whereToGet": "ನಿಮ್ಮ ಶಾಲೆ ಅಥವಾ ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Family Income Certificate (Up to ₹3 Lakh)",
+        "plainExplanation": "Official certificate confirming family income is below ₹3,00,000 per year.",
+        "whereToGet": "Gram Panchayat, Tehsildar (MRO) office, or MeeSeva / CSC center.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार आय प्रमाण पत्र (₹3 लाख तक)",
+            "plainExplanation": "सरकारी कागज कि परिवार की सालाना आय ₹3,00,000 से कम है।",
+            "whereToGet": "ग्राम पंचायत, तहसीलदार ऑफिस या CSC केंद्र।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ పత్రం (₹3 లక్షలలోపు)",
+            "plainExplanation": "కుటుంబ వార్షిక ఆదాయం ₹3,00,000 లోపు ఉందని చూపే ప్రభుత్వ పత్రం.",
+            "whereToGet": "గ్రామ పంచాయతీ, తహసీల్దార్ లేదా మీసేవ."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்று (₹3 லட்சத்திற்குள்)",
+            "plainExplanation": "குடும்ப ஆண்டு வருமானம் ₹3,00,000-க்குள் உள்ளதற்கான சான்று.",
+            "whereToGet": "கிராம பஞ்சாயத்து, தாலுகா அலுவலகம் அல்லது இ-சேவை."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬ ಆದಾಯ ಪತ್ರ (₹3 ಲಕ್ಷದೊಳಗೆ)",
+            "plainExplanation": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹3,00,000 ಒಳಗಿದೆ ಎಂಬುದಕ್ಕೆ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ, ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Course Fee Structure & Admission Letter",
+        "plainExplanation": "Official college fee statement and admission letter for your UG/Diploma course.",
+        "whereToGet": "Your College Principal or Accounts Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "कोर्स फीस विवरण और दाखिला पत्र",
+            "plainExplanation": "आपके कॉलेज से सालाना फीस का विवरण और प्रवेश पत्र।",
+            "whereToGet": "आपके कॉलेज के प्रिंसिपल या अकाउंट्स ऑफिस से।"
+          },
+          "te-IN": {
+            "name": "కోర్సు ఫీజు వివరాలు మరియు అడ్మిషన్ లెటర్",
+            "plainExplanation": "మీ కాలేజీ ఫీజు వివరాలు మరియు అడ్మిషన్ పత్రం.",
+            "whereToGet": "మీ కాలేజీ ప్రిన్సిపాల్ లేదా అకౌంట్స్ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "கட்டண விவரம் & சேர்க்கைக் கடிதம்",
+            "plainExplanation": "கல்லூரியின் கட்டண விவரம் மற்றும் சேர்க்கை உறுதிப் கடிதம்.",
+            "whereToGet": "கல்லூரி முதல்வர் அல்லது கணக்கு அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಶುಲ್ಕ ವಿವರ ಮತ್ತು ಪ್ರವೇಶ ಪತ್ರ",
+            "plainExplanation": "ನಿಮ್ಮ ಕಾಲೇಜು ಶುಲ್ಕ ವಿವರ ಮತ್ತು ಪ್ರವೇಶ ದೃಢೀಕರಣ ಪತ್ರ.",
+            "whereToGet": "ಕಾಲೇಜು ಪ್ರಾಂಶುಪಾಲರು ಅಥವಾ ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar Card & Bank Passbook",
+        "plainExplanation": "Student Aadhaar card and active bank passbook with IFSC code.",
+        "whereToGet": "Aadhaar Seva Kendra and Federal Bank or any scheduled bank branch.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार कार्ड और बैंक पासबुक",
+            "plainExplanation": "छात्र का आधार कार्ड और IFSC कोड वाली सक्रिय बैंक पासबुक।",
+            "whereToGet": "आधार सेवा केंद्र और आपकी बैंक शाखा।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ కార్డు మరియు బ్యాంక్ పాస్‌బుక్",
+            "plainExplanation": "విద్యార్థి ఆధార్ కార్డు మరియు IFSC కోడ్ ఉన్న బ్యాంక్ పాస్‌బుక్.",
+            "whereToGet": "ఆధార్ సేవా కేంద్రం మరియు మీ బ్యాంక్ బ్రాంచ్."
+          },
+          "ta-IN": {
+            "name": "ஆதார் அட்டை & வங்கி பாஸ்புக்",
+            "plainExplanation": "மாணவர் ஆதார் அட்டை மற்றும் IFSC குறியீடு கொண்ட வங்கி பாஸ்புக்.",
+            "whereToGet": "ஆதார் சேவை மையம் மற்றும் உங்கள் வங்கிக் கிளை."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "plainExplanation": "ವಿದ್ಯಾರ್ಥಿ ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು IFSC ಕೋಡ್ ಇರುವ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್.",
+            "whereToGet": "ಆಧಾರ್ ಸೇವಾ ಕೇಂದ್ರ ಮತ್ತು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "kotak-kanya-suraksha",
+    "sourceType": "private",
+    "provider": "Kotak Education Foundation",
+    "name": "Kotak Kanya / Suraksha Scholarship",
+    "level": "Bank / Private CSR",
+    "states": ["ALL"],
+    "classes": ["degree", "btech"],
+    "categories": ["SC", "ST", "OBC", "BC", "EWS", "General", "Minority"],
+    "maxIncome": 320000,
+    "benefit": "Up to ₹1,00,000–₹1,50,000 per year for meritorious UG and professional degree students.",
+    "i18n": {
+      "hi-IN": {
+        "name": "कोटक कन्या / सुरक्षा छात्रवृत्ति",
+        "level": "बैंक / प्राइवेट CSR",
+        "provider": "कोटक एजुकेशन फाउंडेशन",
+        "benefit": "मेधावी UG और प्रोफेशनल डिग्री छात्रों के लिए सालाना ₹1,00,000–₹1,50,000 तक।"
+      },
+      "te-IN": {
+        "name": "కోటక్ కన్య / సురక్షా స్కాలర్‌షిప్",
+        "level": "బ్యాంక్ / ప్రైవేట్ CSR",
+        "provider": "కోటక్ ఎడ్యుకేషన్ ఫౌండేషన్",
+        "benefit": "ప్రతిభావంతులైన UG మరియు ప్రొఫెషనల్ డిగ్రీ విద్యార్థులకు ఏటా ₹1,00,000–₹1,50,000 వరకు."
+      },
+      "ta-IN": {
+        "name": "கோடக் கன்யா / சுரக்ஷா உதவித்தொகை",
+        "level": "வங்கி / தனியார் CSR",
+        "provider": "கோடக் கல்வி அறக்கட்டளை",
+        "benefit": "தகுதியுள்ள UG மற்றும் தொழில்முறை பட்டப்படிப்பு மாணவர்களுக்கு ஆண்டுக்கு ₹1,00,000–₹1,50,000 வரை."
+      },
+      "kn-IN": {
+        "name": "ಕೋಟಕ್ ಕನ್ಯಾ / ಸುರಕ್ಷಾ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "level": "ಬ್ಯಾಂಕ್ / ಖಾಸಗಿ CSR",
+        "provider": "ಕೋಟಕ್ ಶಿಕ್ಷಣ ಪ್ರತಿಷ್ಠಾನ",
+        "benefit": "ಪ್ರತಿಭಾವಂತ UG ಮತ್ತು ವೃತ್ತಿಪರ ಪದವಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹1,00,000–₹1,50,000 ವರೆಗೆ."
+      }
+    },
+    "documents": [
+      {
+        "name": "Class 12 Board Marksheet",
+        "plainExplanation": "Marks sheet of Class 12 showing strong academic performance (usually 75%+).",
+        "whereToGet": "Your Higher Secondary School or DigiLocker.",
+        "i18n": {
+          "hi-IN": {
+            "name": "कक्षा 12 बोर्ड मार्कशीट",
+            "plainExplanation": "12वीं बोर्ड की मार्कशीट (अच्छे अंकों के साथ)।",
+            "whereToGet": "आपका स्कूल या डिजिलॉकर।"
+          },
+          "te-IN": {
+            "name": "12వ తరగతి (ఇంటర్) మార్క్‌షీట్",
+            "plainExplanation": "మంచి మార్కులతో కూడిన ఇంటర్మీడియట్ బోర్డు మార్క్‌షీట్.",
+            "whereToGet": "మీ జూనియర్ కాలేజీ లేదా డిజీలాకర్."
+          },
+          "ta-IN": {
+            "name": "12-ஆம் வகுப்பு மதிப்பெண் பட்டியல்",
+            "plainExplanation": "சிறந்த மதிப்பெண்களுடன் கூடிய 12-ஆம் வகுப்பு சான்றிதழ்.",
+            "whereToGet": "உங்கள் பள்ளி அல்லது டிஜிலாக்கர்."
+          },
+          "kn-IN": {
+            "name": "12ನೇ ತರಗತಿ (ಪಿಯುಸಿ) ಅಂಕಪಟ್ಟಿ",
+            "plainExplanation": "ಉತ್ತಮ ಅಂಕಗಳೊಂದಿಗೆ 12ನೇ ತರಗತಿ ಬೋರ್ಡ್ ಅಂಕಪಟ್ಟಿ.",
+            "whereToGet": "ನಿಮ್ಮ ಕಾಲೇಜು ಅಥವಾ ಡಿಜಿಲಾಕರ್."
+          }
+        }
+      },
+      {
+        "name": "Family Income Proof (Up to ₹3.2 Lakh)",
+        "plainExplanation": "Official income proof showing annual family income is ₹3,20,000 or less.",
+        "whereToGet": "Tehsildar / MRO office, Gram Panchayat, or MeeSeva / CSC.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार आय प्रमाण पत्र (₹3.2 लाख तक)",
+            "plainExplanation": "प्रमाण पत्र कि परिवार की सालाना आय ₹3,20,000 तक है।",
+            "whereToGet": "तहसीलदार ऑफिस, ग्राम पंचायत या CSC केंद्र।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ పత్రం (₹3.2 లక్షలలోపు)",
+            "plainExplanation": "కుటుంబ వార్షిక ఆదాయం ₹3,20,000 లోపు ఉందని చూపే పత్రం.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు, గ్రామ పంచాయతీ లేదా మీసేవ."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்று (₹3.2 லட்சத்திற்குள்)",
+            "plainExplanation": "குடும்ப ஆண்டு வருமானம் ₹3,20,000-க்குள் உள்ளதற்கான சான்று.",
+            "whereToGet": "தாலுகா அலுவலகம், கிராம பஞ்சாயத்து அல்லது இ-சேவை."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬ ಆದಾಯ ಪತ್ರ (₹3.2 ಲಕ್ಷದೊಳಗೆ)",
+            "plainExplanation": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹3,20,000 ಒಳಗಿದೆ ಎಂಬ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ, ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "College Admission & Fee Receipt",
+        "plainExplanation": "Proof of admission to your first-year UG degree/engineering/medical college.",
+        "whereToGet": "Your College Admission / Accounts Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "कॉलेज दाखिला और फीस रसीद",
+            "plainExplanation": "डिग्री या इंजीनियरिंग कॉलेज में दाखिले और फीस जमा का प्रमाण।",
+            "whereToGet": "आपके कॉलेज का प्रवेश या फीस ऑफिस।"
+          },
+          "te-IN": {
+            "name": "కాలేజీ అడ్మిషన్ మరియు ఫీజు రసీదు",
+            "plainExplanation": "డిగ్రీ లేదా ఇంజనీరింగ్ కాలేజీలో అడ్మిషన్ మరియు ఫీజు రసీదు.",
+            "whereToGet": "మీ కాలేజీ అడ్మిషన్ / అకౌంట్స్ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "கல்லூரி சேர்க்கை & கட்டண ரசீது",
+            "plainExplanation": "பட்டப்படிப்பு / பொறியியல் கல்லூரி சேர்க்கை மற்றும் கட்டண ரசீது.",
+            "whereToGet": "உங்கள் கல்லூரி கணக்கு அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಕಾಲೇಜು ಪ್ರವೇಶ ಮತ್ತು ಶುಲ್ಕ ರಸೀದಿ",
+            "plainExplanation": "ಪದವಿ ಅಥವಾ ಎಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜಿನ ಪ್ರವೇಶ ಮತ್ತು ಶುಲ್ಕ ರಸೀದಿ.",
+            "whereToGet": "ನಿಮ್ಮ ಕಾಲೇಜು ಪ್ರವೇಶ ಅಥವಾ ಶುಲ್ಕ ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar Card & Bank Passbook",
+        "plainExplanation": "Student Aadhaar card and personal savings bank passbook with IFSC code.",
+        "whereToGet": "Aadhaar Seva Kendra and your Bank branch.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार कार्ड और बैंक पासबुक",
+            "plainExplanation": "छात्र का आधार कार्ड और IFSC कोड वाला बैंक पासबुक।",
+            "whereToGet": "आधार सेवा केंद्र और आपकी बैंक शाखा।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ కార్డు మరియు బ్యాంక్ పాస్‌బుక్",
+            "plainExplanation": "విద్యార్థి ఆధార్ కార్డు మరియు IFSC ఉన్న బ్యాంక్ పాస్‌బుక్.",
+            "whereToGet": "ఆధార్ సేవా కేంద్రం మరియు మీ బ్యాంక్ బ్రాంచ్."
+          },
+          "ta-IN": {
+            "name": "ஆதார் அட்டை & வங்கி பாஸ்புக்",
+            "plainExplanation": "மாணவர் ஆதார் அட்டை மற்றும் IFSC கொண்ட வங்கி பாஸ்புக்.",
+            "whereToGet": "ஆதார் சேவை மையம் மற்றும் உங்கள் வங்கிக் கிளை."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "plainExplanation": "ವಿದ್ಯಾರ್ಥಿ ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು IFSC ಕೋಡ್ ಇರುವ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್.",
+            "whereToGet": "ಆಧಾರ್ ಸೇವಾ ಕೇಂದ್ರ ಮತ್ತು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "reliance-foundation-ug",
+    "sourceType": "private",
+    "provider": "Reliance Foundation",
+    "name": "Reliance Foundation Undergraduate Scholarship",
+    "level": "Bank / Private CSR",
+    "states": ["ALL"],
+    "classes": ["degree", "btech"],
+    "categories": ["SC", "ST", "OBC", "BC", "EWS", "General", "Minority"],
+    "maxIncome": 1500000,
+    "benefit": "Up to ₹2,00,000 over the duration of your undergraduate degree.",
+    "i18n": {
+      "hi-IN": {
+        "name": "रिलायंस फाउंडेशन अंडरग्रेजुएट छात्रवृत्ति",
+        "level": "बैंक / प्राइवेट CSR",
+        "provider": "रिलायंस फाउंडेशन",
+        "benefit": "पूरे अंडरग्रेजुएट (UG) डिग्री कोर्स के दौरान ₹2,00,000 तक की छात्रवृत्ति।"
+      },
+      "te-IN": {
+        "name": "రిలయన్స్ ఫౌండేషన్ అండర్‌గ్రాడ్యుయేట్ స్కాలర్‌షిప్",
+        "level": "బ్యాంక్ / ప్రైవేట్ CSR",
+        "provider": "రిలయన్స్ ఫౌండేషన్",
+        "benefit": "మీ UG డిగ్రీ పూర్తి కాలంలో మొత్తం ₹2,00,000 వరకు స్కాలర్‌షిప్."
+      },
+      "ta-IN": {
+        "name": "ரிலையன்ஸ் அறக்கட்டளை இளங்கலை (UG) உதவித்தொகை",
+        "level": "வங்கி / தனியார் CSR",
+        "provider": "ரிலையன்ஸ் அறக்கட்டளை",
+        "benefit": "உங்கள் இளங்கலை பட்டப்படிப்பு காலம் முழுவதும் ₹2,00,000 வரை உதவித்தொகை."
+      },
+      "kn-IN": {
+        "name": "ರಿಲಯನ್ಸ್ ಫೌಂಡೇಶನ್ ಪದವಿ (UG) ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "level": "ಬ್ಯಾಂಕ್ / ಖಾಸಗಿ CSR",
+        "provider": "ರಿಲಯನ್ಸ್ ಫೌಂಡೇಶನ್",
+        "benefit": "ನಿಮ್ಮ ಪದವಿ (UG) ಕೋರ್ಸ್ ಅವಧಿಯಲ್ಲಿ ಒಟ್ಟು ₹2,00,000 ವರೆಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ."
+      }
+    },
+    "documents": [
+      {
+        "name": "Class 10 & Class 12 Marksheets",
+        "plainExplanation": "Marks cards of both Class 10 and Class 12 board exams.",
+        "whereToGet": "Your School / Junior College Office or DigiLocker.",
+        "i18n": {
+          "hi-IN": {
+            "name": "कक्षा 10 और 12 की मार्कशीट",
+            "plainExplanation": "10वीं और 12वीं बोर्ड परीक्षा दोनों की मार्कशीट।",
+            "whereToGet": "आपका स्कूल/कॉलेज या डिजिलॉकर।"
+          },
+          "te-IN": {
+            "name": "10వ మరియు 12వ తరగతి మార్క్‌షీట్లు",
+            "plainExplanation": "10వ తరగతి మరియు ఇంటర్ బోర్డు పరీక్ష మార్క్‌షీట్లు.",
+            "whereToGet": "మీ స్కూల్/కాలేజీ లేదా డిజీలాకర్."
+          },
+          "ta-IN": {
+            "name": "10 மற்றும் 12-ஆம் வகுப்பு மதிப்பெண் பட்டியல்கள்",
+            "plainExplanation": "10 மற்றும் 12-ஆம் வகுப்பு பொதுத் தேர்வு மதிப்பெண் பட்டியல்கள்.",
+            "whereToGet": "உங்கள் பள்ளி/கல்லூரி அல்லது டிஜிலாக்கர்."
+          },
+          "kn-IN": {
+            "name": "10ನೇ ಮತ್ತು 12ನೇ ತರಗತಿ ಅಂಕಪಟ್ಟಿಗಳು",
+            "plainExplanation": "10ನೇ ಮತ್ತು 12ನೇ ತರಗತಿ ಬೋರ್ಡ್ ಪರೀಕ್ಷೆಯ ಅಂಕಪಟ್ಟಿಗಳು.",
+            "whereToGet": "ನಿಮ್ಮ ಶಾಲೆ/ಕಾಲೇಜು ಅಥವಾ ಡಿಜಿಲಾಕರ್."
+          }
+        }
+      },
+      {
+        "name": "Family Income Proof (Up to ₹15 Lakh)",
+        "plainExplanation": "Official income certificate showing household income is under ₹15 lakh per year (priority under ₹2.5 lakh).",
+        "whereToGet": "Tehsildar (MRO) office, Gram Panchayat, or MeeSeva / CSC center.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार आय प्रमाण पत्र (₹15 लाख तक)",
+            "plainExplanation": "आय प्रमाण पत्र जो दिखाता है कि परिवार की सालाना आय ₹15 लाख से कम है।",
+            "whereToGet": "तहसीलदार ऑफिस, ग्राम पंचायत या CSC केंद्र।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ పత్రం (₹15 లక్షలలోపు)",
+            "plainExplanation": "కుటుంబ వార్షిక ఆదాయం ₹15 లక్షలలోపు ఉందని చూపే ఆదాయ పత్రం.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు, గ్రామ పంచాయతీ లేదా మీసేవ."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்று (₹15 லட்சத்திற்குள்)",
+            "plainExplanation": "குடும்ப ஆண்டு வருமானம் ₹15 லட்சத்திற்குள் உள்ளது என்பதற்கான சான்று.",
+            "whereToGet": "தாலுகா அலுவலகம், கிராம பஞ்சாயத்து அல்லது இ-சேவை."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ (₹15 ಲಕ್ಷದೊಳಗೆ)",
+            "plainExplanation": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹15 ಲಕ್ಷದೊಳಗಿದೆ ಎಂದು ತೋರಿಸುವ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ, ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "College Bonafide / Admission Proof",
+        "plainExplanation": "Bonafide certificate or admission receipt from your full-time UG college.",
+        "whereToGet": "Your College Administrative Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "कॉलेज बोनाफाइड / दाखिला प्रमाण",
+            "plainExplanation": "आपके UG कॉलेज का बोनाफाइड पत्र या प्रवेश रसीद।",
+            "whereToGet": "आपके कॉलेज ऑफिस से।"
+          },
+          "te-IN": {
+            "name": "కాలేజీ బోనఫైడ్ / అడ్మిషన్ పత్రం",
+            "plainExplanation": "మీ UG కాలేజీ నుండి బోనఫైడ్ సర్టిఫికెట్ లేదా అడ్మిషన్ రసీదు.",
+            "whereToGet": "మీ కాలేజీ ఆఫీసులో."
+          },
+          "ta-IN": {
+            "name": "கல்லூரி போனஃபைட் / சேர்க்கைச் சான்று",
+            "plainExplanation": "உங்கள் இளங்கலை கல்லூரியின் போனஃபைட் அல்லது சேர்க்கை ரசீது.",
+            "whereToGet": "உங்கள் கல்லூரி அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಕಾಲೇಜು ಬೋನಫೈಡ್ / ಪ್ರವೇಶ ಪತ್ರ",
+            "plainExplanation": "ನಿಮ್ಮ ಪದವಿ ಕಾಲೇಜಿನ ಬೋನಫೈಡ್ ಪ್ರಮಾಣಪತ್ರ ಅಥವಾ ಪ್ರವೇಶ ರಸೀದಿ.",
+            "whereToGet": "ನಿಮ್ಮ ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar Card & Bank Passbook",
+        "plainExplanation": "Aadhaar card and active student bank passbook for direct transfer.",
+        "whereToGet": "Aadhaar Seva Kendra and your Bank branch.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार कार्ड और बैंक पासबुक",
+            "plainExplanation": "आधार कार्ड और छात्र का सक्रिय बैंक पासबुक।",
+            "whereToGet": "आधार केंद्र और आपकी बैंक शाखा।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ కార్డు మరియు బ్యాంక్ పాస్‌బుక్",
+            "plainExplanation": "ఆధార్ కార్డు మరియు విద్యార్థి బ్యాంక్ పాస్‌బుక్.",
+            "whereToGet": "ఆధార్ కేంద్రం మరియు మీ బ్యాంక్ బ్రాంచ్."
+          },
+          "ta-IN": {
+            "name": "ஆதார் அட்டை & வங்கி பாஸ்புக்",
+            "plainExplanation": "ஆதார் அட்டை மற்றும் மாணவரின் வங்கி பாஸ்புக்.",
+            "whereToGet": "ஆதார் மையம் மற்றும் உங்கள் வங்கிக் கிளை."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "plainExplanation": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಯ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್.",
+            "whereToGet": "ಆಧಾರ್ ಕೇಂದ್ರ ಮತ್ತು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "santoor-scholarship",
+    "sourceType": "private",
+    "provider": "Santoor / Wipro",
+    "name": "Santoor Scholarship Program",
+    "level": "Bank / Private CSR",
+    "states": ["ALL"],
+    "classes": ["degree", "btech"],
+    "categories": ["SC", "ST", "OBC", "BC", "EWS", "General", "Minority"],
+    "maxIncome": 250000,
+    "benefit": "₹24,000 per year for young women from underprivileged backgrounds pursuing UG degrees.",
+    "i18n": {
+      "hi-IN": {
+        "name": "संतूर छात्रवृत्ति कार्यक्रम (विप्रो)",
+        "level": "बैंक / प्राइवेट CSR",
+        "provider": "संतूर / विप्रो",
+        "benefit": "UG डिग्री करने वाली छात्राओं के लिए हर साल ₹24,000 की छात्रवृत्ति।"
+      },
+      "te-IN": {
+        "name": "సంతూర్ స్కాలర్‌షిప్ ప్రోగ్రామ్ (విప్రో)",
+        "level": "బ్యాంక్ / ప్రైవేట్ CSR",
+        "provider": "సంతూర్ / విప్రో",
+        "benefit": "UG డిగ్రీ చదువుతున్న యువతులకు సంవత్సరానికి ₹24,000 స్కాలర్‌షిప్."
+      },
+      "ta-IN": {
+        "name": "சந்தூர் உதவித்தொகை திட்டம் (விப்ரோ)",
+        "level": "வங்கி / தனியார் CSR",
+        "provider": "சந்தூர் / விப்ரோ",
+        "benefit": "இளங்கலை பட்டப்படிப்பு படிக்கும் மாணவிகளுக்கு ஆண்டுக்கு ₹24,000."
+      },
+      "kn-IN": {
+        "name": "ಸಂತೂರ್ ವಿದ್ಯಾರ್ಥಿವೇತನ ಕಾರ್ಯಕ್ರಮ (ವಿಪ್ರೋ)",
+        "level": "ಬ್ಯಾಂಕ್ / ಖಾಸಗಿ CSR",
+        "provider": "ಸಂತೂರ್ / ವಿಪ್ರೋ",
+        "benefit": "ಪದವಿ (UG) ಓದುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗೆ ವರ್ಷಕ್ಕೆ ₹24,000 ವಿದ್ಯಾರ್ಥಿವೇತನ."
+      }
+    },
+    "documents": [
+      {
+        "name": "Class 10 & Class 12 Marksheets",
+        "plainExplanation": "Marks cards proving you passed Class 10 and Class 12 from a local/govt school.",
+        "whereToGet": "Your School / Junior College Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "10वीं और 12वीं की मार्कशीट",
+            "plainExplanation": "सरकारी या स्थानीय स्कूल से 10वीं और 12वीं पास करने की मार्कशीट।",
+            "whereToGet": "आपका स्कूल या जूनियर कॉलेज ऑफिस।"
+          },
+          "te-IN": {
+            "name": "10వ మరియు 12వ తరగతి మార్క్‌షీట్లు",
+            "plainExplanation": "ప్రభుత్వ లేదా స్థానిక స్కూల్ నుండి 10వ మరియు 12వ తరగతి పాస్ అయిన మార్క్‌షీట్లు.",
+            "whereToGet": "మీ స్కూల్ లేదా జూనియర్ కాలేజీ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "10 & 12-ஆம் வகுப்பு மதிப்பெண் பட்டியல்கள்",
+            "plainExplanation": "பள்ளி / அரசுப் பள்ளியில் 10 மற்றும் 12-ஆம் வகுப்பு தேர்ச்சி பெற்ற மதிப்பெண் பட்டியல்கள்.",
+            "whereToGet": "உங்கள் பள்ளி அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "10ನೇ ಮತ್ತು 12ನೇ ತರಗತಿ ಅಂಕಪಟ್ಟಿಗಳು",
+            "plainExplanation": "ಸ್ಥಳೀಯ/ಸರ್ಕಾರಿ ಶಾಲೆಯಿಂದ 10 ಮತ್ತು 12ನೇ ತರಗತಿ ಪಾಸಾದ ಅಂಕಪಟ್ಟಿಗಳು.",
+            "whereToGet": "ನಿಮ್ಮ ಶಾಲೆ ಅಥವಾ ಪಿಯು ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Family Income Proof",
+        "plainExplanation": "Income certificate showing yearly household income is ₹2.5 lakh or below.",
+        "whereToGet": "Gram Panchayat, Tehsildar (MRO) office, or MeeSeva / CSC center.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार का आय प्रमाण पत्र",
+            "plainExplanation": "कागज जो दिखाता है कि परिवार की सालाना आय ₹2.5 लाख या कम है।",
+            "whereToGet": "ग्राम पंचायत, तहसीलदार ऑफिस या CSC केंद्र।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ పత్రం",
+            "plainExplanation": "కుటుంబ వార్షిక ఆదాయం ₹2.5 లక్షలు లేదా తక్కువని చూపే పత్రం.",
+            "whereToGet": "గ్రామ పంచాయతీ, తహసీల్దార్ ఆఫీసు లేదా మీసేవ."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்று",
+            "plainExplanation": "குடும்ப ஆண்டு வருமானம் ₹2.5 லட்சம் அல்லது அதற்கும் குறைவு என்பதற்கான சான்று.",
+            "whereToGet": "கிராம பஞ்சாயத்து, தாலுகா அலுவலகம் அல்லது இ-சேவை."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬ ಆದಾಯ ಪತ್ರ",
+            "plainExplanation": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹2.5 ಲಕ್ಷ ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಇದೆ ಎಂಬುದಕ್ಕೆ ಪತ್ರ.",
+            "whereToGet": "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ, ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "College Admission & Fee Receipt",
+        "plainExplanation": "Receipt or bonafide confirming enrollment in a full-time UG program.",
+        "whereToGet": "Your Degree College Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "कॉलेज दाखिला और फीस रसीद",
+            "plainExplanation": "रेगुलर डिग्री कॉलेज में दाखिले की रसीद या बोनाफाइड।",
+            "whereToGet": "आपके डिग्री कॉलेज ऑफिस से।"
+          },
+          "te-IN": {
+            "name": "కాలేజీ అడ్మిషన్ మరియు ఫీజు రసీదు",
+            "plainExplanation": "పూర్తి కాలపు డిగ్రీ కాలేజీలో చేరినట్లు తెలిపే రసీదు లేదా బోనఫైడ్.",
+            "whereToGet": "మీ డిగ్రీ కాలేజీ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "கல்லூரி சேர்க்கை & கட்டண ரசீது",
+            "plainExplanation": "முழுநேர பட்டப்படிப்பு கல்லூரியில் சேர்ந்ததற்கான ரசீது அல்லது போனஃபைட்.",
+            "whereToGet": "உங்கள் கல்லூரி அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಕಾಲೇಜು ಪ್ರವೇಶ ಮತ್ತು ಶುಲ್ಕ ರಸೀದಿ",
+            "plainExplanation": "ಪೂರ್ಣಾವಧಿ ಪದವಿ ಕಾಲೇಜಿನಲ್ಲಿ ದಾಖಲಾತಿ ದೃಢೀಕರಿಸುವ ರಸೀದಿ ಅಥವಾ ಬೋನಫೈಡ್.",
+            "whereToGet": "ನಿಮ್ಮ ಪದವಿ ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar Card & Bank Passbook",
+        "plainExplanation": "Aadhaar ID and student bank passbook first page with IFSC.",
+        "whereToGet": "Aadhaar Seva Kendra and your Bank branch.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार कार्ड और बैंक पासबुक",
+            "plainExplanation": "आधार कार्ड और IFSC सहित बैंक पासबुक का पहला पन्ना।",
+            "whereToGet": "आधार केंद्र और आपकी बैंक शाखा।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ కార్డు మరియు బ్యాంక్ పాస్‌బుక్",
+            "plainExplanation": "ఆధార్ కార్డు మరియు IFSC కోడ్ ఉన్న బ్యాంక్ పాస్‌బుక్ మొదటి పేజీ.",
+            "whereToGet": "ఆధార్ కేంద్రం మరియు మీ బ్యాంక్ బ్రాంచ్."
+          },
+          "ta-IN": {
+            "name": "ஆதார் அட்டை & வங்கி பாஸ்புக்",
+            "plainExplanation": "ஆதார் அட்டை மற்றும் IFSC கொண்ட வங்கி பாஸ்புக் முதல் பக்கம்.",
+            "whereToGet": "ஆதார் மையம் மற்றும் உங்கள் வங்கிக் கிளை."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "plainExplanation": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು IFSC ಕೋಡ್ ಇರುವ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಮೊದಲ ಪುಟ.",
+            "whereToGet": "ಆಧಾರ್ ಕೇಂದ್ರ ಮತ್ತು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "amazon-future-engineer",
+    "sourceType": "private",
+    "provider": "Amazon India & FFE",
+    "name": "Amazon Future Engineer Scholarship",
+    "level": "Bank / Private CSR",
+    "states": ["ALL"],
+    "classes": ["degree", "btech"],
+    "categories": ["SC", "ST", "OBC", "BC", "EWS", "General", "Minority"],
+    "maxIncome": 300000,
+    "benefit": "₹50,000 per year plus mentorship and laptop support for UG Computer Science / Engineering students.",
+    "i18n": {
+      "hi-IN": {
+        "name": "अमेज़न फ्यूचर इंजीनियर छात्रवृत्ति",
+        "level": "बैंक / प्राइवेट CSR",
+        "provider": "अमेज़न इंडिया और FFE",
+        "benefit": "UG कंप्यूटर साइंस / इंजीनियरिंग छात्रों के लिए ₹50,000 प्रति वर्ष + मेंटरशिप और लैपटॉप सहायता।"
+      },
+      "te-IN": {
+        "name": "అమెజాన్ ఫ్యూచర్ ఇంజనీర్ స్కాలర్‌షిప్",
+        "level": "బ్యాంక్ / ప్రైవేట్ CSR",
+        "provider": "అమెజాన్ ఇండియా & FFE",
+        "benefit": "UG కంప్యూటర్ సైన్స్ / ఇంజనీరింగ్ విద్యార్థులకు ఏటా ₹50,000 + మెంటార్‌షిప్ మరియు ల్యాప్‌టాప్ సహాయం."
+      },
+      "ta-IN": {
+        "name": "அமேசான் பியூச்சர் இன்ஜினியர் உதவித்தொகை",
+        "level": "வங்கி / தனியார் CSR",
+        "provider": "அமேசான் இந்தியா & FFE",
+        "benefit": "UG கணினி அறிவியல் / பொறியியல் மாணவர்களுக்கு ஆண்டுக்கு ₹50,000 + வழிகாட்டல் மற்றும் மடிக்கணினி உதவி."
+      },
+      "kn-IN": {
+        "name": "ಅಮೆಜಾನ್ ಫ್ಯೂಚರ್ ಎಂಜಿನಿಯರ್ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "level": "ಬ್ಯಾಂಕ್ / ಖಾಸಗಿ CSR",
+        "provider": "ಅಮೆಜಾನ್ ಇಂಡಿಯಾ & FFE",
+        "benefit": "UG ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ / ಎಂಜಿನಿಯರಿಂಗ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹50,000 + ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ಲ್ಯಾಪ್‌ಟಾಪ್ ನೆರವು."
+      }
+    },
+    "documents": [
+      {
+        "name": "Class 12 Marksheet & Entrance Rank Card",
+        "plainExplanation": "Class 12 marksheet and engineering/UG entrance rank proof.",
+        "whereToGet": "Your School, Entrance Exam Portal, or DigiLocker.",
+        "i18n": {
+          "hi-IN": {
+            "name": "12वीं मार्कशीट और प्रवेश रैंक कार्ड",
+            "plainExplanation": "कक्षा 12 की मार्कशीट और इंजीनियरिंग प्रवेश रैंक प्रमाण।",
+            "whereToGet": "आपका स्कूल, परीक्षा पोर्टल या डिजिलॉकर।"
+          },
+          "te-IN": {
+            "name": "12వ తరగతి మార్క్‌షీట్ మరియు ఎంట్రన్స్ ర్యాంక్ కార్డ్",
+            "plainExplanation": "ఇంటర్ మార్క్‌షీట్ మరియు ఇంజనీరింగ్ ప్రవేశ పరీక్ష ర్యాంక్ కార్డు.",
+            "whereToGet": "మీ కాలేజీ, పరీక్ష పోర్టల్ లేదా డిజీలాకర్."
+          },
+          "ta-IN": {
+            "name": "12-ஆம் வகுப்பு மதிப்பெண் பட்டியல் & நுழைவுத் தேர்வு ரேங்க்",
+            "plainExplanation": "12-ஆம் வகுப்பு மதிப்பெண் பட்டியல் மற்றும் பொறியியல் நுழைவுத் தேர்வு சான்று.",
+            "whereToGet": "உங்கள் பள்ளி, தேர்வு போர்ட்டல் அல்லது டிஜிலாக்கர்."
+          },
+          "kn-IN": {
+            "name": "12ನೇ ತರಗತಿ ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಪ್ರವೇಶ ಪರೀಕ್ಷೆ ರ‍್ಯಾಂಕ್ ಕಾರ್ಡ್",
+            "plainExplanation": "12ನೇ ತರಗತಿ ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಎಂಜಿನಿಯರಿಂಗ್ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ ರ‍್ಯಾಂಕ್ ಪತ್ರ.",
+            "whereToGet": "ನಿಮ್ಮ ಕಾಲೇಜು, ಪರೀಕ್ಷಾ ಪೋರ್ಟಲ್ ಅಥವಾ ಡಿಜಿಲಾಕರ್."
+          }
+        }
+      },
+      {
+        "name": "Family Income Certificate (Up to ₹3 Lakh)",
+        "plainExplanation": "Official income proof showing family yearly income is ₹3,00,000 or less.",
+        "whereToGet": "Tehsildar / MRO office, Gram Panchayat, or MeeSeva / CSC.",
+        "i18n": {
+          "hi-IN": {
+            "name": "परिवार आय प्रमाण पत्र (₹3 लाख तक)",
+            "plainExplanation": "परिवार की सालाना आय ₹3,00,000 या कम होने का प्रमाण पत्र।",
+            "whereToGet": "तहसीलदार ऑफिस, ग्राम पंचायत या CSC केंद्र।"
+          },
+          "te-IN": {
+            "name": "కుటుంబ ఆదాయ పత్రం (₹3 లక్షలలోపు)",
+            "plainExplanation": "కుటుంబ వార్షిక ఆదాయం ₹3,00,000 లోపు ఉందని చూపే పత్రం.",
+            "whereToGet": "తహసీల్దార్ ఆఫీసు, గ్రామ పంచాయతీ లేదా మీసేవ."
+          },
+          "ta-IN": {
+            "name": "குடும்ப வருமானச் சான்று (₹3 லட்சத்திற்குள்)",
+            "plainExplanation": "குடும்ப ஆண்டு வருமானம் ₹3,00,000-க்குள் உள்ளதற்கான சான்று.",
+            "whereToGet": "தாலுகா அலுவலகம், கிராம பஞ்சாயத்து அல்லது இ-சேவை."
+          },
+          "kn-IN": {
+            "name": "ಕುಟುಂಬ ಆದಾಯ ಪತ್ರ (₹3 ಲಕ್ಷದೊಳಗೆ)",
+            "plainExplanation": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹3,00,000 ಒಳಗಿದೆ ಎಂಬ ಪ್ರಮಾಣಪತ್ರ.",
+            "whereToGet": "ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ, ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಅಥವಾ ನಾಡಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Bonafide & B.Tech / UG Fee Receipt",
+        "plainExplanation": "College admission proof and tuition fee receipt for your Computer Science / IT / Engineering course.",
+        "whereToGet": "Your Engineering / Degree College Office.",
+        "i18n": {
+          "hi-IN": {
+            "name": "बोनाफाइड और B.Tech / UG फीस रसीद",
+            "plainExplanation": "कंप्यूटर साइंस / इंजीनियरिंग कॉलेज में दाखिले और फीस की रसीद।",
+            "whereToGet": "आपके इंजीनियरिंग / डिग्री कॉलेज ऑफिस से।"
+          },
+          "te-IN": {
+            "name": "బోనఫైడ్ మరియు B.Tech / UG ఫీజు రసీదు",
+            "plainExplanation": "కంప్యూటర్ సైన్స్ / ఇంజనీరింగ్ కాలేజీ అడ్మిషన్ మరియు ఫీజు రసీదు.",
+            "whereToGet": "మీ ఇంజనీరింగ్ / డిగ్రీ కాలేజీ ఆఫీసు."
+          },
+          "ta-IN": {
+            "name": "போனஃபைட் & B.Tech / UG கட்டண ரசீது",
+            "plainExplanation": "கணினி அறிவியல் / பொறியியல் கல்லூரி சேர்க்கை மற்றும் கட்டண ரசீது.",
+            "whereToGet": "உங்கள் பொறியியல் / பட்டப்படிப்பு கல்லூரி அலுவலகம்."
+          },
+          "kn-IN": {
+            "name": "ಬೋನಫೈಡ್ ಮತ್ತು B.Tech / UG ಶುಲ್ಕ ರಸೀದಿ",
+            "plainExplanation": "ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ / ಎಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜಿನ ಪ್ರವೇಶ ಮತ್ತು ಶುಲ್ಕ ರಸೀದಿ.",
+            "whereToGet": "ನಿಮ್ಮ ಎಂಜಿನಿಯರಿಂಗ್ / ಪದವಿ ಕಾಲೇಜು ಕಚೇರಿ."
+          }
+        }
+      },
+      {
+        "name": "Aadhaar Card & Bank Passbook",
+        "plainExplanation": "Aadhaar ID and student bank account passbook with IFSC code.",
+        "whereToGet": "Aadhaar Seva Kendra and your Bank branch.",
+        "i18n": {
+          "hi-IN": {
+            "name": "आधार कार्ड और बैंक पासबुक",
+            "plainExplanation": "आधार कार्ड और IFSC कोड के साथ छात्र की बैंक पासबुक।",
+            "whereToGet": "आधार सेवा केंद्र और आपकी बैंक शाखा।"
+          },
+          "te-IN": {
+            "name": "ఆధార్ కార్డు మరియు బ్యాంక్ పాస్‌బుక్",
+            "plainExplanation": "ఆధార్ కార్డు మరియు IFSC కోడ్ ఉన్న విద్యార్థి బ్యాంక్ పాస్‌బుక్.",
+            "whereToGet": "ఆధార్ సేవా కేంద్రం మరియు మీ బ్యాంక్ బ్రాంచ్."
+          },
+          "ta-IN": {
+            "name": "ஆதார் அட்டை & வங்கி பாஸ்புக்",
+            "plainExplanation": "ஆதார் அட்டை மற்றும் IFSC குறியீட்டுடன் மாணவர் வங்கி பாஸ்புக்.",
+            "whereToGet": "ஆதார் சேவை மையம் மற்றும் உங்கள் வங்கிக் கிளை."
+          },
+          "kn-IN": {
+            "name": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+            "plainExplanation": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು IFSC ಕೋಡ್ ಇರುವ ವಿದ್ಯಾರ್ಥಿಯ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್.",
+            "whereToGet": "ಆಧಾರ್ ಸೇವಾ ಕೇಂದ್ರ ಮತ್ತು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ."
+          }
+        }
+      }
+    ]
+  }
+]
