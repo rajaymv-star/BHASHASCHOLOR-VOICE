@@ -5,3 +5,11 @@ services:
       - "3000:3000"
     environment:
       - PORT=3000
+
+services:
+  scholarship-assistant:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
