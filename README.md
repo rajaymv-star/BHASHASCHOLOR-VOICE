@@ -1,3 +1,14 @@
+# BhashaScholar Voice
+
+### One-Click Run (No Local Setup Required)
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/rajaymv-star/BHASHASCHOLOR-VOICE?quickstart=1)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/rajaymv-star/BHASHASCHOLOR-VOICE)
+
+* **Option A (Instant Cloud IDE + Live Preview):** Click **Open in GitHub Codespaces** above—it automatically installs dependencies, starts the server, and opens the running app in your browser.
+* **Option B (1-Command Local Docker):**
+  ```bash
+  git clone [https://github.com/rajaymv-star/BHASHASCHOLOR-VOICE.git](https://github.com/rajaymv-star/BHASHASCHOLOR-VOICE.git) && cd BHASHASCHOLOR-VOICE && docker compose up --build
 # BhashaScholar Voice (Scholarship Saathi)
 
 A voice-first government scholarship assistant built for rural Indian students in **English (`en-IN`)**, **Hindi (`hi-IN`)**, and **Telugu (`te-IN`)**.
