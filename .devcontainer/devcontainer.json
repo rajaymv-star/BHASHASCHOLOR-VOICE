@@ -1,14 +1,17 @@
 {
   "name": "BhashaScholar Voice",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
   "postCreateCommand": "npm install",
-  "postAttachCommand": "npm start",
+  "postAttachCommand": "nohup sh -c 'sleep 8 && gh codespace ports visibility 3000:public -c \"$CODESPACE_NAME\"' >/dev/null 2>&1 & npm start",
   "forwardPorts": [3000],
   "portsAttributes": {
     "3000": {
       "label": "BhashaScholar Voice App",
-      "onAutoForward": "openPreview",
-      "visibility": "public"
+      "onAutoForward": "openBrowser"
     }
   }
 }
+
