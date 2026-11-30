@@ -1,7 +1,7 @@
 # BhashaScholar Voice
 
 ### One-Click Run (No Local Setup Required)
-
+CHANGE PORT TO PUBLIC OR OPEN IN EXTERNAL BROWSER
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/rajaymv-star/BHASHASCHOLOR-VOICE?quickstart=1)
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/rajaymv-star/BHASHASCHOLOR-VOICE)
 
